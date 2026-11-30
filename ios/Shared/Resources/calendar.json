@@ -209,6 +209,162 @@
           "start": "12-24"
         }
       ]
+    },
+    {
+      "id": "q1_2027_laba",
+      "name": "腊八",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-01-15",
+          "start": "2027-01-15"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_year_end",
+      "name": "腊月至除夕",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-02-05",
+          "start": "2027-01-15"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_little_new_year",
+      "name": "小年常见窗口",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-01-31",
+          "start": "2027-01-30"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_new_year_eve",
+      "name": "农历除夕",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-02-05",
+          "start": "2027-02-05"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_family_greetings",
+      "name": "除夕至春节祝语窗口",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-02-12",
+          "start": "2027-02-05"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_spring_greetings",
+      "name": "春节祝语窗口",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-02-12",
+          "start": "2027-02-06"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_wealth_day",
+      "name": "正月初五",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-02-10",
+          "start": "2027-02-10"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_new_year_day",
+      "name": "正月初一",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-02-06",
+          "start": "2027-02-06"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_lantern_day",
+      "name": "元宵当日",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-02-20",
+          "start": "2027-02-20"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_dragon_head",
+      "name": "农历二月二",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-03-09",
+          "start": "2027-03-09"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_march_equinox",
+      "name": "春分至三月末",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-03-31",
+          "start": "2027-03-21"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_lunar_second_month",
+      "name": "农历二月本批窗口",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-03-31",
+          "start": "2027-03-08"
+        }
+      ]
+    },
+    {
+      "id": "q1_2027_equinox_day",
+      "name": "春分当日",
+      "post_days": 0,
+      "pre_days": 0,
+      "ranges": [
+        {
+          "end": "2027-03-21",
+          "start": "2027-03-21"
+        }
+      ]
     }
   ],
   "solar_terms": {
@@ -580,5 +736,5 @@
     ]
   },
   "timezone": "Asia/Shanghai",
-  "version": 13
+  "version": 16
 }

@@ -5604,5 +5604,1173 @@
     "colorBan": [
       "dark"
     ]
+  },
+  "sb_2123": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2124": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2125": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2126": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2127": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2128": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2129": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2130": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2131": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2132": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2133": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2134": {
+    "colorMoods": [
+      "cool"
+    ],
+    "colorBan": [
+      "warm"
+    ],
+    "boostAdd": [
+      {
+        "tag": "weather:windy",
+        "weight": 2.0
+      }
+    ],
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    }
+  },
+  "sb_2135": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2136": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2137": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2138": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2139": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2140": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2141": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2142": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2143": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2144": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2145": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2146": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2147": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2148": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2149": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2150": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2151": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2152": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2153": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2154": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2155": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2156": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2157": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2158": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2159": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2160": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2161": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2162": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2163": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2164": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2165": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2166": {
+    "colorMoods": [
+      "cool"
+    ],
+    "colorBan": [
+      "dark",
+      "warm"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:windy",
+        "weight": 2.0
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2167": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "colorFamilies": [
+      "green"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "luck_blessing",
+      "tone": "bright"
+    }
+  },
+  "sb_2168": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark",
+      "warm"
+    ],
+    "colorFamilies": [
+      "white"
+    ],
+    "boostAdd": [
+      {
+        "tag": "weather:windy",
+        "weight": 2.0
+      }
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2169": {
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2170": {
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2171": {
+    "colorMoods": [
+      "cool"
+    ],
+    "colorBan": [
+      "warm"
+    ],
+    "boostAdd": [
+      {
+        "tag": "weather:windy",
+        "weight": 2.0
+      }
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2172": {
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2173": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "colorFamilies": [
+      "pink"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2174": {
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2175": {
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2176": {
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2177": {
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2178": {
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2179": {
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2180": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "colorFamilies": [
+      "red"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2181": {
+    "colorMoods": [
+      "cool"
+    ],
+    "colorBan": [
+      "warm"
+    ],
+    "boostAdd": [
+      {
+        "tag": "weather:windy",
+        "weight": 2.0
+      },
+      {
+        "tag": "scene:self_time",
+        "weight": 1.0
+      }
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm",
+      "scene": [
+        "self_time"
+      ]
+    }
+  },
+  "sb_2182": {
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2183": {
+    "colorMoods": [
+      "cool"
+    ],
+    "colorBan": [
+      "warm"
+    ],
+    "boostAdd": [
+      {
+        "tag": "weather:windy",
+        "weight": 2.0
+      }
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2184": {
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2185": {
+    "colorMoods": [
+      "cool"
+    ],
+    "colorBan": [
+      "warm"
+    ],
+    "boostAdd": [
+      {
+        "tag": "weather:windy",
+        "weight": 2.0
+      }
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2186": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2187": {
+    "colorMoods": [
+      "cool"
+    ],
+    "colorBan": [
+      "warm"
+    ],
+    "boostAdd": [
+      {
+        "tag": "weather:windy",
+        "weight": 2.0
+      }
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2188": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2189": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2190": {
+    "colorMoods": [
+      "warm"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "boostAdd": [
+      {
+        "tag": "festival:spring_festival",
+        "weight": 2.5
+      },
+      {
+        "tag": "festival:new_year",
+        "weight": 1.5
+      }
+    ],
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    }
+  },
+  "sb_2191": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
+  },
+  "sb_2192": {
+    "_meta": {
+      "emotion": "daily_romance",
+      "tone": "tender"
+    },
+    "colorMoods": [
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ]
   }
 }

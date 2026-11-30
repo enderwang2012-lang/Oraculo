@@ -1,0 +1,7921 @@
+[
+  {
+    "id": "sb_2",
+    "text": "文艺青年",
+    "textEn": "Artsy soul",
+    "layer": "anchor",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "playful_wordplay",
+      "cadenceGroup": "wordplay_social",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_3",
+    "text": "都挺好",
+    "textEn": "All's well enough",
+    "layer": "anchor",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "playful_wordplay",
+      "cadenceGroup": "wordplay_social",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_9",
+    "text": "这么优秀",
+    "textEn": "So brilliant",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_10",
+    "text": "鸟语蝉鸣",
+    "textEn": "Birdsong and cicada hum",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:summer",
+        "season:autumn"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_12",
+    "text": "突然开心",
+    "textEn": "Sudden joy",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "daypart:afternoon",
+          "weight": 0.6
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_mood",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_13",
+    "text": "喜欢夏天",
+    "textEn": "Loving summer",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:summer"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_20",
+    "text": "蔚蓝海面",
+    "textEn": "An azure sea",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "season:summer",
+          "weight": 2.0
+        },
+        {
+          "tag": "weather:clear",
+          "weight": 1.5
+        },
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ],
+      "colorFamilies": [
+        "blue"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "distance_landscape",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_21",
+    "text": "去潜水吧",
+    "textEn": "Go dive",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "distance_landscape",
+      "cadenceGroup": "departure_action",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_22",
+    "text": "万物生长",
+    "textEn": "All things growing",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "season:spring",
+          "weight": 2.0
+        },
+        {
+          "tag": "solar_term:jingzhe",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "colorFamilies": [
+        "green"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_23",
+    "text": "水上乐园",
+    "textEn": "Water park dreams",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_26",
+    "text": "夏了夏天",
+    "textEn": "Summer in full swing",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:summer"
+      ],
+      "boost": [
+        {
+          "tag": "season:summer",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_29",
+    "text": "乌云散开",
+    "textEn": "Clouds begin to part",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "weather:overcast",
+          "weight": 1.2
+        },
+        {
+          "tag": "weather:clear",
+          "weight": 2.5
+        },
+        {
+          "tag": "scene:after_setback",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_32",
+    "text": "人间值得",
+    "textEn": "The world still holds you",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:after_setback",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_34",
+    "text": "妙啊妙啊",
+    "textEn": "Nice, so nice",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "playful_wordplay",
+      "cadenceGroup": "wordplay_social",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_37",
+    "text": "重启试试",
+    "textEn": "Reboot and try",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:restart",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "playful_wordplay",
+      "cadenceGroup": "wordplay_social",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_41",
+    "text": "冬日暖阳",
+    "textEn": "Warm winter sun",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "weather:clear",
+          "weight": 2.0
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "cool"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_45",
+    "text": "美好拉开帷幕",
+    "textEn": "Beauty takes the stage",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:restart",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_49",
+    "text": "平安喜乐",
+    "textEn": "Peace and joy",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:spring_festival"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "blessing_wish",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_50",
+    "text": "财神到家",
+    "textEn": "Fortune at the door",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:spring_festival"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "blessing_wish",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_51",
+    "text": "岁岁常欢愉",
+    "textEn": "Joy, year after year",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:spring_festival"
+      ],
+      "boost": [
+        {
+          "tag": "festival:new_year",
+          "weight": 4.0
+        },
+        {
+          "tag": "festival:lantern_festival",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_52",
+    "text": "年年皆胜意",
+    "textEn": "May each year exceed your hopes",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:spring_festival"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "blessing_wish",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_53",
+    "text": "暴富暴瘦暴酷",
+    "textEn": "Rich, lean, cool",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_60",
+    "text": "Hi走啦",
+    "textEn": "Hi, I'm off",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:commute",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "playful_wordplay",
+      "cadenceGroup": "wordplay_social",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_67",
+    "text": "冲鸭冲鸭",
+    "textEn": "Go go duck!",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:restart",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "playful_wordplay",
+      "cadenceGroup": "wordplay_social",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_68",
+    "text": "诸事皆宜",
+    "textEn": "An auspicious day for all things",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:spring_festival"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "blessing_wish",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_69",
+    "text": "水逆绕行",
+    "textEn": "Mercury, step aside",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:after_setback",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_70",
+    "text": "快乐一夏",
+    "textEn": "Summer of joy",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:summer"
+      ],
+      "boost": [
+        {
+          "tag": "season:summer",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_73",
+    "text": "美式发生",
+    "textEn": "Americano happens",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_74",
+    "text": "莫愁前路无知己",
+    "textEn": "Friends await along the road",
+    "layer": "active",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        },
+        {
+          "tag": "scene:after_setback",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "departure_motion",
+      "cadenceGroup": "stance_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_77",
+    "text": "好事将至",
+    "textEn": "Good things are on their way",
+    "layer": "active",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "light",
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "hope_arrival",
+      "cadenceGroup": "process_arrival",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_78",
+    "text": "新年有新意",
+    "textEn": "Fresh year, fresh spark",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:spring_festival"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_81",
+    "text": "厉害了爹地们",
+    "textEn": "Dads on fire",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:father_day"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "playful_wordplay",
+      "cadenceGroup": "wordplay_social",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_83",
+    "text": "悄悄惊艳",
+    "textEn": "Quietly dazzling",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_91",
+    "text": "自由是终极魔法",
+    "textEn": "Freedom, final magic",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "theme:ip",
+          "weight": 1.5
+        },
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "self_stance",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_93",
+    "text": "向上生长",
+    "textEn": "Growing upward",
+    "layer": "active",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:restart",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "departure_action",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_94",
+    "text": "今天的你赞赞赞",
+    "textEn": "Triple thumbs-up today",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_95",
+    "text": "万事皆合时宜",
+    "textEn": "All in season",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.0
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_99",
+    "text": "新年万事定称心",
+    "textEn": "New year, heart's desire",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:spring_festival"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_101",
+    "text": "新春开门红",
+    "textEn": "Spring opens red-hot",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:spring_festival"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "colorFamilies": [
+        "red"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "medium_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_103",
+    "text": "take it easy.",
+    "textEn": "Take it easy.",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "playful_wordplay",
+      "cadenceGroup": "wordplay_latin",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_104",
+    "text": "be real.",
+    "textEn": "Be real.",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "playful_wordplay",
+      "cadenceGroup": "wordplay_latin",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_105",
+    "text": "good vibes.",
+    "textEn": "Good vibes.",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "playful_wordplay",
+      "cadenceGroup": "wordplay_latin",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_106",
+    "text": "dare to dream.",
+    "textEn": "Dare to dream.",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "playful_wordplay",
+      "cadenceGroup": "wordplay_latin",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_111",
+    "text": "硕果累累",
+    "textEn": "Heavy with fruit",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "season:autumn",
+          "weight": 1.8
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "colorFamilies": [
+        "yellow"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_113",
+    "text": "事缓则圆",
+    "textEn": "With patience, things find their shape",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:after_setback",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "rest_pause",
+      "cadenceGroup": "rest_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_116",
+    "text": "适时转弯",
+    "textEn": "Turn in good time",
+    "layer": "anchor",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_118",
+    "text": "烦恼消除术",
+    "textEn": "Worry-dissolving spell",
+    "layer": "anchor",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:after_setback",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_124",
+    "text": "天高任鸟飞",
+    "textEn": "Sky high, birds roam",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        },
+        {
+          "tag": "weather:clear",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ],
+      "colorFamilies": [
+        "blue"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "medium_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_131",
+    "text": "轻松自在",
+    "textEn": "Easy and free",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:self_time",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "rest_pause",
+      "cadenceGroup": "rest_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_138",
+    "text": "大有可为",
+    "textEn": "So much is possible",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:restart",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_140",
+    "text": "答案在风中",
+    "textEn": "The answer is in the wind",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "weather:windy",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_143",
+    "text": "美好常在",
+    "textEn": "Beauty stays near",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_147",
+    "text": "卓然前行",
+    "textEn": "Walk with distinction",
+    "layer": "anchor",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_148",
+    "text": "思路清晰",
+    "textEn": "Mind, crystal clear",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_mood",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_150",
+    "text": "爱人间烟火",
+    "textEn": "Love the glow of ordinary life",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "connection",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_151",
+    "text": "状态不掉线",
+    "textEn": "Never drop offline",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_mood",
+      "cadenceGroup": "stance_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_153",
+    "text": "所念皆所愿",
+    "textEn": "Wishes thought, granted",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "blessing_wish",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_156",
+    "text": "开启高光模式",
+    "textEn": "Highlight mode on",
+    "layer": "anchor",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_157",
+    "text": "总有人正年轻",
+    "textEn": "Someone, somewhere, is still young",
+    "layer": "anchor",
+    "emotionTheme": "quiet_mirror",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_164",
+    "text": "鸟语花香",
+    "textEn": "Birdsong, floral air",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:spring"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_165",
+    "text": "前行有曙光",
+    "textEn": "Dawn ahead on the road",
+    "layer": "anchor",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "weather:clear",
+          "weight": 2.0
+        },
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_action",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_166",
+    "text": "大笑是困难解药",
+    "textEn": "Laughter, hardship's cure",
+    "layer": "anchor",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:after_setback",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_174",
+    "text": "爱，不止此刻",
+    "textEn": "Love beyond this moment",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "connection",
+      "cadenceGroup": "stance_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_176",
+    "text": "恰到好处",
+    "textEn": "Just enough, just right",
+    "layer": "anchor",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:self_time",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_183",
+    "text": "期待新故事",
+    "textEn": "Looking forward to new stories",
+    "layer": "anchor",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "hope_arrival",
+      "cadenceGroup": "process_arrival",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_184",
+    "text": "今日最佳",
+    "textEn": "Today's finest",
+    "layer": "anchor",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_188",
+    "text": "小满胜万全",
+    "textEn": "A little fullness beats perfection",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:summer"
+      ],
+      "boost": [
+        {
+          "tag": "solar_term:xiaoman",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_189",
+    "text": "恰逢好事",
+    "textEn": "Good things, just in time",
+    "layer": "anchor",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "hope_arrival",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_194",
+    "text": "被礼物包围",
+    "textEn": "Wrapped in gifts",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:christmas"
+      ],
+      "boost": [
+        {
+          "tag": "festival:christmas",
+          "weight": 4.0
+        },
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_195",
+    "text": "慢下来看世界",
+    "textEn": "Slow down and see the world",
+    "layer": "anchor",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:self_time",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "rest_pause",
+      "cadenceGroup": "rest_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_198",
+    "text": "曙光在前",
+    "textEn": "Dawn up ahead",
+    "layer": "anchor",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "weather:clear",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_201",
+    "text": "手牵手",
+    "textEn": "Hand in hand",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "theme:ip",
+          "weight": 1.5
+        },
+        {
+          "tag": "festival:valentine",
+          "weight": 2.0
+        },
+        {
+          "tag": "scene:meeting_friend",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "connection",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_209",
+    "text": "向前看",
+    "textEn": "Eyes forward",
+    "layer": "active",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "departure_action",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_210",
+    "text": "好心情正发芽",
+    "textEn": "A good mood takes root",
+    "layer": "active",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "hope_arrival",
+      "cadenceGroup": "process_arrival",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_212",
+    "text": "元气满满",
+    "textEn": "Full of good energy",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "daypart:morning",
+          "weight": 0.8
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_213",
+    "text": "追光的人会发光",
+    "textEn": "Light-chasers glow",
+    "layer": "active",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_action",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_217",
+    "text": "美好不期而至",
+    "textEn": "Something lovely arrives unannounced",
+    "layer": "active",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "stance_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_218",
+    "text": "心动不如行动",
+    "textEn": "Heartbeat to motion",
+    "layer": "active",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:valentine",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "self_stance",
+      "cadenceGroup": "stance_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_219",
+    "text": "自有明月照山河",
+    "textEn": "The moon lights mountains and rivers",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "daypart:late_night",
+          "weight": 1.0
+        },
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "dark"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "distance_landscape",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_222",
+    "text": "新一年多爱自己",
+    "textEn": "New year, more self-love",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:new_year"
+      ],
+      "boost": [
+        {
+          "tag": "scene:restart",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "connection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_227",
+    "text": "与万事言和",
+    "textEn": "At peace with all things",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:after_setback",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "relational_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_236",
+    "text": "去疯去爱",
+    "textEn": "Run wild, love hard",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "theme:ip",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "connection",
+      "cadenceGroup": "departure_action",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_237",
+    "text": "有失有得",
+    "textEn": "Lose some, gain some",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "theme:ip",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_239",
+    "text": "丢掉烦恼",
+    "textEn": "Drop the worries",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "theme:ip",
+          "weight": 1.5
+        },
+        {
+          "tag": "scene:after_setback",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_240",
+    "text": "知足此刻",
+    "textEn": "Enough, right now",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "theme:ip",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_241",
+    "text": "一起走吧",
+    "textEn": "Walk on together",
+    "layer": "anchor",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "theme:ip",
+          "weight": 1.5
+        },
+        {
+          "tag": "scene:meeting_friend",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "departure_motion",
+      "cadenceGroup": "departure_action",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_242",
+    "text": "勾勾手",
+    "textEn": "Pinky promise",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "theme:ip",
+          "weight": 1.5
+        },
+        {
+          "tag": "festival:valentine",
+          "weight": 2.0
+        },
+        {
+          "tag": "scene:meeting_friend",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "connection",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_245",
+    "text": "宜见面",
+    "textEn": "A good day to meet",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:meeting_friend",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "connection",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_246",
+    "text": "答案在路上",
+    "textEn": "Answers still en route",
+    "layer": "active",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "departure_motion",
+      "cadenceGroup": "process_arrival",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_247",
+    "text": "好消息加载中",
+    "textEn": "Good news is loading",
+    "layer": "anchor",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "hope_arrival",
+      "cadenceGroup": "process_arrival",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_252",
+    "text": "心愿得偿",
+    "textEn": "Wishes come true",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "blessing_wish",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_254",
+    "text": "可爱第一名",
+    "textEn": "Cutest rank one",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "connection",
+      "cadenceGroup": "medium_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_257",
+    "text": "新一年蓄力向上",
+    "textEn": "New year, charge upward",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:new_year"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        },
+        {
+          "tag": "scene:restart",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "departure_action",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_259",
+    "text": "咖啡自由",
+    "textEn": "Coffee freedom",
+    "layer": "anchor",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "self_stance",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_262",
+    "text": "十全十美",
+    "textEn": "Ten of ten perfect",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_263",
+    "text": "苹苹安安",
+    "textEn": "Peace, apple by apple",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:christmas"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_264",
+    "text": "有梦可期",
+    "textEn": "Dreams within reach",
+    "layer": "anchor",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "hope_arrival",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_265",
+    "text": "听从内心",
+    "textEn": "follow your heart",
+    "layer": "anchor",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:self_time",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "self_stance",
+      "cadenceGroup": "stance_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_266",
+    "text": "奔赴",
+    "textEn": "Set forth",
+    "layer": "anchor",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "departure_motion",
+      "cadenceGroup": "departure_action",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_267",
+    "text": "眉目舒展",
+    "textEn": "Brows unfurrowed",
+    "layer": "anchor",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:after_setback",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "rest_pause",
+      "cadenceGroup": "rest_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_272",
+    "text": "努力沉淀",
+    "textEn": "Earn your depth",
+    "layer": "anchor",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_273",
+    "text": "新年暴富",
+    "textEn": "New year, sudden wealth",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:new_year"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_274",
+    "text": "美好正在路上",
+    "textEn": "Something lovely is on its way",
+    "layer": "anchor",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        },
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "departure_motion",
+      "cadenceGroup": "process_arrival",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_275",
+    "text": "热爱经久不息",
+    "textEn": "Passion long-burning",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "connection",
+      "cadenceGroup": "stance_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_277",
+    "text": "时光清浅",
+    "textEn": "Time, clear and unhurried",
+    "layer": "anchor",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_278",
+    "text": "明媚",
+    "textEn": "Radiance",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_mood",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_286",
+    "text": "昂首前瞻",
+    "textEn": "Head high, look on",
+    "layer": "anchor",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_289",
+    "text": "好奇心",
+    "textEn": "Curiosity",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_mood",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_291",
+    "text": "心情明媚",
+    "textEn": "A sunlit mood",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_mood",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_292",
+    "text": "循梦而行",
+    "textEn": "Walk the dream line",
+    "layer": "anchor",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_293",
+    "text": "美好不期而遇",
+    "textEn": "Beauty meets by chance",
+    "layer": "anchor",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "stance_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_294",
+    "text": "万象更新",
+    "textEn": "Everything begins anew",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:spring_festival"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_295",
+    "text": "无限好运",
+    "textEn": "Luck without limit",
+    "layer": "anchor",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "blessing_wish",
+      "cadenceGroup": "stance_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_297",
+    "text": "值得记录",
+    "textEn": "Worth the jotting down",
+    "layer": "anchor",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:self_time",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_300",
+    "text": "慢慢懂得",
+    "textEn": "Understanding comes slowly",
+    "layer": "active",
+    "emotionTheme": "quiet_mirror",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:self_time",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_302",
+    "text": "保持好奇",
+    "textEn": "Stay curious",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_mood",
+      "cadenceGroup": "stance_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_304",
+    "text": "解锁新成就",
+    "textEn": "New achievement unlocked",
+    "layer": "anchor",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_action",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2001",
+    "text": "来杯冰美式",
+    "textEn": "An iced americano, please",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:summer"
+      ],
+      "boost": [
+        {
+          "tag": "season:summer",
+          "weight": 2.5
+        },
+        {
+          "tag": "temp:hot",
+          "weight": 2.0
+        },
+        {
+          "tag": "daypart:afternoon",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2021",
+    "text": "妈妈包的粽子最好吃",
+    "textEn": "Mom's zongzi are the best",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:dragon_boat"
+      ],
+      "boost": [
+        {
+          "tag": "festival:dragon_boat",
+          "weight": 4.0
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "long_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2022",
+    "text": "甜还是咸",
+    "textEn": "Sweet or savory?",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:dragon_boat"
+      ],
+      "boost": [
+        {
+          "tag": "festival:dragon_boat",
+          "weight": 4.0
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2042",
+    "text": "站在能分割世界的桥",
+    "textEn": "On a bridge that divides the world",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:decision_wait",
+          "weight": 1.5
+        },
+        {
+          "tag": "scene:travel",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "dark"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "distance_landscape",
+      "cadenceGroup": "long_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2043",
+    "text": "等一场雨",
+    "textEn": "Waiting for rain",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "weather:rain",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "weather_rain",
+      "cadenceGroup": "process_arrival",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2044",
+    "text": "雨后有微光",
+    "textEn": "A glimmer after rain",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "weather:rain",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "weather_rain",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2046",
+    "text": "听蝉声",
+    "textEn": "Listening to cicadas",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:summer",
+        "season:autumn"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2047",
+    "text": "长昼将尽",
+    "textEn": "The long day is ending",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:xiazhi"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2050",
+    "text": "歇会儿",
+    "textEn": "Rest for a while",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "rest_pause",
+      "cadenceGroup": "rest_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2051",
+    "text": "快乐冒泡",
+    "textEn": "Joy bubbles up",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2052",
+    "text": "好运加冰",
+    "textEn": "Luck on ice",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:summer"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "blessing_wish",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2056",
+    "text": "青山妩媚",
+    "textEn": "Green hills, graceful",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "distance_landscape",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2057",
+    "text": "孤独的海怪",
+    "textEn": "The lonely sea monster",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:self_time",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "dark"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "distance_landscape",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2058",
+    "text": "蝉声稀",
+    "textEn": "Cicada song grows sparse",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:summer",
+        "season:autumn"
+      ],
+      "boost": [
+        {
+          "tag": "season:summer",
+          "weight": 2.5
+        },
+        {
+          "tag": "season:autumn",
+          "weight": 1.5
+        },
+        {
+          "tag": "solar_term:chushu",
+          "weight": 2.5
+        },
+        {
+          "tag": "scene:season_change",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2059",
+    "text": "囿于昼夜",
+    "textEn": "Bound within day and night",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:self_time",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "dark"
+      ],
+      "colorBan": [
+        "light"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2061",
+    "text": "想入非非",
+    "textEn": "Let your thoughts run wild",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2062",
+    "text": "心血来潮",
+    "textEn": "On a whim",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "self_stance",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2063",
+    "text": "心照不宣",
+    "textEn": "Understood without a word",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "self_stance",
+      "cadenceGroup": "stance_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2064",
+    "text": "欲说还休",
+    "textEn": "Wanting to speak, then stopping",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2065",
+    "text": "自得其乐",
+    "textEn": "Finding joy in your own way",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2066",
+    "text": "随心所欲",
+    "textEn": "Do as you please",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "self_stance",
+      "cadenceGroup": "stance_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2067",
+    "text": "天马行空",
+    "textEn": "Let your imagination take flight",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2068",
+    "text": "偷着乐",
+    "textEn": "Enjoy it on the sly",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2069",
+    "text": "有点意思",
+    "textEn": "Interesting",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2070",
+    "text": "刚刚好",
+    "textEn": "Just right",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2071",
+    "text": "我乐意",
+    "textEn": "Gladly",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "stance_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2072",
+    "text": "好说好说",
+    "textEn": "Consider it handled",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "relational_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2073",
+    "text": "来日方长",
+    "textEn": "There is time",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2074",
+    "text": "乐在其中",
+    "textEn": "Finding joy in it",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2075",
+    "text": "不亦乐乎",
+    "textEn": "What fun",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "stance_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2076",
+    "text": "得闲",
+    "textEn": "At leisure",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "scene:self_time",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "rest_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2077",
+    "text": "自在",
+    "textEn": "At ease",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "rest_pause",
+      "cadenceGroup": "rest_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2078",
+    "text": "幸会",
+    "textEn": "A pleasure to meet you",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "relational_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2079",
+    "text": "如愿",
+    "textEn": "As wished",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2080",
+    "text": "好耶",
+    "textEn": "Yay",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2081",
+    "text": "山河可爱",
+    "textEn": "The land is lovely",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:national_day"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        },
+        {
+          "tag": "scene:travel",
+          "weight": 1.2
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "dark",
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "distance_landscape",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2082",
+    "text": "大好河山",
+    "textEn": "A beautiful land",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:national_day"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "distance_landscape",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2084",
+    "text": "长长久久",
+    "textEn": "For a long, long time",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:double_ninth"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:double_ninth"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2085",
+    "text": "久久安康",
+    "textEn": "Long-lasting good health",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:double_ninth"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:double_ninth"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2086",
+    "text": "岁岁登高",
+    "textEn": "Rise higher every year",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:double_ninth"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:double_ninth"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2087",
+    "text": "不给糖就捣蛋",
+    "textEn": "Trick or treat",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:halloween"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:halloween"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "stance_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2088",
+    "text": "装神弄鬼",
+    "textEn": "Playing dress-up",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:halloween"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:halloween"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "wordplay_social",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2089",
+    "text": "谢谢你呀",
+    "textEn": "Thank you",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:thanksgiving"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:thanksgiving"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2090",
+    "text": "多谢关照",
+    "textEn": "Thanks for your kindness",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:thanksgiving"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:thanksgiving"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2091",
+    "text": "幸好有你",
+    "textEn": "Lucky to have you",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:thanksgiving"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:thanksgiving"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2092",
+    "text": "团团圆圆",
+    "textEn": "Together and whole",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:dongzhi"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2093",
+    "text": "冬至大如年",
+    "textEn": "The winter solstice is a festival of its own",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:dongzhi"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2094",
+    "text": "苹果分你一半",
+    "textEn": "Half an apple is yours",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:12-24"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:12-24"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2095",
+    "text": "平安无事",
+    "textEn": "Safe and sound",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:12-24"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:12-24"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "blessing_wish",
+      "cadenceGroup": "stance_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2096",
+    "text": "叮叮当",
+    "textEn": "Jingle bells",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:christmas"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:12-25"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2097",
+    "text": "圣诞快乐",
+    "textEn": "Merry Christmas",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:christmas"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        },
+        {
+          "tag": "festival:christmas",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:12-25"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2098",
+    "text": "明年见",
+    "textEn": "See you next year",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:12-31"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:12-31"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2099",
+    "text": "来年可期",
+    "textEn": "The year ahead is full of promise",
+    "layer": "active",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:12-31"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:12-31"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "hope_arrival",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2100",
+    "text": "旧岁再见",
+    "textEn": "Goodbye, old year",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:12-31"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:12-31"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_blessing",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2101",
+    "text": "暗香盈袖",
+    "textEn": "Fragrance fills the sleeves",
+    "layer": "anchor",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:double_ninth"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:double_ninth"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2102",
+    "text": "还来就菊花",
+    "textEn": "Come back for chrysanthemums",
+    "layer": "anchor",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:double_ninth"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:double_ninth"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2103",
+    "text": "红于二月花",
+    "textEn": "Redder than spring flowers",
+    "layer": "anchor",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:autumn"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "colorFamilies": [
+        "red"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2106",
+    "text": "November Rain",
+    "textEn": "November Rain",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month:11"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "long_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2107",
+    "text": "冬天快乐",
+    "textEn": "Happy winter",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2108",
+    "text": "能饮一杯无",
+    "textEn": "Care for a cup",
+    "layer": "anchor",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:xiaoxue"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "stance_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2109",
+    "text": "红泥小火炉",
+    "textEn": "A little stove of red clay",
+    "layer": "anchor",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:xiaoxue"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "colorFamilies": [
+        "red"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2110",
+    "text": "not so bad",
+    "textEn": "Not so bad",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "long_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2111",
+    "text": "春又来",
+    "textEn": "Spring comes again",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:dongzhi"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "short_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2112",
+    "text": "All I want",
+    "textEn": "All I want",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:christmas"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:12-25"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "long_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2113",
+    "text": "Let it snow",
+    "textEn": "Let it snow",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:christmas"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:12-25"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "long_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2114",
+    "text": "Happy New Year",
+    "textEn": "Happy New Year",
+    "layer": "anchor",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:new_year"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:01-01"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "long_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2115",
+    "text": "明年会更好",
+    "textEn": "Next year will be better",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:12-31"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:12-31"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2116",
+    "text": "随遇而安",
+    "textEn": "Take things as they come",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "rest_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2117",
+    "text": "云淡风轻",
+    "textEn": "Light clouds, gentle wind",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "weather:windy",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2118",
+    "text": "小确幸",
+    "textEn": "A little everyday joy",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2119",
+    "text": "自成一派",
+    "textEn": "A world of your own",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "medium_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2120",
+    "text": "不妨一试",
+    "textEn": "Might as well try",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "stance_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2121",
+    "text": "说来话长",
+    "textEn": "That is a long story",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "relational_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2122",
+    "text": "好事发生",
+    "textEn": "Good things happen",
+    "layer": "active",
+    "emotionTheme": "soft_hope",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "hope_arrival",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2123",
+    "text": "一时兴起",
+    "textEn": "On a whim",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2124",
+    "text": "不拘一格",
+    "textEn": "In a style of your own",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2125",
+    "text": "浮想联翩",
+    "textEn": "Lost in thought",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2126",
+    "text": "不动声色",
+    "textEn": "Without giving it away",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2127",
+    "text": "意犹未尽",
+    "textEn": "Still wanting more",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2128",
+    "text": "似懂非懂",
+    "textEn": "Half understanding",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2129",
+    "text": "不着边际",
+    "textEn": "Off on a tangent",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2130",
+    "text": "言外之意",
+    "textEn": "Between the lines",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2131",
+    "text": "若即若离",
+    "textEn": "Neither near nor far",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2132",
+    "text": "会心一笑",
+    "textEn": "A knowing smile",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "self_stance",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2133",
+    "text": "偶尔走神",
+    "textEn": "A little absent-minded",
+    "layer": "active",
+    "emotionTheme": "gentle_departure",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "departure_motion",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2134",
+    "text": "别有风味",
+    "textEn": "A flavor of its own",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [
+        {
+          "tag": "weather:windy",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2135",
+    "text": "何乐不为",
+    "textEn": "Why not",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2136",
+    "text": "未完待续",
+    "textEn": "To be continued",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2137",
+    "text": "难得糊涂",
+    "textEn": "A little less knowing",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2138",
+    "text": "半梦半醒",
+    "textEn": "Half dreaming, half awake",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2139",
+    "text": "心里有数",
+    "textEn": "Quietly sure",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "self_stance",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2140",
+    "text": "念念不忘",
+    "textEn": "Still on my mind",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2141",
+    "text": "意料之外",
+    "textEn": "Unexpected",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2142",
+    "text": "正合我意",
+    "textEn": "Just what I had in mind",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2143",
+    "text": "一言为定",
+    "textEn": "It's a promise",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "idiom_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2144",
+    "text": "岁序更新",
+    "textEn": "The year begins anew",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:01-01",
+        "month_day:01-02"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:01-01",
+          "month_day:01-02"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "festival_greeting",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2145",
+    "text": "新年好呀",
+    "textEn": "Hello, new year",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:01-01",
+        "month_day:01-02"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:01-01",
+          "month_day:01-02"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2146",
+    "text": "一岁一礼",
+    "textEn": "A gift for every year",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:01-01",
+        "month_day:01-02"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:01-01",
+          "month_day:01-02"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "festival_greeting",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2147",
+    "text": "过了腊八就是年",
+    "textEn": "After Laba, the new year draws near",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_laba"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_laba"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2148",
+    "text": "年味渐浓",
+    "textEn": "The new year is in the air",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_year_end"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "festival:q1_2027_year_end"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2149",
+    "text": "忙年",
+    "textEn": "Getting ready for the new year",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_little_new_year"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_little_new_year"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2150",
+    "text": "除夕快乐",
+    "textEn": "Happy Lunar New Year's Eve",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_new_year_eve"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_new_year_eve"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "festival_greeting",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2151",
+    "text": "年年有余",
+    "textEn": "Abundance, year after year",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_family_greetings"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_family_greetings"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "time_reflection",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2152",
+    "text": "阖家欢喜",
+    "textEn": "Joy for the whole family",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_family_greetings"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_family_greetings"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "festival_greeting",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2153",
+    "text": "新春大吉",
+    "textEn": "Good fortune in the new spring",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_spring_greetings"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_spring_greetings"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "festival_greeting",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2154",
+    "text": "恭喜发财",
+    "textEn": "Wishing you prosperity",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_spring_greetings"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_spring_greetings"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "festival_greeting",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2155",
+    "text": "喜气洋洋",
+    "textEn": "Full of festive cheer",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_spring_greetings"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_spring_greetings"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "festival_greeting",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2156",
+    "text": "财神请进",
+    "textEn": "Welcome, god of wealth",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_wealth_day"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_wealth_day"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "blessing_wish",
+      "cadenceGroup": "festival_greeting",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2157",
+    "text": "心有所属",
+    "textEn": "A heart that belongs",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:02-14"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:02-14"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "self_stance",
+      "cadenceGroup": "relational_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2158",
+    "text": "有你就好",
+    "textEn": "With you is enough",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:02-14"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:02-14"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "relational_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2159",
+    "text": "两情相悦",
+    "textEn": "The feeling is mutual",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:02-14"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:02-14"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "relational_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2160",
+    "text": "人月两圆",
+    "textEn": "A full moon, a circle complete",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_lantern_day"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_lantern_day"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2161",
+    "text": "灯火可亲",
+    "textEn": "A welcoming glow",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_lantern_day"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_lantern_day"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "seasonal_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2162",
+    "text": "元宵喜乐",
+    "textEn": "Lantern Festival joy",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_lantern_day"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_lantern_day"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "blessing_wish",
+      "cadenceGroup": "blessing_parallel",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2163",
+    "text": "春龙抬首",
+    "textEn": "The spring dragon lifts its head",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_dragon_head"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_dragon_head"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "seasonal_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2164",
+    "text": "抬头见喜",
+    "textEn": "Look up to joy",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_dragon_head"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_dragon_head"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "festival_greeting",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2165",
+    "text": "自有主张",
+    "textEn": "A mind of your own",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:03-08"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:03-08"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "stance_short",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2166",
+    "text": "各有风华",
+    "textEn": "A grace of one's own",
+    "layer": "active",
+    "emotionTheme": "daily_romance",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:03-08"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:windy",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "dark",
+        "warm"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:03-08"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2167",
+    "text": "一树新绿",
+    "textEn": "A tree in fresh green",
+    "layer": "active",
+    "emotionTheme": "luck_blessing",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:03-12"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "colorFamilies": [
+        "green"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:03-12"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "daily_observation",
+      "cadenceGroup": "seasonal_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2168",
+    "text": "风雪夜归人",
+    "textEn": "Homeward through a snowy night",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:xiaohan",
+        "solar_term:dahan"
+      ],
+      "boost": [
+        {
+          "tag": "weather:windy",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark",
+        "warm"
+      ],
+      "colorFamilies": [
+        "white"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "solar_term:xiaohan",
+          "solar_term:dahan"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2169",
+    "text": "疏影横斜",
+    "textEn": "Slanting shadows",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:xiaohan",
+        "solar_term:dahan",
+        "solar_term:lichun",
+        "solar_term:yushui"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "solar_term:xiaohan",
+          "solar_term:dahan",
+          "solar_term:lichun",
+          "solar_term:yushui"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2170",
+    "text": "围炉夜话",
+    "textEn": "Night talk by the fire",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:dahan"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "solar_term:dahan"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "seasonal_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2171",
+    "text": "东风解冻",
+    "textEn": "The east wind thaws the ice",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:lichun"
+      ],
+      "boost": [
+        {
+          "tag": "weather:windy",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "solar_term:lichun"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2172",
+    "text": "春到人间",
+    "textEn": "Spring comes to the world",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:lichun"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "solar_term:lichun"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "seasonal_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2173",
+    "text": "新桃换旧符",
+    "textEn": "New peach charms replace the old",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_new_year_day"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "colorFamilies": [
+        "pink"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_new_year_day"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2174",
+    "text": "故乡今夜",
+    "textEn": "Hometown, tonight",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_new_year_eve"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_new_year_eve"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "time_observation",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2175",
+    "text": "花市灯如昼",
+    "textEn": "The lantern market, bright as day",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_lantern_day"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_lantern_day"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2176",
+    "text": "蓦然回首",
+    "textEn": "A sudden glance back",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_lantern_day"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_lantern_day"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "mood_state",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2177",
+    "text": "好雨知时节",
+    "textEn": "Good rain knows its season",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:yushui"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "solar_term:yushui"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "weather_rain",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2178",
+    "text": "一雷惊蛰始",
+    "textEn": "Thunder wakes the spring",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "solar_term:jingzhe"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "solar_term:jingzhe"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2179",
+    "text": "草色遥看近却无",
+    "textEn": "Grass green afar, gone up close",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month:3"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "month:3"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2180",
+    "text": "红杏枝头春意闹",
+    "textEn": "Spring stirs on red apricot boughs",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month:3"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "colorFamilies": [
+        "red"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "month:3"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2181",
+    "text": "等闲识得东风面",
+    "textEn": "The east wind, a familiar face",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month:3"
+      ],
+      "boost": [
+        {
+          "tag": "weather:windy",
+          "weight": 2.0
+        },
+        {
+          "tag": "scene:self_time",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "month:3"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2182",
+    "text": "春眠不觉晓",
+    "textEn": "Sleeping through the spring dawn",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_march_equinox"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "festival:q1_2027_march_equinox"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "seasonal_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2183",
+    "text": "东风随春归",
+    "textEn": "The east wind returns with spring",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month:3"
+      ],
+      "boost": [
+        {
+          "tag": "weather:windy",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "month:3"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2184",
+    "text": "画船听雨眠",
+    "textEn": "Sleeping to rain on a painted boat",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month:3"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "month:3"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "weather_rain",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2185",
+    "text": "二月春风似剪刀",
+    "textEn": "The second month's wind, like scissors",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_lunar_second_month"
+      ],
+      "boost": [
+        {
+          "tag": "weather:windy",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "festival:q1_2027_lunar_second_month"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2186",
+    "text": "几处早莺争暖树",
+    "textEn": "Early orioles vie for sunlit trees",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month:3"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "month:3"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2187",
+    "text": "春风花草香",
+    "textEn": "Spring wind, fragrant flowers and grass",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month:3"
+      ],
+      "boost": [
+        {
+          "tag": "weather:windy",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "month:3"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "sky_wind",
+      "cadenceGroup": "landscape_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2188",
+    "text": "New Year's Day",
+    "textEn": "New Year's Day",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:01-01"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "month_day:01-01"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "long_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2189",
+    "text": "Here Comes The Sun",
+    "textEn": "Here Comes The Sun",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "festival:q1_2027_equinox_day"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "exclusive",
+        "rules": [
+          "festival:q1_2027_equinox_day"
+        ],
+        "priority": 100
+      }
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "long_sentence",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2190",
+    "text": "你一手拿着苹果",
+    "textEn": "An apple in one hand",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:03-01"
+      ],
+      "boost": [
+        {
+          "tag": "festival:spring_festival",
+          "weight": 2.5
+        },
+        {
+          "tag": "festival:new_year",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "month_day:03-01"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2191",
+    "text": "春天里",
+    "textEn": "In spring",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month:3"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "month:3"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "seasonal_nature",
+      "cadenceGroup": "seasonal_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2192",
+    "text": "空空的米店",
+    "textEn": "The empty rice shop",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": false,
+      "onlyWhen": [
+        "month_day:03-01",
+        "month_day:03-02",
+        "month_day:03-03",
+        "month_day:03-04",
+        "month_day:03-05",
+        "month_day:03-06",
+        "month_day:03-07"
+      ],
+      "boost": [],
+      "colorMoods": [
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ],
+      "dateBinding": {
+        "mode": "boost",
+        "rules": [
+          "month_day:03-01",
+          "month_day:03-02",
+          "month_day:03-03",
+          "month_day:03-04",
+          "month_day:03-05",
+          "month_day:03-06",
+          "month_day:03-07"
+        ],
+        "priority": 10
+      }
+    },
+    "freshness": {
+      "semanticCluster": "lyric_image",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  }
+]

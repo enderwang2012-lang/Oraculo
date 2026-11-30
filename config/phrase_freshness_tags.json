@@ -107,7 +107,7 @@
   "sb_31": {
     "semanticCluster": "daily_observation",
     "cadenceGroup": "short_blessing",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_32": {
     "semanticCluster": "daily_observation",
@@ -132,7 +132,7 @@
   "sb_39": {
     "semanticCluster": "seasonal_nature",
     "cadenceGroup": "time_observation",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_40": {
     "semanticCluster": "time_reflection",
@@ -147,7 +147,7 @@
   "sb_42": {
     "semanticCluster": "seasonal_nature",
     "cadenceGroup": "landscape_image",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_43": {
     "semanticCluster": "seasonal_nature",
@@ -202,17 +202,17 @@
   "sb_61": {
     "semanticCluster": "seasonal_nature",
     "cadenceGroup": "long_sentence",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_64": {
     "semanticCluster": "playful_wordplay",
     "cadenceGroup": "wordplay_social",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_65": {
     "semanticCluster": "playful_wordplay",
     "cadenceGroup": "wordplay_social",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_66": {
     "semanticCluster": "daily_observation",
@@ -307,7 +307,7 @@
   "sb_96": {
     "semanticCluster": "daily_observation",
     "cadenceGroup": "relational_phrase",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_99": {
     "semanticCluster": "time_reflection",
@@ -317,7 +317,7 @@
   "sb_100": {
     "semanticCluster": "seasonal_nature",
     "cadenceGroup": "short_image",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_101": {
     "semanticCluster": "seasonal_nature",
@@ -427,7 +427,7 @@
   "sb_129": {
     "semanticCluster": "departure_motion",
     "cadenceGroup": "short_plain",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_130": {
     "semanticCluster": "connection",
@@ -447,7 +447,7 @@
   "sb_133": {
     "semanticCluster": "sky_wind",
     "cadenceGroup": "landscape_image",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_138": {
     "semanticCluster": "daily_observation",
@@ -477,7 +477,7 @@
   "sb_144": {
     "semanticCluster": "daily_observation",
     "cadenceGroup": "stance_sentence",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_146": {
     "semanticCluster": "self_stance",
@@ -497,7 +497,7 @@
   "sb_149": {
     "semanticCluster": "departure_motion",
     "cadenceGroup": "departure_action",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_150": {
     "semanticCluster": "connection",
@@ -522,7 +522,7 @@
   "sb_154": {
     "semanticCluster": "distance_landscape",
     "cadenceGroup": "relational_phrase",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_155": {
     "semanticCluster": "daily_observation",
@@ -552,7 +552,7 @@
   "sb_161": {
     "semanticCluster": "daily_observation",
     "cadenceGroup": "stance_sentence",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_162": {
     "semanticCluster": "seasonal_nature",
@@ -617,7 +617,7 @@
   "sb_181": {
     "semanticCluster": "daily_observation",
     "cadenceGroup": "medium_blessing",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_183": {
     "semanticCluster": "hope_arrival",
@@ -632,7 +632,7 @@
   "sb_186": {
     "semanticCluster": "daily_observation",
     "cadenceGroup": "medium_plain",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_187": {
     "semanticCluster": "sky_wind",
@@ -667,7 +667,7 @@
   "sb_197": {
     "semanticCluster": "sky_wind",
     "cadenceGroup": "relational_phrase",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_198": {
     "semanticCluster": "daily_observation",
@@ -697,7 +697,7 @@
   "sb_206": {
     "semanticCluster": "departure_motion",
     "cadenceGroup": "relational_phrase",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_207": {
     "semanticCluster": "blessing_wish",
@@ -707,7 +707,7 @@
   "sb_208": {
     "semanticCluster": "daily_observation",
     "cadenceGroup": "stance_sentence",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_209": {
     "semanticCluster": "daily_observation",
@@ -767,7 +767,7 @@
   "sb_221": {
     "semanticCluster": "self_stance",
     "cadenceGroup": "medium_state",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_222": {
     "semanticCluster": "connection",
@@ -797,7 +797,7 @@
   "sb_238": {
     "semanticCluster": "daily_observation",
     "cadenceGroup": "short_plain",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_239": {
     "semanticCluster": "daily_observation",
@@ -942,7 +942,7 @@
   "sb_268": {
     "semanticCluster": "self_stance",
     "cadenceGroup": "short_state",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_269": {
     "semanticCluster": "departure_motion",
@@ -1027,11 +1027,11 @@
   "sb_288": {
     "semanticCluster": "daily_observation",
     "cadenceGroup": "short_state",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_289": {
     "semanticCluster": "daily_mood",
-    "cadenceGroup": "stance_sentence",
+    "cadenceGroup": "mood_state",
     "lifecycle": "active"
   },
   "sb_290": {
@@ -1117,7 +1117,7 @@
   "sb_2006": {
     "semanticCluster": "seasonal_nature",
     "cadenceGroup": "long_sentence",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_2021": {
     "semanticCluster": "daily_observation",
@@ -1162,7 +1162,7 @@
   "sb_2045": {
     "semanticCluster": "sky_wind",
     "cadenceGroup": "short_image",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_2046": {
     "semanticCluster": "seasonal_nature",
@@ -1177,12 +1177,12 @@
   "sb_2048": {
     "semanticCluster": "seasonal_nature",
     "cadenceGroup": "short_plain",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_2049": {
     "semanticCluster": "daily_observation",
     "cadenceGroup": "short_state",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_2050": {
     "semanticCluster": "rest_pause",
@@ -1202,12 +1202,12 @@
   "sb_2053": {
     "semanticCluster": "weather_rain",
     "cadenceGroup": "departure_action",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_2054": {
     "semanticCluster": "rest_pause",
     "cadenceGroup": "medium_plain",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_2055": {
     "semanticCluster": "distance_landscape",
@@ -1352,7 +1352,7 @@
   "sb_2083": {
     "semanticCluster": "daily_observation",
     "cadenceGroup": "blessing_parallel",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_2084": {
     "semanticCluster": "daily_observation",
@@ -1457,12 +1457,12 @@
   "sb_2104": {
     "semanticCluster": "lyric_image",
     "cadenceGroup": "medium_plain",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_2105": {
     "semanticCluster": "seasonal_nature",
     "cadenceGroup": "medium_plain",
-    "lifecycle": "active"
+    "lifecycle": "retired"
   },
   "sb_2106": {
     "semanticCluster": "seasonal_nature",
@@ -1547,6 +1547,356 @@
   "sb_2122": {
     "semanticCluster": "hope_arrival",
     "cadenceGroup": "blessing_parallel",
+    "lifecycle": "active"
+  },
+  "sb_2123": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2124": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2125": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2126": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2127": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2128": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2129": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2130": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2131": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2132": {
+    "semanticCluster": "self_stance",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2133": {
+    "semanticCluster": "departure_motion",
+    "cadenceGroup": "mood_state",
+    "lifecycle": "active"
+  },
+  "sb_2134": {
+    "semanticCluster": "sky_wind",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2135": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2136": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2137": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2138": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2139": {
+    "semanticCluster": "self_stance",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2140": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2141": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2142": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2143": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "idiom_short",
+    "lifecycle": "active"
+  },
+  "sb_2144": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "festival_greeting",
+    "lifecycle": "active"
+  },
+  "sb_2145": {
+    "semanticCluster": "time_reflection",
+    "cadenceGroup": "time_observation",
+    "lifecycle": "active"
+  },
+  "sb_2146": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "festival_greeting",
+    "lifecycle": "active"
+  },
+  "sb_2147": {
+    "semanticCluster": "time_reflection",
+    "cadenceGroup": "time_observation",
+    "lifecycle": "active"
+  },
+  "sb_2148": {
+    "semanticCluster": "time_reflection",
+    "cadenceGroup": "time_observation",
+    "lifecycle": "active"
+  },
+  "sb_2149": {
+    "semanticCluster": "time_reflection",
+    "cadenceGroup": "time_observation",
+    "lifecycle": "active"
+  },
+  "sb_2150": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "festival_greeting",
+    "lifecycle": "active"
+  },
+  "sb_2151": {
+    "semanticCluster": "time_reflection",
+    "cadenceGroup": "time_observation",
+    "lifecycle": "active"
+  },
+  "sb_2152": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "festival_greeting",
+    "lifecycle": "active"
+  },
+  "sb_2153": {
+    "semanticCluster": "seasonal_nature",
+    "cadenceGroup": "festival_greeting",
+    "lifecycle": "active"
+  },
+  "sb_2154": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "festival_greeting",
+    "lifecycle": "active"
+  },
+  "sb_2155": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "festival_greeting",
+    "lifecycle": "active"
+  },
+  "sb_2156": {
+    "semanticCluster": "blessing_wish",
+    "cadenceGroup": "festival_greeting",
+    "lifecycle": "active"
+  },
+  "sb_2157": {
+    "semanticCluster": "self_stance",
+    "cadenceGroup": "relational_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2158": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "relational_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2159": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "relational_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2160": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2161": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "seasonal_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2162": {
+    "semanticCluster": "blessing_wish",
+    "cadenceGroup": "blessing_parallel",
+    "lifecycle": "active"
+  },
+  "sb_2163": {
+    "semanticCluster": "seasonal_nature",
+    "cadenceGroup": "seasonal_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2164": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "festival_greeting",
+    "lifecycle": "active"
+  },
+  "sb_2165": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "stance_short",
+    "lifecycle": "active"
+  },
+  "sb_2166": {
+    "semanticCluster": "sky_wind",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2167": {
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "seasonal_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2168": {
+    "semanticCluster": "sky_wind",
+    "cadenceGroup": "landscape_image",
+    "lifecycle": "active"
+  },
+  "sb_2169": {
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2170": {
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "seasonal_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2171": {
+    "semanticCluster": "sky_wind",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2172": {
+    "semanticCluster": "seasonal_nature",
+    "cadenceGroup": "seasonal_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2173": {
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2174": {
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "time_observation",
+    "lifecycle": "active"
+  },
+  "sb_2175": {
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2176": {
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "mood_state",
+    "lifecycle": "active"
+  },
+  "sb_2177": {
+    "semanticCluster": "weather_rain",
+    "cadenceGroup": "landscape_image",
+    "lifecycle": "active"
+  },
+  "sb_2178": {
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2179": {
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "landscape_image",
+    "lifecycle": "active"
+  },
+  "sb_2180": {
+    "semanticCluster": "seasonal_nature",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2181": {
+    "semanticCluster": "sky_wind",
+    "cadenceGroup": "landscape_image",
+    "lifecycle": "active"
+  },
+  "sb_2182": {
+    "semanticCluster": "seasonal_nature",
+    "cadenceGroup": "seasonal_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2183": {
+    "semanticCluster": "sky_wind",
+    "cadenceGroup": "landscape_image",
+    "lifecycle": "active"
+  },
+  "sb_2184": {
+    "semanticCluster": "weather_rain",
+    "cadenceGroup": "landscape_image",
+    "lifecycle": "active"
+  },
+  "sb_2185": {
+    "semanticCluster": "sky_wind",
+    "cadenceGroup": "landscape_image",
+    "lifecycle": "active"
+  },
+  "sb_2186": {
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2187": {
+    "semanticCluster": "sky_wind",
+    "cadenceGroup": "landscape_image",
+    "lifecycle": "active"
+  },
+  "sb_2188": {
+    "semanticCluster": "seasonal_nature",
+    "cadenceGroup": "long_sentence",
+    "lifecycle": "active"
+  },
+  "sb_2189": {
+    "semanticCluster": "seasonal_nature",
+    "cadenceGroup": "long_sentence",
+    "lifecycle": "active"
+  },
+  "sb_2190": {
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2191": {
+    "semanticCluster": "seasonal_nature",
+    "cadenceGroup": "seasonal_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2192": {
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "medium_plain",
     "lifecycle": "active"
   }
 }

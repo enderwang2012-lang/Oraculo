@@ -2063,5 +2063,822 @@
     "universal": true,
     "onlyWhen": [],
     "boost": []
+  },
+  "sb_2123": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2124": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2125": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2126": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2127": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2128": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2129": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2130": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2131": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2132": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2133": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2134": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2135": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2136": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2137": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2138": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2139": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2140": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2141": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2142": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2143": {
+    "universal": true,
+    "onlyWhen": [],
+    "boost": []
+  },
+  "sb_2144": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:01-01",
+      "month_day:01-02"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "month_day:01-01",
+        "month_day:01-02"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2145": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:01-01",
+      "month_day:01-02"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "month_day:01-01",
+        "month_day:01-02"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2146": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:01-01",
+      "month_day:01-02"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "month_day:01-01",
+        "month_day:01-02"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2147": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_laba"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_laba"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2148": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_year_end"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "festival:q1_2027_year_end"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2149": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_little_new_year"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_little_new_year"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2150": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_new_year_eve"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_new_year_eve"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2151": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_family_greetings"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_family_greetings"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2152": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_family_greetings"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_family_greetings"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2153": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_spring_greetings"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_spring_greetings"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2154": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_spring_greetings"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_spring_greetings"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2155": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_spring_greetings"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_spring_greetings"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2156": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_wealth_day"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_wealth_day"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2157": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:02-14"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "month_day:02-14"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2158": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:02-14"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "month_day:02-14"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2159": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:02-14"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "month_day:02-14"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2160": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_lantern_day"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_lantern_day"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2161": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_lantern_day"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_lantern_day"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2162": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_lantern_day"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_lantern_day"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2163": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_dragon_head"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_dragon_head"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2164": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_dragon_head"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_dragon_head"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2165": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:03-08"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "month_day:03-08"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2166": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:03-08"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "month_day:03-08"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2167": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:03-12"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "month_day:03-12"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2168": {
+    "universal": false,
+    "onlyWhen": [
+      "solar_term:xiaohan",
+      "solar_term:dahan"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "solar_term:xiaohan",
+        "solar_term:dahan"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2169": {
+    "universal": false,
+    "onlyWhen": [
+      "solar_term:xiaohan",
+      "solar_term:dahan",
+      "solar_term:lichun",
+      "solar_term:yushui"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "solar_term:xiaohan",
+        "solar_term:dahan",
+        "solar_term:lichun",
+        "solar_term:yushui"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2170": {
+    "universal": false,
+    "onlyWhen": [
+      "solar_term:dahan"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "solar_term:dahan"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2171": {
+    "universal": false,
+    "onlyWhen": [
+      "solar_term:lichun"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "solar_term:lichun"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2172": {
+    "universal": false,
+    "onlyWhen": [
+      "solar_term:lichun"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "solar_term:lichun"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2173": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_new_year_day"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_new_year_day"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2174": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_new_year_eve"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_new_year_eve"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2175": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_lantern_day"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_lantern_day"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2176": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_lantern_day"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_lantern_day"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2177": {
+    "universal": false,
+    "onlyWhen": [
+      "solar_term:yushui"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "solar_term:yushui"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2178": {
+    "universal": false,
+    "onlyWhen": [
+      "solar_term:jingzhe"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "solar_term:jingzhe"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2179": {
+    "universal": false,
+    "onlyWhen": [
+      "month:3"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "month:3"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2180": {
+    "universal": false,
+    "onlyWhen": [
+      "month:3"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "month:3"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2181": {
+    "universal": false,
+    "onlyWhen": [
+      "month:3"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "month:3"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2182": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_march_equinox"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "festival:q1_2027_march_equinox"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2183": {
+    "universal": false,
+    "onlyWhen": [
+      "month:3"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "month:3"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2184": {
+    "universal": false,
+    "onlyWhen": [
+      "month:3"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "month:3"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2185": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_lunar_second_month"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "festival:q1_2027_lunar_second_month"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2186": {
+    "universal": false,
+    "onlyWhen": [
+      "month:3"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "month:3"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2187": {
+    "universal": false,
+    "onlyWhen": [
+      "month:3"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "month:3"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2188": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:01-01"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "month_day:01-01"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2189": {
+    "universal": false,
+    "onlyWhen": [
+      "festival:q1_2027_equinox_day"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_equinox_day"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2190": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:03-01"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "month_day:03-01"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2191": {
+    "universal": false,
+    "onlyWhen": [
+      "month:3"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "month:3"
+      ],
+      "priority": 10
+    }
+  },
+  "sb_2192": {
+    "universal": false,
+    "onlyWhen": [
+      "month_day:03-01",
+      "month_day:03-02",
+      "month_day:03-03",
+      "month_day:03-04",
+      "month_day:03-05",
+      "month_day:03-06",
+      "month_day:03-07"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "boost",
+      "rules": [
+        "month_day:03-01",
+        "month_day:03-02",
+        "month_day:03-03",
+        "month_day:03-04",
+        "month_day:03-05",
+        "month_day:03-06",
+        "month_day:03-07"
+      ],
+      "priority": 10
+    }
   }
 }

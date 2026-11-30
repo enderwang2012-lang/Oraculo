@@ -2,7 +2,7 @@
 
 AI 语义层产出，逐条扫一眼接受/改写。锚点句在 tag_phrases_llm.py 的 OVERRIDES 里。
 
-覆盖 310 / 310 条。
+覆盖 380 / 380 条。
 
 - `sb_1` **今日锦鲤** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
 - `sb_2` **文艺青年** — moods=['cool']; ban=['warm']
@@ -314,3 +314,73 @@ AI 语义层产出，逐条扫一眼接受/改写。锚点句在 tag_phrases_llm
 - `sb_2120` **不妨一试** — moods=['light']; ban=['dark']
 - `sb_2121` **说来话长** — moods=['light']; ban=['dark']
 - `sb_2122` **好事发生** — moods=['light']; ban=['dark']
+- `sb_2123` **一时兴起** — moods=['light']; ban=['dark']
+- `sb_2124` **不拘一格** — moods=['light']; ban=['dark']
+- `sb_2125` **浮想联翩** — moods=['light']; ban=['dark']
+- `sb_2126` **不动声色** — moods=['light']; ban=['dark']
+- `sb_2127` **意犹未尽** — moods=['light']; ban=['dark']
+- `sb_2128` **似懂非懂** — moods=['light']; ban=['dark']
+- `sb_2129` **不着边际** — moods=['light']; ban=['dark']
+- `sb_2130` **言外之意** — moods=['light']; ban=['dark']
+- `sb_2131` **若即若离** — moods=['light']; ban=['dark']
+- `sb_2132` **会心一笑** — moods=['light']; ban=['dark']
+- `sb_2133` **偶尔走神** — moods=['light']; ban=['dark']
+- `sb_2134` **别有风味** — moods=['cool']; ban=['warm']; boost=weather:windy×2.0
+- `sb_2135` **何乐不为** — moods=['light']; ban=['dark']
+- `sb_2136` **未完待续** — moods=['light']; ban=['dark']
+- `sb_2137` **难得糊涂** — moods=['light']; ban=['dark']
+- `sb_2138` **半梦半醒** — moods=['light']; ban=['dark']
+- `sb_2139` **心里有数** — moods=['light']; ban=['dark']
+- `sb_2140` **念念不忘** — moods=['light']; ban=['dark']
+- `sb_2141` **意料之外** — moods=['light']; ban=['dark']
+- `sb_2142` **正合我意** — moods=['light']; ban=['dark']
+- `sb_2143` **一言为定** — moods=['light']; ban=['dark']
+- `sb_2144` **岁序更新** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2145` **新年好呀** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2146` **一岁一礼** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2147` **过了腊八就是年** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2148` **年味渐浓** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2149` **忙年** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2150` **除夕快乐** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2151` **年年有余** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2152` **阖家欢喜** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2153` **新春大吉** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2154` **恭喜发财** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2155` **喜气洋洋** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2156` **财神请进** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2157` **心有所属** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2158` **有你就好** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2159` **两情相悦** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2160` **人月两圆** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2161` **灯火可亲** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2162` **元宵喜乐** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2163` **春龙抬首** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2164` **抬头见喜** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2165` **自有主张** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2166` **各有风华** — moods=['cool']; ban=['dark', 'warm']; boost=festival:spring_festival×2.5,festival:new_year×1.5,weather:windy×2.0
+- `sb_2167` **一树新绿** — moods=['warm']; ban=['dark']; family=['green']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2168` **风雪夜归人** — moods=['cool', 'light']; ban=['dark', 'warm']; family=['white']; boost=weather:windy×2.0
+- `sb_2169` **疏影横斜** — moods=['light']; ban=['dark']
+- `sb_2170` **围炉夜话** — moods=['light']; ban=['dark']
+- `sb_2171` **东风解冻** — moods=['cool']; ban=['warm']; boost=weather:windy×2.0
+- `sb_2172` **春到人间** — moods=['light']; ban=['dark']
+- `sb_2173` **新桃换旧符** — moods=['warm']; ban=['dark']; family=['pink']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2174` **故乡今夜** — moods=['light']; ban=['dark']
+- `sb_2175` **花市灯如昼** — moods=['light']; ban=['dark']
+- `sb_2176` **蓦然回首** — moods=['light']; ban=['dark']
+- `sb_2177` **好雨知时节** — moods=['light']; ban=['dark']
+- `sb_2178` **一雷惊蛰始** — moods=['light']; ban=['dark']
+- `sb_2179` **草色遥看近却无** — moods=['light']; ban=['dark']
+- `sb_2180` **红杏枝头春意闹** — moods=['warm']; ban=['dark']; family=['red']
+- `sb_2181` **等闲识得东风面** — moods=['cool']; ban=['warm']; boost=weather:windy×2.0,scene:self_time×1.0
+- `sb_2182` **春眠不觉晓** — moods=['light']; ban=['dark']
+- `sb_2183` **东风随春归** — moods=['cool']; ban=['warm']; boost=weather:windy×2.0
+- `sb_2184` **画船听雨眠** — moods=['light']; ban=['dark']
+- `sb_2185` **二月春风似剪刀** — moods=['cool']; ban=['warm']; boost=weather:windy×2.0
+- `sb_2186` **几处早莺争暖树** — moods=['warm']; ban=['dark']
+- `sb_2187` **春风花草香** — moods=['cool']; ban=['warm']; boost=weather:windy×2.0
+- `sb_2188` **New Year's Day** — moods=['light']; ban=['dark']
+- `sb_2189` **Here Comes The Sun** — moods=['light']; ban=['dark']
+- `sb_2190` **你一手拿着苹果** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
+- `sb_2191` **春天里** — moods=['light']; ban=['dark']
+- `sb_2192` **空空的米店** — moods=['light']; ban=['dark']

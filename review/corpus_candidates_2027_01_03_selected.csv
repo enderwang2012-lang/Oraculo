@@ -1,0 +1,71 @@
+candidate_id,group,phrase,occasion,window_start,window_end,event_date,source_kind,source_work,source_creator,source_ref,relation_kind,editorial_note,english,source_id,assigned_id
+A01,general,一时兴起,通用,,,,common_expression,,,COMMON,none,与已入库心血来潮接近；看是否值得增加另一种口气,On a whim,2027Q1/COMMON,2123
+A02,general,不拘一格,通用,,,,common_expression,,,COMMON,none,轻微自我主张；不指定身份或行为,In a style of your own,2027Q1/COMMON,2124
+A05,general,浮想联翩,通用,,,,common_expression,,,COMMON,none,与想入非非和天马行空同属想象；入选时控制同类密度,Lost in thought,2027Q1/COMMON,2125
+A06,general,不动声色,通用,,,,common_expression,,,COMMON,none,克制的状态；不解释用户为何沉默,Without giving it away,2027Q1/COMMON,2126
+A07,general,意犹未尽,通用,,,,common_expression,,,COMMON,none,留一点舍不得；不指向具体活动,Still wanting more,2027Q1/COMMON,2127
+A08,general,似懂非懂,通用,,,,common_expression,,,COMMON,none,允许一点不确定；不急于得出结论,Half understanding,2027Q1/COMMON,2128
+A09,general,不着边际,通用,,,,common_expression,,,COMMON,none,偏游离和轻荒诞；贬义感留给本轮评审,Off on a tangent,2027Q1/COMMON,2129
+A10,general,言外之意,通用,,,,common_expression,,,COMMON,none,关系留白；不补出所指的人和事,Between the lines,2027Q1/COMMON,2130
+A11,general,若即若离,通用,,,,common_expression,,,COMMON,none,有一点距离感；保留暗色,Neither near nor far,2027Q1/COMMON,2131
+A12,general,会心一笑,通用,,,,common_expression,,,COMMON,none,轻微的理解感；不预设一场真实对话,A knowing smile,2027Q1/COMMON,2132
+A14,general,偶尔走神,通用,,,,editorial_phrase,,,EDITORIAL,none,日常状态而非活动台词；不补安慰结论,A little absent-minded,2027Q1/EDITORIAL,2133
+A15,general,别有风味,通用,,,,common_expression,,,COMMON,none,既可读为生活也可读为心情；不限定饮食,A flavor of its own,2027Q1/COMMON,2134
+A16,general,何乐不为,通用,,,,common_expression,,,COMMON,none,一点轻快的试探；判断是否太像劝说,Why not,2027Q1/COMMON,2135
+A17,general,未完待续,通用,,,,common_expression,,,COMMON,none,常见叙事短语；不给未来写结局,To be continued,2027Q1/COMMON,2136
+A18,general,难得糊涂,通用,,,,common_expression,,,COMMON,none,按熟语使用；不指定书法作品或作者出处,A little less knowing,2027Q1/COMMON,2137
+A19,general,半梦半醒,通用,,,,common_expression,,,COMMON,none,状态与隐喻均可成立；不绑定起床时段,"Half dreaming, half awake",2027Q1/COMMON,2138
+A20,general,心里有数,通用,,,,common_expression,,,COMMON,none,轻微笃定；不替用户保证具体结果,Quietly sure,2027Q1/COMMON,2139
+A21,general,念念不忘,通用,,,,common_expression,,,COMMON,none,允许想念；不替用户指定关系,Still on my mind,2027Q1/COMMON,2140
+A22,general,意料之外,通用,,,,common_expression,,,COMMON,none,开放的意外；不保证是好消息,Unexpected,2027Q1/COMMON,2141
+A23,general,正合我意,通用,,,,common_expression,,,COMMON,none,第一人称的轻满意；与我乐意语义相邻,Just what I had in mind,2027Q1/COMMON,2142
+A24,general,一言为定,通用,,,,common_expression,,,COMMON,none,公共语言中的约定感；不要求现实对话正在发生,It's a promise,2027Q1/COMMON,2143
+B01,festival,岁序更新,元旦,2027-01-01,2027-01-02,2027-01-01,common_expression,,,D01,festival_direct,仅公历新年；不借元旦更换农历生肖,The year begins anew,2027Q1/D01,2144
+B02,festival,新年好呀,元旦,2027-01-01,2027-01-02,2027-01-01,editorial_phrase,,,D01,festival_direct,保留一句直接而轻的问候,"Hello, new year",2027Q1/D01,2145
+B03,festival,一岁一礼,元旦,2027-01-01,2027-01-02,2027-01-01,common_expression,,,D01,festival_direct,按通行祝语使用；不标成原创或指定作品摘录,A gift for every year,2027Q1/D01,2146
+B04,festival,过了腊八就是年,腊八,2027-01-15,2027-01-15,2027-01-15,festival_saying,,,D01,festival_direct,传统俗语；不推断用户是否喝粥,"After Laba, the new year draws near",2027Q1/D01,2147
+B05,festival,年味渐浓,腊月至除夕,2027-01-15,2027-02-05,,common_expression,,,D01,seasonal_association,编辑建议窗口；不是节日法定假期,The new year is in the air,2027Q1/D01,2148
+B06,festival,忙年,小年,2027-01-30,2027-01-31,,festival_saying,,,D01,festival_direct,两日分别为腊月二十三和二十四；照顾不同地区习俗,Getting ready for the new year,2027Q1/D01,2149
+B07,festival,除夕快乐,除夕,2027-02-05,2027-02-05,2027-02-05,common_expression,,,D01,festival_direct,只在农历年最后一天；与12月31日分开,Happy Lunar New Year's Eve,2027Q1/D01,2150
+B08,festival,年年有余,除夕至春节,2027-02-05,2027-02-12,,festival_saying,,,D01,festival_direct,传统祝语；不写成收益或财富保证,"Abundance, year after year",2027Q1/D01,2151
+B09,festival,阖家欢喜,除夕至春节,2027-02-05,2027-02-12,,common_expression,,,D01,festival_direct,祝愿而非断言全家正在团聚,Joy for the whole family,2027Q1/D01,2152
+B10,festival,新春大吉,春节,2027-02-06,2027-02-12,2027-02-06,festival_saying,,,D01,festival_direct,保留一句简短传统祝语,Good fortune in the new spring,2027Q1/D01,2153
+B11,festival,恭喜发财,春节,2027-02-06,2027-02-12,2027-02-06,festival_saying,,,D01,festival_direct,只作为传统口彩；不挂到同名歌曲,Wishing you prosperity,2027Q1/D01,2154
+B12,festival,喜气洋洋,春节,2027-02-06,2027-02-12,2027-02-06,common_expression,,,D01,festival_wordplay,熟语本身成立；不改字制造生肖谐音,Full of festive cheer,2027Q1/D01,2155
+B13,festival,财神请进,正月初五,2027-02-10,2027-02-10,2027-02-10,editorial_phrase,,,D01,festival_association,迎财神的民俗联想；不假定用户参与仪式,"Welcome, god of wealth",2027Q1/D01,2156
+B14,festival,心有所属,情人节,2027-02-14,2027-02-14,2027-02-14,common_expression,,,D02,festival_association,关系向候选；不推断用户是否有伴侣,A heart that belongs,2027Q1/D02,2157
+B15,festival,有你就好,情人节,2027-02-14,2027-02-14,2027-02-14,common_expression,,,D02,festival_association,不限定伴侣或其他关系,With you is enough,2027Q1/D02,2158
+B16,festival,两情相悦,情人节,2027-02-14,2027-02-14,2027-02-14,common_expression,,,D02,festival_association,作为节日心意；不对现实关系作判断,The feeling is mutual,2027Q1/D02,2159
+B17,festival,人月两圆,元宵,2027-02-20,2027-02-20,2027-02-20,festival_saying,,,D01,festival_direct,与已入库团团圆圆接近；保留月意象供比较,"A full moon, a circle complete",2027Q1/D01,2160
+B18,festival,灯火可亲,元宵,2027-02-20,2027-02-20,2027-02-20,common_expression,,,D01,festival_association,按通行表达使用；不伪署为某位现代作家的逐字引文,A welcoming glow,2027Q1/D01,2161
+B19,festival,元宵喜乐,元宵,2027-02-20,2027-02-20,2027-02-20,editorial_phrase,,,D01,festival_direct,直接节日祝语；不默认吃汤圆或元宵的地域习惯,Lantern Festival joy,2027Q1/D01,2162
+B20,festival,春龙抬首,二月二,2027-03-09,2027-03-09,2027-03-09,festival_saying,,,D01,festival_direct,农历二月初二；不绑定理发活动,The spring dragon lifts its head,2027Q1/D01,2163
+B21,festival,抬头见喜,二月二,2027-03-09,2027-03-09,2027-03-09,common_expression,,,D01,festival_wordplay,借抬头的民俗联想；不把祝愿说成结果,Look up to joy,2027Q1/D01,2164
+B22,festival,自有主张,妇女节,2027-03-08,2027-03-08,2027-03-08,common_expression,,,D02,editorial_association,强调自主；不推断性别也不限定女性应有的样子,A mind of your own,2027Q1/D02,2165
+B23,festival,各有风华,妇女节,2027-03-08,2027-03-08,2027-03-08,editorial_phrase,,,D02,editorial_association,对不同样貌的祝意；与A13主题接近可择一,A grace of one's own,2027Q1/D02,2166
+B24,festival,一树新绿,植树节,2027-03-12,2027-03-12,2027-03-12,editorial_phrase,,,D02,editorial_association,可感的植物画面；不假定用户当天植树,A tree in fresh green,2027Q1/D02,2167
+C01,allusion,风雪夜归人,小寒至大寒,2027-01-05,2027-02-03,2027-01-05,classical_excerpt,逢雪宿芙蓉山主人,刘长卿,P01,seasonal_association,原作冬夜意象；小寒为编辑窗口不是诗中指定节气,Homeward through a snowy night,2027Q1/P01,2168
+C02,allusion,疏影横斜,冬末至早春,2027-01-05,2027-03-05,,classical_excerpt,山园小梅·其一,林逋,P02,seasonal_association,保留梅影；不从月份推断当地梅花实际开放,Slanting shadows,2027Q1/P02,2169
+C03,allusion,围炉夜话,大寒,2027-01-20,2027-02-03,2027-01-20,classical_title,围炉夜话,王永彬,P03,title_association,取书名；冬季联想由编辑建立不是作品指定日期,Night talk by the fire,2027Q1/P03,2170
+C04,allusion,东风解冻,立春,2027-02-04,2027-02-18,2027-02-04,classical_excerpt,礼记·月令,,P04,traditional_seasonal_association,古代孟春物候；不当作当地实时温度或解冻预报,The east wind thaws the ice,2027Q1/P04,2171
+C05,allusion,春到人间,立春,2027-02-04,2027-02-18,2027-02-04,classical_excerpt,立春偶成,张栻,P05,explicit_solar_term,原作题名与立春直接对应,Spring comes to the world,2027Q1/P05,2172
+C06,allusion,新桃换旧符,春节,2027-02-06,2027-02-06,2027-02-06,classical_excerpt,元日,王安石,P06,explicit_festival,古诗元日指农历正月初一；不移用于公历1月1日,New peach charms replace the old,2027Q1/P06,2173
+C07,allusion,故乡今夜,除夕,2027-02-05,2027-02-05,2027-02-05,classical_excerpt,除夜作,高适,P07,explicit_festival,取原句开头；留一点思念不强行转为团聚祝福,"Hometown, tonight",2027Q1/P07,2174
+C08,allusion,花市灯如昼,元宵,2027-02-20,2027-02-20,2027-02-20,classical_excerpt,生查子·元夕,欧阳修（通行署名）,P08,explicit_festival,原词明确写元夜；不假定读者正在逛灯会,"The lantern market, bright as day",2027Q1/P08,2175
+C09,allusion,蓦然回首,元宵,2027-02-20,2027-02-20,2027-02-20,classical_excerpt,青玉案·元夕,辛弃疾,P09,explicit_festival,公共文化记忆；不把完整典故解释塞进展示句,A sudden glance back,2027Q1/P09,2176
+C10,allusion,好雨知时节,雨水,2027-02-19,2027-03-05,2027-02-19,classical_excerpt,春夜喜雨,杜甫,P10,seasonal_association,原诗春雨与雨水节气的编辑联想；不是降雨预报,Good rain knows its season,2027Q1/P10,2177
+C11,allusion,一雷惊蛰始,惊蛰,2027-03-06,2027-03-20,2027-03-06,classical_excerpt,观田家,韦应物,P11,explicit_solar_term,原诗直接出现惊蛰；不要求当地当天打雷,Thunder wakes the spring,2027Q1/P11,2178
+C12,allusion,草色遥看近却无,早春,2027-03-01,2027-03-31,,classical_excerpt,早春呈水部张十八员外·其一,韩愈,P12,explicit_season,与旧库最是一年春好处同源；入选时控制同诗密度,"Grass green afar, gone up close",2027Q1/P12,2179
+C13,allusion,红杏枝头春意闹,三月春日,2027-03-01,2027-03-31,,classical_excerpt,玉楼春·春景,宋祁,P13,explicit_season,原句七字保留；不为缩短而破坏闹字的关系,Spring stirs on red apricot boughs,2027Q1/P13,2180
+C14,allusion,等闲识得东风面,三月春日,2027-03-01,2027-03-31,,classical_excerpt,春日,朱熹,P14,explicit_season,原作春日意象；没有指定春分日,"The east wind, a familiar face",2027Q1/P14,2181
+C15,allusion,春眠不觉晓,春分及三月,2027-03-21,2027-03-31,2027-03-21,classical_excerpt,春晓,孟浩然,P15,seasonal_association,春分是编辑选用节点；原诗没有指定这一节气,Sleeping through the spring dawn,2027Q1/P15,2182
+C16,allusion,东风随春归,三月春日,2027-03-01,2027-03-31,,classical_excerpt,落日忆山中,李白,P16,explicit_season,原作直接写春归；保留动作与节奏,The east wind returns with spring,2027Q1/P16,2183
+C17,allusion,画船听雨眠,三月春日,2027-03-01,2027-03-31,,classical_excerpt,菩萨蛮·人人尽说江南好,韦庄,P17,seasonal_association,原词江南春水意象；不推断用户位置或正在乘船,Sleeping to rain on a painted boat,2027Q1/P17,2184
+C18,allusion,二月春风似剪刀,农历二月,2027-03-08,2027-03-31,,classical_excerpt,咏柳,贺知章,P18,lunar_month_association,二月为农历；本批只取对应公历3月8日至31日,"The second month's wind, like scissors",2027Q1/P18,2185
+C19,allusion,几处早莺争暖树,三月春日,2027-03-01,2027-03-31,,classical_excerpt,钱塘湖春行,白居易,P19,explicit_season,早春取景；不把暖树作为当地温度判断,Early orioles vie for sunlit trees,2027Q1/P19,2186
+C20,allusion,春风花草香,三月春日,2027-03-01,2027-03-31,,classical_excerpt,绝句二首·其一,杜甫,P20,explicit_season,熟悉而具体的春意；与本批东风类合并看密度,"Spring wind, fragrant flowers and grass",2027Q1/P20,2187
+C21,allusion,New Year's Day,元旦,2027-01-01,2027-01-01,2027-01-01,song_title,New Year's Day,U2,M01,explicit_festival,只用标题；不把歌曲整体解读成欢快新年祝福,New Year's Day,2027Q1/M01,2188
+C22,allusion,Here Comes The Sun,春分,2027-03-21,2027-03-21,2027-03-21,song_title,Here Comes The Sun,The Beatles；George Harrison词曲,M02,seasonal_association,春分联想由编辑建立；不是发行纪念日或晴天预报,Here Comes The Sun,2027Q1/M02,2189
+C23,allusion,你一手拿着苹果,三月开篇,2027-03-01,2027-03-01,2027-03-01,user_seed_excerpt,米店,张玮玮,M03,explicit_month_in_work,沿用用户此前给出的示例；歌曲月份提供关联；原句保留,An apple in one hand,2027Q1/M03,2190
+C24,allusion,春天里,三月春日,2027-03-01,2027-03-31,,song_title,春天里,汪峰,M04,explicit_season_in_title,只用摇滚作品标题；不引用歌词也不设创作周年,In spring,2027Q1/M04,2191
+U01,allusion,空空的米店,三月初,2027-03-01,2027-03-07,,user_seed_excerpt,米店,张玮玮,M03,explicit_month_in_work,用户新增；三月初按首周 3 月 1-7 日落地，保留原文。,The empty rice shop,2027Q1/M03,2192

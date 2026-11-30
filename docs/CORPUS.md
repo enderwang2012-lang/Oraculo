@@ -2,11 +2,12 @@
 
 ## 当前口径
 
-- 源台账：`starbucks_now_passphrases.csv`，共 248 条，保留来源、证据与历史记录。
-- 编辑审核源：`config/phrase_editorial_review.json`，248 个 ID 均有显式决定和审核理由。
+- 源台账：`starbucks_now_passphrases.csv`，共 380 条，保留来源、证据与历史记录。
+- 编辑审核源：`config/phrase_editorial_review.json`，380 个 ID 均有显式决定和审核理由，其中保留 261 条、退出 119 条。
 - 人工查看表：`review/corpus_review_2026_08_full.csv`，与审核源逐条对应。
-- 本地 Bundle 候选：`corpusVersion 9`，161 条；这是待审产物，尚未同步到 `public/oraculo/` 或生产 CDN。
-- 当前生产：`corpusVersion 8`，110 条；生产状态以远程 manifest 回读为准。
+- 本轮发布目标：`corpusVersion 16`，261 条；生产状态以远程 manifest 回读为准。
+- 2026-11-30 全量评审：原线上 223 条中退出 32 条、保留 191 条（含两处改稿）；新增 69 条 2027 年 1–3 月候选和用户提供的「空空的米店」。历史退出的 87 条维持退出。
+- 评审结果：`review/corpus_master_review_2026_11_30_completed.csv`；新入选快照：`review/corpus_candidates_2027_01_03_selected.csv`；来源与日期核对：`review/corpus_release_2026_11_30_sources.md`。
 
 ## 快速更新流程
 
@@ -36,7 +37,7 @@ python3 scripts/validate_corpus.py
 - 发布热更新时需要递增 `config/corpus_version.txt`；`rebuild_corpus.py --bump` 会自动处理。
 - 人工生命周期、编辑主题、语义簇和句式组统一写入 `config/phrase_editorial_review.json`。
 - `retired` 只保留在源 CSV 台账中，不进入 Bundle 或 CDN payload。
-- 2026-08-06 人工全量初始审核后，161 条保留项 lifecycle 全部为 `active`，其中 13 条直接采用已确认改写稿。87 条 `retire` 保留在源台账，不进入候选。本轮不使用 `cooling`、`anchor` 或 `new` 权重。
+- 当前 261 条保留项 lifecycle 全部为 `active`；119 条 `retire` 保留在源台账，不进入候选。本轮不使用 `cooling`、`anchor` 或 `new` 权重。历史改稿保留用于审计，但被本轮舍弃的改稿不会重新进入发布包。
 
 ## 数据源
 
