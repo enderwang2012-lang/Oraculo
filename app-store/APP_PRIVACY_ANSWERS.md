@@ -25,8 +25,8 @@ No account, name, email address, phone number, contacts, photos, payment data, h
 
 - Permission: Location When In Use
 - First launch prompt: No
-- Trigger: The user taps the location control, sees an in-app explanation, and chooses to continue
-- Denial behavior: Core App and Widget functions remain available
+- Trigger: The user taps the location control and the iOS system permission request appears directly, without a custom pre-permission dialog
+- Denial behavior: Return to the main screen without an additional prompt; core App and Widget functions remain available. A subsequent tap on the location control offers a Settings link.
 - Disable behavior: Location, weather, region, altitude, and geo-cell caches are removed locally
 
 The local screenshot-card feature additionally requests **Photo Library Add Only** permission when the user taps Save Image. It generates and saves a PNG on device, does not read the photo library, and does not upload the screenshot or generated image. Declining permission leaves the rest of the App available. This permission does not add a photos data-collection category.

@@ -13,7 +13,6 @@ struct ContentView: View {
     @ObservedObject private var locationProvider = LocationContextProvider.shared
     @StateObject private var charge = OraculoChargeController()
     @StateObject private var screenshotShare = ScreenshotShareController()
-    @State private var isShowingLocationRationale = false
     @State private var isRequestingLocationAuthorization = false
     @State private var locationPermissionIssue: LocationPermissionIssue?
     @State private var isInteractionHintPresented = false
@@ -136,7 +135,6 @@ struct ContentView: View {
             ThreeFingerShareGesture(
                 isEnabled: screenshotShare.preview == nil
                     && scenePhase == .active
-                    && !isShowingLocationRationale
                     && !isRequestingLocationAuthorization
                     && locationPermissionIssue == nil,
                 onShare: presentScreenshotShare
@@ -175,14 +173,6 @@ struct ContentView: View {
             }
             #endif
         }
-        .alert("开启位置情境？", isPresented: $isShowingLocationRationale) {
-            Button("继续") {
-                requestLocationContextAccess()
-            }
-            Button("暂不", role: .cancel) {}
-        } message: {
-            Text("Oraculo 会在你使用 App 时获取一次大致位置，并结合海拔与当地天气优化今日一句。位置情境可随时关闭，关闭时会清除缓存。")
-        }
         .alert(item: $locationPermissionIssue) { issue in
             permissionAlert(for: issue)
         }
@@ -191,7 +181,6 @@ struct ContentView: View {
     private func presentScreenshotShare() {
         guard screenshotShare.preview == nil,
               scenePhase != .background,
-              !isShowingLocationRationale,
               !isRequestingLocationAuthorization,
               locationPermissionIssue == nil
         else { return }
@@ -278,9 +267,7 @@ struct ContentView: View {
         }
 
         switch locationProvider.activationAction() {
-        case .requestPermission:
-            isShowingLocationRationale = true
-        case .enable:
+        case .requestPermission, .enable:
             requestLocationContextAccess()
         case .showSettings:
             locationPermissionIssue = .denied
@@ -301,7 +288,7 @@ struct ContentView: View {
             case .enabled:
                 break
             case .denied:
-                locationPermissionIssue = .denied
+                break
             case .restricted:
                 locationPermissionIssue = .restricted
             }

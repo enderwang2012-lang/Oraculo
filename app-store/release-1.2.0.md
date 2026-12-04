@@ -1,4 +1,62 @@
-# Oraculo 1.2.0 (9)
+# Oraculo 1.2.0 (10)
+
+## Build 10 Privacy Correction
+
+The Account Holder requested fixing the Guideline 5.1.1(iv) issue and
+resubmitting the same 1.2.0 release on 2026-12-04.
+
+- Removed the dismissible custom explanation before the system location prompt.
+- Tapping the location control with undetermined authorization now opens the
+  iOS permission request directly. The purpose string explains weather and
+  elevation use.
+- Declining the system request returns to the main page without an additional
+  Settings prompt. A later user-initiated tap still offers the Settings link.
+- Location remains optional and disabled by default; disabling clears caches.
+- App and Widget both use marketing version 1.2.0 and build 10.
+- Brand assets, share-card composition, gestures, and corpus/calendar v16 remain
+  part of this release.
+- English and Chinese reviewer instructions describe the correction.
+
+### Build 10 Customer Release Notes
+
+Feature-focused wording confirmed by the Account Holder on 2026-12-04:
+
+更新 App 图标与小组件标志
+三指下滑或截屏，生成中英文短句卡片并保存到相册
+优化分享卡片动画与锁屏小组件排版
+
+### Build 10 Verification And Submission
+
+- Regression test first reproduced the rejected flow on build 9: tapping the
+  location control did not directly present the system permission request.
+- After the correction, both fresh permission paths passed: allow and disable,
+  and deny followed by a later optional Settings prompt.
+- Swift Package core tests: 46 passed, zero failures.
+- Full iOS Simulator suite: 23 passed, zero failures, zero skips, including
+  15 hosted share tests and 8 UI tests.
+- Result bundle: `/tmp/oraculo-build10-regression.xcresult`.
+- Release readiness, App Store asset validation, and all 22 brand images passed.
+- Release archive: `outputs/releases/Oraculo-1.2.0-10.xcarchive`.
+- Archive succeeded; deep strict code-signature verification passed.
+- Archived App and Widget both contain 1.2.0 (10). The App's system location
+  purpose string describes local weather and elevation use.
+- All 27 compiled App asset records match build 9, apart from the catalog
+  compilation timestamp; the Widget asset catalog is byte-identical.
+- Upload succeeded on 2026-12-04 at 17:59:07 (Asia/Shanghai), with
+  `EXPORT SUCCEEDED`. The same future April 2027 SDK warning was returned.
+- Processed build ID: `ac34b6d1-67cf-4b38-b71b-9fdee41180e2`.
+- Replaced build 9 with build 10 and saved the corrected reviewer instructions.
+  The customer release notes retain only the three approved feature lines.
+- Resubmitted the existing submission at 18:05 (Asia/Shanghai).
+- Submission ID: `ddcf413a-d2c7-4423-a8b3-0f888e64f4b0`.
+- Submission detail explicitly shows 1.2.0 (10) and Waiting for Review.
+- Review URL: `https://appstoreconnect.apple.com/apps/6795958533/distribution/reviewsubmissions/details/ddcf413a-d2c7-4423-a8b3-0f888e64f4b0`.
+- Automatic release after approval, immediate rollout, and preserved ratings
+  remain selected.
+- The internal TestFlight group "测试" contains 1.2.0 (10), shown as Testing
+  with 90 days remaining. Device installation of build 10 is not yet verified.
+- The separate approved "宣传" custom product page was not changed.
+- App approval and public availability of 1.2.0 remain pending.
 
 ## Build 9 Replacement
 
