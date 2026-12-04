@@ -1,5 +1,12 @@
 # Oraculo 1.2.0 (8)
 
+## Repository
+
+- Implementation commit: `cc601d496ffa649ac706441e09e0359124d610d9`.
+- Branch: `main`, pushed to `https://github.com/enderwang2012-lang/Oraculo`.
+- All existing local branch tips are ancestors of `main`; there were no additional branch commits to merge.
+- Unrelated corpus drafts, unused historical payloads, and private filing correspondence remain local and are not part of this release.
+
 ## Release Scope
 
 - Replace the App icon, Widget marks, website icon, and share-card center mark with the approved A logo.
@@ -28,7 +35,9 @@
 - Compiled assets include the three new App icon appearances, ShareQRCodeMark, ShareSunburstCode, and the preserved ChargeMark.
 - App Store Connect upload succeeded at 11:45:58 China time; export completed successfully. Apple accepted the iOS 26.5 SDK, with a future SDK requirement warning for April 2027.
 - Fresh Lock Screen, Home Screen, and App captures use 1.2.0 (8). The unchanged StandBy view retains the approved December 2 capture.
-- App Store submission evidence will be recorded after completion.
+- App Store Connect processed build ID: `6f23a5ff-d652-4485-86da-f9d14f439cf2`.
+- The processed build's icon preview shows the new A logo.
+- The default 1.2.0 product page and the updated custom product page both contain the new header, search artwork, and four screenshots.
 
 Resource SHA-256 values:
 
@@ -41,10 +50,15 @@ bundled metadata: 68ef30664500d5b428cf7b706e115a431c170915fa3f02ca6a209d0c1ca276
 ## Promotional Product Page
 
 - Existing custom product page: 宣传.
-- App Store Connect record: `d410fed3-0963-4a8a-b221-ae51fd0e34ac`.
+- Previously approved App Store Connect record: `d410fed3-0963-4a8a-b221-ae51fd0e34ac`.
+- Updated App Store Connect record: `4974f5ca-3651-46ed-ba7d-2fd909e5b2ea`.
 - Public page ID: `3819f393-8803-493e-8312-52a9fcc28555`.
-- Observed on December 4: approved, public link enabled, Publish button disabled.
-- Preserve the approved composition while updating affected captures for the new brand.
+- Public URL: `https://apps.apple.com/us/app/oraculo/id6795958533?ppid=3819f393-8803-493e-8312-52a9fcc28555`.
+- The previously approved page's public link was enabled before creating the update.
+- Preserved the approved composition and promotional copy; uploaded the six refreshed images.
+- Preserved all ten selected keywords: 每日一句, 日签, 小组件, 锁屏组件, 色彩, 短句, 桌面组件, 心情, 诗意, 每日.
+- Updated page submitted on 2026-12-04 at 12:13 (Asia/Shanghai); App Store Connect shows Waiting for Review.
+- Apple publishes approved edits automatically at the existing URL, replacing the previous approved page. Reference: `https://developer.apple.com/help/app-store-connect/create-custom-product-pages/configure-multiple-product-page-versions`.
 
 ## Submission Configuration
 
@@ -53,3 +67,32 @@ bundled metadata: 68ef30664500d5b428cf7b706e115a431c170915fa3f02ca6a209d0c1ca276
 - Preserve existing App Store ratings.
 - English review notes: `review-notes-1.2.0.en.md`.
 - Export options: `AppStoreExportOptions.plist`.
+
+## Review Submission Evidence
+
+Both submissions were verified in their App Review detail pages on 2026-12-04:
+
+| Item | Submitted At (Asia/Shanghai) | Submission ID | Observed Status |
+| --- | --- | --- | --- |
+| iOS App 1.2.0 (8) | 2026-12-04 12:13 | `ed894536-20f5-4c59-971c-686daa76ca2e` | Waiting for Review |
+| 宣传 custom product page | 2026-12-04 12:13 | `ac68be83-fa77-4e53-b062-4b7676961dae` | Waiting for Review |
+
+- App review: `https://appstoreconnect.apple.com/apps/6795958533/distribution/reviewsubmissions/details/ed894536-20f5-4c59-971c-686daa76ca2e`.
+- Product page review: `https://appstoreconnect.apple.com/apps/6795958533/distribution/reviewsubmissions/details/ac68be83-fa77-4e53-b062-4b7676961dae`.
+- The product page submission is associated with the existing approved iOS 1.1.0 version and is reviewed separately from the App 1.2.0 submission.
+- Submission is confirmed; Apple approval and public availability of these updates are still pending.
+
+## Website And Corpus Read-Back
+
+Verified the production host `https://oraculo-corpus.vercel.app` after the implementation push:
+
+- Home, privacy, support, and App icon downloads match repository files byte for byte.
+- Corpus CDN verifier passed: release v16, 261 phrases, matching phrase and calendar SHA-256 values.
+- No new corpus publication was needed.
+
+| Production Path | SHA-256 |
+| --- | --- |
+| `/` | `74b223d7cbf0aec9a2226ef2e40217e21af1e00e99325dfec4213b415d622646` |
+| `/privacy/` | `1ac375378577aea5e0356ed5444ee895a8482da19166595adfc7028c4bc26ca0` |
+| `/support/` | `364c14c73e530bb59789ad0383e2931e082ec869a6628442f19bdc3e9b4c0700` |
+| `/assets/app-icon.png` | `4b5a0f27d86598246827803dfc1d9b4ccd2828e8e77b65ab3bf9117ef452994d` |

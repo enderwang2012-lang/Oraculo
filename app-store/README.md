@@ -1,7 +1,9 @@
 # Oraculo App Store Package
 
 This directory contains repository-owned submission material for Oraculo.
-The current repository release candidate is 1.2.0 (8), with corpus/calendar release v16.
+The current submitted release is 1.2.0 (8), with corpus/calendar release v16.
+App 1.2.0 (8) and the updated custom product page "宣传" were submitted on 2026-12-04 at 12:13 (Asia/Shanghai); both show Waiting for Review.
+The App is configured for automatic release after approval. Approved custom product page edits replace the previous page at its existing URL automatically.
 The historical App Store Connect record below is not proof of the current online version.
 On 2026-10-10, 1.1.0 (7) was uploaded and submitted for review; the UI showed "waiting for review".
 See `release-1.1.0.md` for verification and submission identifiers.
@@ -38,7 +40,7 @@ python3 scripts/validate_app_store_assets.py
 - Privacy Policy URL: `https://oraculo-corpus.vercel.app/privacy/`
 - Marketing URL: `https://oraculo-corpus.vercel.app/`
 
-The URLs are submission-ready only after the `public/` directory has been deployed and read back over HTTPS.
+On 2026-12-04, the deployed home, privacy, support, and App icon files were read back over HTTPS and matched this release's repository files byte for byte.
 
 ## Account-Bound Fields
 

@@ -44,7 +44,7 @@ review/ 保存总览、安全区域辅助图及尺寸校验清单；sources/capt
 - https://developer.apple.com/cn/app-store/asset-best-practices/
 - https://developer.apple.com/cn/help/app-store-connect/reference/app-information/creative-assets-specifications
 
-自定产品页面“宣传”的原有素材已获 Apple 批准，页面链接处于启用状态。2026-12-04 导出更新后的 logo 与截图，上传及提交状态以 `app-store/release-1.2.0.md` 为准。
+自定产品页面“宣传”的原有素材已获 Apple 批准，页面链接处于启用状态。2026-12-04 已将更新后的页头、搜索素材及四张截图上传至默认 1.2.0 产品页面和“宣传”新版；两项均于当日 12:13（中国标准时间）提交，当前显示“等待审核”。“宣传”新版批准后自动替换原页面，公开链接保持不变。提交编号和验证记录见 `app-store/release-1.2.0.md`。
 待机显示横图先作为补充素材；与竖图混排的实际展示效果也需在预览里检查。
 
 ## 重新导出
