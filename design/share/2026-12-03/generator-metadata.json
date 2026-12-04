@@ -1,0 +1,17 @@
+{
+  "text": "https://apps.apple.com/app/id6795958533",
+  "format": "json",
+  "version": 1,
+  "level": "M",
+  "levelIndex": 1,
+  "mask": 12,
+  "typebits": 138799,
+  "mode": "ALPHANUMERIC",
+  "transformed": "5M +*-F/P7DQMI71ZCWUODSQW*L5ON9-O343HI1%QT98L",
+  "codewords": 52,
+  "ecCodewords": 17,
+  "size": 600,
+  "style": "classic",
+  "color": "solid",
+  "ghost": 6
+}

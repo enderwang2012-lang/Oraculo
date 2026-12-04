@@ -1,0 +1,22 @@
+{
+  "device": "E07B5A73-7C4D-45C3-A3C1-F0D0D0685F9E",
+  "runtime": "iOS 26.5",
+  "appVersion": "1.2.0 (8)",
+  "capturedAt": "2026-12-04T11:46:55.064051+08:00",
+  "content": {
+    "phraseId": "sb_77",
+    "phraseText": "好事将至",
+    "phraseTextEn": "Good things are on their way",
+    "colorHex": "AB3B3A",
+    "colorName": "shinsyu",
+    "colorCname": "真朱",
+    "colorForeground": "light",
+    "colorFamily": "red",
+    "colorTextMode": "paper",
+    "dayKey": "2026-12-04",
+    "shownAt": 818048815.0640509,
+    "source": "appInteraction",
+    "corpusVersion": 16
+  },
+  "method": "Real simulator screenshot; seeded existing phrase and palette."
+}

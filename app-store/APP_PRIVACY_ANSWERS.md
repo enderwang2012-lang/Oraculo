@@ -29,6 +29,8 @@ No account, name, email address, phone number, contacts, photos, payment data, h
 - Denial behavior: Core App and Widget functions remain available
 - Disable behavior: Location, weather, region, altitude, and geo-cell caches are removed locally
 
+The local screenshot-card feature additionally requests **Photo Library Add Only** permission when the user taps Save Image. It generates and saves a PNG on device, does not read the photo library, and does not upload the screenshot or generated image. Declining permission leaves the rest of the App available. This permission does not add a photos data-collection category.
+
 ## Privacy Manifest
 
 - Required-reason API: UserDefaults, reason `CA92.1`

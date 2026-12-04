@@ -1,14 +1,15 @@
 import SwiftUI
 import UIKit
 
-/// 主 App 品牌标记（与 Widget `WidgetMark` 同源资源）。
+/// 长按交互保留原有层叠印记，与其他位置的单色品牌标志独立。
 struct OraculoMark: View {
     var size: CGFloat = 20
 
     var body: some View {
         Group {
-            if UIImage(named: "WidgetMark", in: .main, compatibleWith: nil) != nil {
-                Image("WidgetMark")
+            if UIImage(named: "ChargeMark", in: .main, compatibleWith: nil) != nil {
+                Image("ChargeMark")
+                    .renderingMode(.original)
                     .resizable()
                     .interpolation(.high)
                     .antialiased(true)

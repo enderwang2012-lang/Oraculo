@@ -1,0 +1,174 @@
+{
+  "status": "selected-shape-local-assets",
+  "selectedVariant": "a",
+  "geometryMatchesCandidateA": true,
+  "iconBackground": "preview-only",
+  "productionAssetsUnchanged": {
+    "ios/Oraculo/Assets.xcassets/AppIcon.appiconset/AppIcon.png": "b5e1f1b362b95f6e4136930bf65471b10bb1ea3fae18c90f3031c9231498ddb8",
+    "ios/OraculoWidget/Assets.xcassets/WidgetMark.imageset/widget-mark@3x.png": "24eded32a521936ef5389f4d7bc9e620a1a04f30ec40477c0aaf73134f46bd15"
+  },
+  "files": [
+    {
+      "file": "app-icon-dark-1024.png",
+      "sha256": "8cd6a4247bd45fad49c52dc0cf0ab3878deacebc9f674ea3292c4eb5ce765548",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "app-icon-light-1024.png",
+      "sha256": "f8c46f34733187a5ba812a1aaf4a336a2058c1919c8f16aedafdc5c95a8348c7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "mark-dark-1024.png",
+      "sha256": "05572b8d3c462464f7afc0f50326c74ea1c99931c1450cf75c76311550c66b08",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "visibleBounds": [
+        161,
+        102,
+        863,
+        922
+      ]
+    },
+    {
+      "file": "mark-dark.svg",
+      "sha256": "3e105b03b8bfc38be03472800f03cb2c9ebcaab60586f4d0e8cf77142b7218a8"
+    },
+    {
+      "file": "mark-light-1024.png",
+      "sha256": "d6dc5aaee050c8ef5b7e3a55f9a01154b8d00bb57e17edddc6b5b42646eee797",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "visibleBounds": [
+        161,
+        102,
+        863,
+        922
+      ]
+    },
+    {
+      "file": "mark-light.svg",
+      "sha256": "bb17e9bc18de446b783711308d47590ffae59e595a5ec240243f1c55ac3fad3d"
+    },
+    {
+      "file": "mark-small-dark.svg",
+      "sha256": "7b2278461d26259ac7bb48eb89d905fddef40a85adbee12995f1aeeee6c25dd8"
+    },
+    {
+      "file": "mark-small-dark@1x.png",
+      "sha256": "ab4a036bc79c8b65993feef7f8b5456fa47bc781a045af4c29d250a3e71b7ed0",
+      "size": [
+        24,
+        24
+      ],
+      "mode": "RGBA",
+      "visibleBounds": [
+        4,
+        2,
+        20,
+        22
+      ]
+    },
+    {
+      "file": "mark-small-dark@2x.png",
+      "sha256": "79c69497ee1b982d123b473c395e67aac5ce40c49ee49fea9bfd9b4e4d2dcd1a",
+      "size": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "visibleBounds": [
+        8,
+        5,
+        40,
+        43
+      ]
+    },
+    {
+      "file": "mark-small-dark@3x.png",
+      "sha256": "716b09131f3660ee49786bf6616a807706537200d28d29dc3e35e0ab167b3ff4",
+      "size": [
+        72,
+        72
+      ],
+      "mode": "RGBA",
+      "visibleBounds": [
+        12,
+        7,
+        60,
+        65
+      ]
+    },
+    {
+      "file": "mark-small-light.svg",
+      "sha256": "43eb50b57ee2dec32ad3c2d6e1fd9740fcddd4e8f62ff3a496181f0a66618ea8"
+    },
+    {
+      "file": "mark-small-light@1x.png",
+      "sha256": "cd2288829e4dbd17159ffdf41f02d1d0d6fa7cdbb6ffdabb52c2837e21f58102",
+      "size": [
+        24,
+        24
+      ],
+      "mode": "RGBA",
+      "visibleBounds": [
+        4,
+        2,
+        20,
+        22
+      ]
+    },
+    {
+      "file": "mark-small-light@2x.png",
+      "sha256": "cc9f60da67d38d93ee88db97f531ac7356fe80ec9f8e8ba243671040bbbea61e",
+      "size": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "visibleBounds": [
+        8,
+        5,
+        40,
+        43
+      ]
+    },
+    {
+      "file": "mark-small-light@3x.png",
+      "sha256": "30e45cc2d04e49afae26af7622fdbece858aba626f9304d9df5e001c04c7f571",
+      "size": [
+        72,
+        72
+      ],
+      "mode": "RGBA",
+      "visibleBounds": [
+        12,
+        7,
+        60,
+        65
+      ]
+    },
+    {
+      "file": "mark-small.svg",
+      "sha256": "7b2278461d26259ac7bb48eb89d905fddef40a85adbee12995f1aeeee6c25dd8"
+    },
+    {
+      "file": "mark.svg",
+      "sha256": "3e105b03b8bfc38be03472800f03cb2c9ebcaab60586f4d0e8cf77142b7218a8"
+    }
+  ]
+}

@@ -10,8 +10,8 @@ settings:
     SWIFT_VERSION: "5.9"
     TARGETED_DEVICE_FAMILY: "1"
     SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
-    MARKETING_VERSION: "1.1.0"
-    CURRENT_PROJECT_VERSION: "7"
+    MARKETING_VERSION: "1.2.0"
+    CURRENT_PROJECT_VERSION: "8"
     DEVELOPMENT_TEAM: "Z2XJ76A563"
     CODE_SIGN_STYLE: Automatic
     ENABLE_USER_SCRIPT_SANDBOXING: YES
@@ -60,6 +60,7 @@ targets:
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
         INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "用于根据你所在的位置、海拔与节气，推荐更契合的一句。"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "用于将你截屏后生成的短句图片保存到相册。"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
     dependencies:
@@ -116,8 +117,8 @@ targets:
         INFOPLIST_FILE: OraculoWidget/Info.plist
         APPLICATION_EXTENSION_API_ONLY: YES
         SKIP_INSTALL: YES
-        MARKETING_VERSION: "1.1.0"
-        CURRENT_PROJECT_VERSION: "7"
+        MARKETING_VERSION: "1.2.0"
+        CURRENT_PROJECT_VERSION: "8"
 
   OraculoUITests:
     type: bundle.ui-testing
@@ -136,6 +137,20 @@ targets:
         SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
         TEST_TARGET_NAME: Oraculo
 
+  OraculoShareTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: OraculoShareTests
+    dependencies:
+      - target: Oraculo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.oraculo.app.ShareTests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+
 schemes:
   Oraculo:
     build:
@@ -148,6 +163,7 @@ schemes:
       config: Debug
       targets:
         - OraculoUITests
+        - OraculoShareTests
     profile:
       config: Release
     analyze:

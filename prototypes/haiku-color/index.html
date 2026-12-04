@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#A5DEE4">
+  <title>Oraculo - Haiku in Color</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #a5dee4;
+      --ink: #202b2a;
+      --secondary: #3b4f4c;
+      --tertiary: #4f6460;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-width: 320px;
+      min-height: 100%;
+      background: var(--background);
+      overflow: hidden;
+    }
+
+    body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: var(--ink);
+    }
+
+    button {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      color: inherit;
+      font: inherit;
+      background: transparent;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .app {
+      position: relative;
+      isolation: isolate;
+      width: 100vw;
+      height: 100svh;
+      min-height: 560px;
+      overflow: hidden;
+      background: var(--background);
+      color: var(--ink);
+      transition: background-color 1600ms ease-in-out, color 900ms ease-in-out;
+    }
+
+    .app::after {
+      position: absolute;
+      z-index: -1;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 28%;
+      background: linear-gradient(to top, color-mix(in srgb, var(--ink) 6%, transparent), transparent);
+      content: "";
+      opacity: 0.17;
+      animation: breathe 5.2s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    .utility-bar {
+      position: absolute;
+      z-index: 10;
+      top: max(16px, env(safe-area-inset-top));
+      right: max(18px, env(safe-area-inset-right));
+      display: flex;
+      gap: 4px;
+    }
+
+    .icon-button {
+      position: relative;
+      display: grid;
+      width: 44px;
+      height: 44px;
+      place-items: center;
+      border-radius: 50%;
+      opacity: 0.56;
+      cursor: pointer;
+      transition: opacity 180ms ease, background-color 180ms ease, transform 180ms ease;
+    }
+
+    .icon-button:hover,
+    .icon-button:focus-visible {
+      background: color-mix(in srgb, var(--ink) 8%, transparent);
+      opacity: 0.9;
+      outline: none;
+    }
+
+    .icon-button:active {
+      transform: scale(0.92);
+    }
+
+    .icon-button svg {
+      width: 19px;
+      height: 19px;
+      stroke-width: 1.7;
+    }
+
+    [data-tooltip]::after {
+      position: absolute;
+      top: calc(100% + 5px);
+      left: 50%;
+      padding: 5px 7px;
+      border-radius: 4px;
+      background: color-mix(in srgb, var(--ink) 88%, transparent);
+      color: var(--background);
+      content: attr(data-tooltip);
+      font-family: "Songti SC", STSong, serif;
+      font-size: 11px;
+      line-height: 1;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, -3px);
+      transition: opacity 160ms ease, transform 160ms ease;
+    }
+
+    [data-tooltip]:hover::after {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .poem-stage {
+      position: absolute;
+      top: 12%;
+      left: 50%;
+      display: flex;
+      width: min(88vw, 560px);
+      height: 49%;
+      align-items: center;
+      justify-content: center;
+      transform: translateX(-50%);
+    }
+
+    .haiku-button {
+      position: relative;
+      display: grid;
+      min-width: 218px;
+      min-height: 330px;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .haiku {
+      display: flex;
+      flex-direction: row-reverse;
+      gap: 22px;
+      align-items: flex-start;
+      justify-content: center;
+      margin: 0;
+      font-family: "Yu Mincho", "Hiragino Mincho ProN", "Hiragino Mincho Pro", serif;
+      font-size: 38px;
+      font-weight: 400;
+      line-height: 1.16;
+      letter-spacing: 0;
+      text-rendering: optimizeLegibility;
+    }
+
+    .haiku-line {
+      display: block;
+      writing-mode: vertical-rl;
+      opacity: 0;
+      transform: translateY(16px);
+    }
+
+    .haiku-button:focus-visible {
+      outline: 1px solid color-mix(in srgb, var(--ink) 46%, transparent);
+      outline-offset: 12px;
+    }
+
+    .reading {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: min(82vw, 520px);
+      color: var(--secondary);
+      font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+      font-size: 12px;
+      line-height: 1.65;
+      text-align: center;
+      opacity: 0;
+      transform: translate(-50%, 7px);
+      transition: opacity 380ms ease, transform 380ms var(--ease-out), color 900ms ease;
+      pointer-events: none;
+    }
+
+    .app.reading-visible .reading {
+      opacity: 0.68;
+      transform: translate(-50%, 0);
+    }
+
+    .signature {
+      position: absolute;
+      left: max(26px, env(safe-area-inset-left));
+      bottom: max(27px, env(safe-area-inset-bottom));
+      display: grid;
+      gap: 2px;
+      color: var(--tertiary);
+      transition: color 900ms ease;
+    }
+
+    .color-name {
+      font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+      font-size: 16px;
+      line-height: 1.3;
+    }
+
+    .color-reading,
+    .color-roman {
+      font-size: 9px;
+      line-height: 1.4;
+      opacity: 0.72;
+    }
+
+    .color-roman {
+      font-size: 8px;
+    }
+
+    .author {
+      position: absolute;
+      right: max(26px, env(safe-area-inset-right));
+      bottom: max(32px, env(safe-area-inset-bottom));
+      color: var(--tertiary);
+      font-family: "Songti SC", STSong, "Hiragino Mincho ProN", serif;
+      font-size: 11px;
+      line-height: 1.4;
+      opacity: 0.72;
+      transition: color 900ms ease;
+    }
+
+    .moment-control {
+      position: absolute;
+      z-index: 4;
+      bottom: max(26px, env(safe-area-inset-bottom));
+      left: 50%;
+      display: grid;
+      width: 64px;
+      height: 64px;
+      place-items: center;
+      border-radius: 50%;
+      cursor: pointer;
+      transform: translateX(-50%);
+      transition: background-color 180ms ease, transform 180ms ease;
+    }
+
+    .moment-control:hover {
+      background: color-mix(in srgb, var(--ink) 7%, transparent);
+    }
+
+    .moment-control:focus-visible {
+      outline: 1px solid color-mix(in srgb, var(--ink) 44%, transparent);
+      outline-offset: 2px;
+    }
+
+    .moment-control:active {
+      transform: translateX(-50%) scale(0.93);
+    }
+
+    .brand-mark {
+      display: block;
+      width: 42px;
+      height: 42px;
+      background: var(--ink);
+      opacity: 0.24;
+      -webkit-mask: url("../../ios/Oraculo/Assets.xcassets/WidgetMark.imageset/widget-mark@3x.png") center / contain no-repeat;
+      mask: url("../../ios/Oraculo/Assets.xcassets/WidgetMark.imageset/widget-mark@3x.png") center / contain no-repeat;
+      transition: background-color 900ms ease, opacity 180ms ease;
+    }
+
+    .moment-control:hover .brand-mark,
+    .moment-control:focus-visible .brand-mark {
+      opacity: 0.48;
+    }
+
+    .moment-control[data-tooltip]::after {
+      top: auto;
+      bottom: calc(100% + 5px);
+    }
+
+    .app.revealing .haiku-line {
+      animation: line-reveal 1150ms var(--ease-out) forwards;
+    }
+
+    .app.revealing .haiku-line:nth-child(2) {
+      animation-delay: 150ms;
+    }
+
+    .app.revealing .haiku-line:nth-child(3) {
+      animation-delay: 320ms;
+    }
+
+    .app.switching .haiku,
+    .app.switching .reading,
+    .app.switching .signature,
+    .app.switching .author {
+      opacity: 0;
+      transition: opacity 280ms ease;
+    }
+
+    @keyframes line-reveal {
+      from {
+        opacity: 0;
+        clip-path: inset(0 0 100% 0);
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        clip-path: inset(0 0 0 0);
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes breathe {
+      from {
+        opacity: 0.1;
+      }
+      to {
+        opacity: 0.22;
+      }
+    }
+
+    @media (max-height: 700px) {
+      .poem-stage {
+        top: 8%;
+        height: 51%;
+      }
+
+      .haiku-button {
+        min-height: 265px;
+      }
+
+      .haiku {
+        gap: 18px;
+        font-size: 31px;
+      }
+
+      .reading {
+        font-size: 10px;
+      }
+
+      .moment-control {
+        width: 54px;
+        height: 54px;
+      }
+
+      .brand-mark {
+        width: 36px;
+        height: 36px;
+      }
+    }
+
+    @media (min-width: 720px) {
+      .poem-stage {
+        top: 11%;
+      }
+
+      .haiku {
+        gap: 26px;
+        font-size: 42px;
+      }
+
+      .signature {
+        left: 38px;
+        bottom: 34px;
+      }
+
+      .author {
+        right: 38px;
+        bottom: 38px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 1ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 1ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="app revealing" id="app">
+    <nav class="utility-bar" aria-label="诗句控制">
+      <button class="icon-button" id="replayButton" type="button" aria-label="重播文字动画" data-tooltip="重播">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
+          <path d="M3 3v5h5"></path>
+        </svg>
+      </button>
+    </nav>
+
+    <section class="poem-stage" aria-live="polite">
+      <button class="haiku-button" id="haikuButton" type="button" aria-label="显示日语读音">
+        <span class="haiku" id="haiku" lang="ja">
+          <span class="haiku-line">古池や</span>
+          <span class="haiku-line">蛙飛びこむ</span>
+          <span class="haiku-line">水の音</span>
+        </span>
+        <span class="reading" id="reading" lang="ja">ふるいけや · かわずとびこむ · みずのおと</span>
+      </button>
+    </section>
+
+    <aside class="signature" aria-label="传统色">
+      <span class="color-name" id="colorName" lang="ja">瓶覗</span>
+      <span class="color-reading" id="colorReading" lang="ja">かめのぞき</span>
+      <span class="color-roman" id="colorRoman">KAMENOZOKI</span>
+    </aside>
+
+    <span class="author" id="author">松尾芭蕉</span>
+
+    <button class="moment-control" id="nextButton" type="button" aria-label="换一首俳句和一种颜色" data-tooltip="换一句">
+      <span class="brand-mark" aria-hidden="true"></span>
+    </button>
+  </main>
+
+  <script>
+    const moments = [
+      {
+        lines: ["古池や", "蛙飛びこむ", "水の音"],
+        reading: "ふるいけや · かわずとびこむ · みずのおと",
+        author: "松尾芭蕉",
+        background: "#A5DEE4",
+        ink: "#202B2A",
+        secondary: "#3B4F4C",
+        tertiary: "#4F6460",
+        colorName: "瓶覗",
+        colorReading: "かめのぞき",
+        colorRoman: "KAMENOZOKI"
+      },
+      {
+        lines: ["夏草や", "兵どもが", "夢の跡"],
+        reading: "なつくさや · つわものどもが · ゆめのあと",
+        author: "松尾芭蕉",
+        background: "#838A2D",
+        ink: "#F7F2E7",
+        secondary: "#F2EDDF",
+        tertiary: "#E9E1D1",
+        colorName: "苔",
+        colorReading: "こけ",
+        colorRoman: "KOKE"
+      },
+      {
+        lines: ["閑さや", "岩にしみ入る", "蝉の声"],
+        reading: "しずけさや · いわにしみいる · せみのこえ",
+        author: "松尾芭蕉",
+        background: "#405B55",
+        ink: "#F8F3E8",
+        secondary: "#ECE7DC",
+        tertiary: "#DDD8CE",
+        colorName: "錆鉄御納戸",
+        colorReading: "さびてつおなんど",
+        colorRoman: "SABITETSUONANDO"
+      }
+    ];
+
+    const app = document.querySelector("#app");
+    const haiku = document.querySelector("#haiku");
+    const haikuButton = document.querySelector("#haikuButton");
+    const reading = document.querySelector("#reading");
+    const author = document.querySelector("#author");
+    const colorName = document.querySelector("#colorName");
+    const colorReading = document.querySelector("#colorReading");
+    const colorRoman = document.querySelector("#colorRoman");
+    const nextButton = document.querySelector("#nextButton");
+    const replayButton = document.querySelector("#replayButton");
+    const themeColor = document.querySelector('meta[name="theme-color"]');
+    let currentIndex = 0;
+
+    function replay() {
+      app.classList.remove("revealing");
+      void app.offsetWidth;
+      app.classList.add("revealing");
+    }
+
+    function renderMoment(index) {
+      const moment = moments[index];
+      app.style.setProperty("--background", moment.background);
+      app.style.setProperty("--ink", moment.ink);
+      app.style.setProperty("--secondary", moment.secondary);
+      app.style.setProperty("--tertiary", moment.tertiary);
+      themeColor.setAttribute("content", moment.background);
+
+      haiku.replaceChildren(...moment.lines.map((line) => {
+        const span = document.createElement("span");
+        span.className = "haiku-line";
+        span.textContent = line;
+        return span;
+      }));
+      reading.textContent = moment.reading;
+      author.textContent = moment.author;
+      colorName.textContent = moment.colorName;
+      colorReading.textContent = moment.colorReading;
+      colorRoman.textContent = moment.colorRoman;
+      haikuButton.setAttribute("aria-label", `显示读音：${moment.reading}`);
+      app.classList.remove("reading-visible");
+      replay();
+    }
+
+    function nextMoment() {
+      app.classList.add("switching");
+      window.setTimeout(() => {
+        currentIndex = (currentIndex + 1) % moments.length;
+        renderMoment(currentIndex);
+        app.classList.remove("switching");
+      }, 300);
+    }
+
+    haikuButton.addEventListener("click", () => {
+      app.classList.toggle("reading-visible");
+      haikuButton.setAttribute(
+        "aria-expanded",
+        String(app.classList.contains("reading-visible"))
+      );
+    });
+    nextButton.addEventListener("click", nextMoment);
+    replayButton.addEventListener("click", replay);
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowRight" || event.key === "ArrowDown") nextMoment();
+      if (event.key.toLowerCase() === "r") replay();
+    });
+  </script>
+</body>
+</html>

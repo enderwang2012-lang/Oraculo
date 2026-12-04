@@ -1,15 +1,18 @@
 # Oraculo App Store Package
 
 This directory contains repository-owned submission material for Oraculo.
-The current repository release candidate is 1.1.0 (7), with corpus/calendar release v13.
+The current repository release candidate is 1.2.0 (8), with corpus/calendar release v16.
 The historical App Store Connect record below is not proof of the current online version.
 On 2026-10-10, 1.1.0 (7) was uploaded and submitted for review; the UI showed "waiting for review".
 See `release-1.1.0.md` for verification and submission identifiers.
+See `release-1.2.0.md` for the current release's build and submission evidence.
 
 ## Ready In Repository
 
 - Simplified Chinese metadata: `metadata/zh-Hans.json`
 - Reviewer instructions: `review-notes.zh-Hans.md`
+- English reviewer instructions: `review-notes-1.2.0.en.md`
+- Current promotional sources and exports: `promotional/2026-12-02/`
 - Privacy questionnaire recommendation: `APP_PRIVACY_ANSWERS.md`
 - Screenshot capture matrix: `screenshots/README.md`
 - Content rights evidence and the Account Holder's completed decision record: `CONTENT_RIGHTS_REVIEW.md`
@@ -21,13 +24,13 @@ Validate the package with:
 python3 scripts/validate_app_store_assets.py
 ```
 
-## App Store Connect Record
+## App Identity
 
 - Primary locale: Simplified Chinese (`zh-Hans`)
 - Bundle ID: `ai.oraculo.app`
 - SKU: `oraculo-ios-001`
-- Version: `1.0.0`
-- Build: `3`
+- Current release version: `1.2.0`
+- Current release build: `8`
 - Price: Free
 - Primary category: Lifestyle
 - Secondary category: Utilities

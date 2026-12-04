@@ -44,7 +44,7 @@ struct LockInlineView: View {
     private let lockTextColor = Color.white
 
     var body: some View {
-        (Text(Image("WidgetMarkInline")) + Text(" ") + Text(entry.phraseText))
+        Label(entry.phraseText, image: "WidgetMarkInline")
             .foregroundStyle(lockTextColor)
             .lineLimit(1)
     }
@@ -56,8 +56,7 @@ struct LockRectangularView: View {
 
     var body: some View {
         HStack(alignment: .center, spacing: 8) {
-            OraculoWidgetMark(size: 56, emphasized: true)
-                .offset(y: -6)
+            OraculoWidgetMark(size: 36, emphasized: true)
                 .layoutPriority(1)
                 .foregroundStyle(lockTextColor)
 

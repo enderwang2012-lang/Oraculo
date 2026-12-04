@@ -23,8 +23,10 @@ if not inline_match:
 
 inline_block = inline_match.group("body")
 check("inline binds text to entry.phraseText", "entry.phraseText" in inline_block)
-check("inline uses WidgetMarkInline text image", 'Text(Image("WidgetMarkInline"))' in inline_block and "Text(entry.phraseText)" in inline_block)
-check("inline avoids Label", "Label" not in inline_block)
+check(
+    "inline uses system Label for the phrase and WidgetMarkInline",
+    'Label(entry.phraseText, image: "WidgetMarkInline")' in inline_block,
+)
 check("inline avoids custom title/icon closures", 'OraculoTypography.styledText' not in inline_block)
 check("inline avoids HStack", "HStack" not in inline_block)
 check("inline lock text is pure white", "lockTextColor = Color.white" in inline_block)
@@ -47,15 +49,36 @@ check("rectangular lock text avoids opacity", ".opacity" not in rect_block)
 
 sync_path = Path("ios/Shared/DailyOracle.swift")
 sync_source = sync_path.read_text()
-sync_match = re.search(r"func\s+syncDisplayedMoment\(_\s+moment:\s+OracleMoment\)\s*\{(?P<body>.*?)\n    \}", sync_source, re.S)
+sync_match = re.search(r"func\s+syncDisplayedMoment\s*\([^)]*\)\s*\{(?P<body>.*?)\n    \}", sync_source, re.S)
 if not sync_match:
     print("FAIL: syncDisplayedMoment block not found", file=sys.stderr)
     sys.exit(1)
 
-sync_body = sync_match.group("body")
-reload_index = sync_body.find("WidgetTimelineRefresher.reloadAllIfPossible()")
-sync_index = sync_body.find("defaults.synchronize()")
-check("shared defaults are flushed before widget reload", sync_index != -1 and reload_index != -1 and sync_index < reload_index)
+check(
+    "displayed moment delegates to shared store",
+    "SharedOracleMomentStore.shared.save(" in sync_match.group("body"),
+)
+store_source = Path("ios/Shared/SharedOracleMomentStore.swift").read_text()
+save_match = re.search(
+    r"func\s+save\s*\(\s*moment:\s*OracleMoment,.*?\)\s*\{(?P<body>.*?)\n    \}",
+    store_source,
+    re.S,
+)
+persist_match = re.search(
+    r"func\s+save\(_\s+shared:\s+SharedOracleMoment\)\s*\{(?P<body>.*?)\n    \}",
+    store_source,
+    re.S,
+)
+save_body = save_match.group("body") if save_match else ""
+persist_body = persist_match.group("body") if persist_match else ""
+save_index = save_body.find("save(shared)")
+reload_index = save_body.find("WidgetTimelineRefresher.reloadAllIfPossible()")
+check(
+    "shared defaults are flushed before widget reload",
+    save_index != -1
+    and reload_index > save_index
+    and "defaults?.synchronize()" in persist_body,
+)
 
 for asset_path in [
     Path("ios/OraculoWidget/Assets.xcassets/WidgetMarkInline.imageset/Contents.json"),
@@ -69,12 +92,12 @@ for asset_path in [
     )
 
 for image_path, expected_size in [
-    (Path("ios/OraculoWidget/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline.png"), 20),
-    (Path("ios/OraculoWidget/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@2x.png"), 40),
-    (Path("ios/OraculoWidget/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@3x.png"), 60),
-    (Path("ios/Oraculo/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline.png"), 20),
-    (Path("ios/Oraculo/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@2x.png"), 40),
-    (Path("ios/Oraculo/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@3x.png"), 60),
+    (Path("ios/OraculoWidget/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline.png"), 22),
+    (Path("ios/OraculoWidget/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@2x.png"), 44),
+    (Path("ios/OraculoWidget/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@3x.png"), 66),
+    (Path("ios/Oraculo/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline.png"), 22),
+    (Path("ios/Oraculo/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@2x.png"), 44),
+    (Path("ios/Oraculo/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@3x.png"), 66),
 ]:
     if image_path.exists():
         with image_path.open("rb") as image_file:

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "app-red.png",
+    "modifiedAt": "2026-12-04T11:50:00.128450+08:00",
+    "size": [
+      1206,
+      2622
+    ],
+    "sha256": "608efee5dd1a1f39a24a1ee9df29388b0b27bf5db7d9490154964f0bc68b61ff",
+    "method": "Native iPhone 17 Pro simulator screenshot, iOS 26.5."
+  },
+  {
+    "file": "home.png",
+    "modifiedAt": "2026-12-04T11:46:56.669767+08:00",
+    "size": [
+      1206,
+      2622
+    ],
+    "sha256": "2c914f912593922014582c58bd6c0d203e6047b8e4a1d7c97310e91a46c0028f",
+    "method": "Native iPhone 17 Pro simulator screenshot, iOS 26.5."
+  },
+  {
+    "file": "lock.png",
+    "modifiedAt": "2026-12-04T11:48:29.389939+08:00",
+    "size": [
+      1206,
+      2622
+    ],
+    "sha256": "52dc1b1c40547fbcad5520b6db7dd84d4cb62f6f363dce916c1099c61dfbee21",
+    "method": "Native iPhone 17 Pro simulator screenshot, iOS 26.5."
+  },
+  {
+    "file": "standby.png",
+    "modifiedAt": "2026-12-02T17:45:25.532604+08:00",
+    "size": [
+      1206,
+      2622
+    ],
+    "sha256": "0e639886059cc4dfdcd6ef76a257fa29f76bdd423d8a800061514f097b4b627c",
+    "method": "Native iPhone 17 Pro simulator screenshot, iOS 26.5."
+  }
+]

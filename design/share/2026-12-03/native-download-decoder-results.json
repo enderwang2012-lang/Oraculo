@@ -1,0 +1,157 @@
+{
+  "expected": "https://apps.apple.com/app/id6795958533",
+  "decoder": "https://wx.xbao.fun/api/decode",
+  "note": "Format-specific decoder results do not establish iPhone Camera or WeChat compatibility.",
+  "rows": [
+    {
+      "color": "pink",
+      "sample": "stamp-160",
+      "preprocessing": "none",
+      "passed": true,
+      "result": {
+        "status": 200,
+        "family": "WX_CODE",
+        "version": 1,
+        "ecLevel": "M",
+        "mask": 12,
+        "typebits": 138799,
+        "mode": "ALPHANUMERIC",
+        "count": 45,
+        "qrText": "5M +*-F/P7DQMI71ZCWUODSQW*L5ON9-O343HI1%QT98L",
+        "payload": "https://apps.apple.com/app/id6795958533",
+        "corrections": 0,
+        "box": {
+          "x": 0.496875,
+          "y": 0.496875,
+          "rx": 0.5088538336431743,
+          "ry": 0.5088538336431743
+        }
+      }
+    },
+    {
+      "color": "pink",
+      "sample": "card-1200-png",
+      "preprocessing": "none",
+      "passed": true,
+      "result": {
+        "status": 200,
+        "family": "WX_CODE",
+        "version": 1,
+        "ecLevel": "M",
+        "mask": 12,
+        "typebits": 138799,
+        "mode": "ALPHANUMERIC",
+        "count": 45,
+        "qrText": "5M +*-F/P7DQMI71ZCWUODSQW*L5ON9-O343HI1%QT98L",
+        "payload": "https://apps.apple.com/app/id6795958533",
+        "corrections": 0,
+        "box": {
+          "x": 0.4995833333333333,
+          "y": 0.8834375,
+          "rx": 0.0681767910090753,
+          "ry": 0.05113259325680647
+        }
+      }
+    },
+    {
+      "color": "pink",
+      "sample": "card-600-jpeg65",
+      "preprocessing": "none",
+      "passed": false,
+      "result": {
+        "status": 400,
+        "error": "未找到葵花码的 3 组定位图案"
+      }
+    },
+    {
+      "color": "green",
+      "sample": "stamp-160",
+      "preprocessing": "none",
+      "passed": false,
+      "result": {
+        "status": 400,
+        "error": "未找到葵花码的 3 组定位图案"
+      }
+    },
+    {
+      "color": "green",
+      "sample": "stamp-160",
+      "preprocessing": "invert-pixels",
+      "passed": true,
+      "result": {
+        "status": 200,
+        "family": "WX_CODE",
+        "version": 1,
+        "ecLevel": "M",
+        "mask": 12,
+        "typebits": 138799,
+        "mode": "ALPHANUMERIC",
+        "count": 45,
+        "qrText": "5M +*-F/P7DQMI71ZCWUODSQW*L5ON9-O343HI1%QT98L",
+        "payload": "https://apps.apple.com/app/id6795958533",
+        "corrections": 0,
+        "box": {
+          "x": 0.496875,
+          "y": 0.496875,
+          "rx": 0.5088538336431743,
+          "ry": 0.5088538336431743
+        }
+      }
+    },
+    {
+      "color": "green",
+      "sample": "card-1200-png",
+      "preprocessing": "none",
+      "passed": false,
+      "result": {
+        "status": 400,
+        "error": "未找到葵花码的 3 组定位图案"
+      }
+    },
+    {
+      "color": "green",
+      "sample": "card-1200-png",
+      "preprocessing": "invert-pixels",
+      "passed": true,
+      "result": {
+        "status": 200,
+        "family": "WX_CODE",
+        "version": 1,
+        "ecLevel": "M",
+        "mask": 12,
+        "typebits": 138799,
+        "mode": "ALPHANUMERIC",
+        "count": 45,
+        "qrText": "5M +*-F/P7DQMI71ZCWUODSQW*L5ON9-O343HI1%QT98L",
+        "payload": "https://apps.apple.com/app/id6795958533",
+        "corrections": 0,
+        "box": {
+          "x": 0.4995833333333333,
+          "y": 0.8834375,
+          "rx": 0.06819964745578985,
+          "ry": 0.05114973559184238
+        }
+      }
+    },
+    {
+      "color": "green",
+      "sample": "card-600-jpeg65",
+      "preprocessing": "none",
+      "passed": false,
+      "result": {
+        "status": 400,
+        "error": "未找到葵花码的 3 组定位图案"
+      }
+    },
+    {
+      "color": "green",
+      "sample": "card-600-jpeg65",
+      "preprocessing": "invert-pixels",
+      "passed": false,
+      "result": {
+        "status": 400,
+        "error": "未找到葵花码的 3 组定位图案"
+      }
+    }
+  ]
+}

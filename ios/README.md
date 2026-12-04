@@ -55,6 +55,29 @@ cd ios
 DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcrun swift test
 ```
 
+截屏分享的导出、二维码识别和界面通知测试位于 `OraculoShareTests`：
+
+```bash
+xcodebuild -project Oraculo.xcodeproj -scheme Oraculo \
+  -destination 'platform=iOS Simulator,name=iPhone 17 Pro' \
+  -only-testing:OraculoShareTests \
+  -only-testing:OraculoUITests/ScreenshotShareUITests test
+```
+
+相册写入测试需要模拟器已允许添加照片；未授权时会跳过该项。真机还需验收实际截屏通知、
+首次保存的相册授权弹窗、拒绝后重试，以及系统截屏编辑器关闭后的预览时序。
+
+普通截屏分享在 Debug 和 Release 中均使用居中圆形放射码，使用本地
+`ShareSunburstCode` 透明遮罩和 `ShareQRCodeMark` 着色，不调用在线生成服务。
+2026-12-03 用户实测反馈：微信相机扫码和图片识别均可识别，苹果相机无法识别；
+尚未单独确认识别后的下载页跳转，以及压缩转发后的兼容性。
+标准 QR 渲染器保留为内部备用方案，其自动化识别测试不代表圆码的兼容性。
+Debug 启动参数 `--preview-screenshot-share` 和 `--preview-sunburst-share`
+均打开正常圆码分享预览。样张和验证说明位于 `output/screenshot-share-2026-12-03/`。
+
+保存的 PNG 保留圆角透明通道。原图四个角的 alpha 为 0；接收端如果将透明区
+铺在白底显示或扁平化，会出现白角。该现象不能仅凭显示结果判定为 PNG 格式错误。
+
 ## 工程结构
 
 | 路径 | 说明 |

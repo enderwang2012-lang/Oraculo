@@ -64,6 +64,17 @@
                ReferencedContainer = "container:Oraculo.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "901E5F0250D61ED278AB66EF"
+               BuildableName = "OraculoShareTests.xctest"
+               BlueprintName = "OraculoShareTests"
+               ReferencedContainer = "container:Oraculo.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
       <CommandLineArguments>
       </CommandLineArguments>

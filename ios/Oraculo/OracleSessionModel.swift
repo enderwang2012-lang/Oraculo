@@ -40,6 +40,8 @@ final class OracleSessionModel: ObservableObject {
 
     private var chargeRefreshTask: Task<Void, Never>?
     private var displayedCorpusVersion = PhraseStore.shared.activeCorpusVersion
+    private var isSharingScreenshot = false
+    private var transitionID = UUID()
 
 
 
@@ -80,7 +82,7 @@ final class OracleSessionModel: ObservableObject {
 
     /// 从后台回前台（含 Widget 点开）：采用 Widget 当前句，并重播同一句的入场动画。
     func refreshOnResumeFromBackground() {
-        guard !isTransitioning else { return }
+        guard !isTransitioning, !isSharingScreenshot else { return }
 
         if !hasPresentedOnce {
             refreshOnOpen()
@@ -105,7 +107,7 @@ final class OracleSessionModel: ObservableObject {
     }
 
     func refreshOnOpen() {
-        guard !isTransitioning else { return }
+        guard !isTransitioning, !isSharingScreenshot else { return }
 
         if !hasPresentedOnce {
 
@@ -129,6 +131,7 @@ final class OracleSessionModel: ObservableObject {
     /// 长按蓄力：与再次进入前台相同的全套 crossfade（需已完成首屏呈现）。
     /// `onPhraseReplaced` 只在新文字真正替换到界面后调用。
     func refreshOnCharge(onPhraseReplaced: @escaping () -> Void = {}) {
+        guard !isSharingScreenshot else { return }
         chargeRefreshTask?.cancel()
 
         if isTransitioning {
@@ -172,6 +175,8 @@ final class OracleSessionModel: ObservableObject {
 
     private func presentInitialOpen(to next: OracleMoment) {
 
+        let currentTransitionID = UUID()
+        transitionID = currentTransitionID
         isTransitioning = true
 
         overlayColor = next.nipponColor
@@ -208,7 +213,7 @@ final class OracleSessionModel: ObservableObject {
 
         DispatchQueue.main.asyncAfter(deadline: .now() + OraculoMotion.backgroundCrossfade) { [weak self] in
 
-            guard let self else { return }
+            guard let self, self.transitionID == currentTransitionID else { return }
 
             self.baseColor = next.nipponColor
 
@@ -222,7 +227,8 @@ final class OracleSessionModel: ObservableObject {
 
         DispatchQueue.main.asyncAfter(deadline: .now() + OraculoMotion.transitionLock) { [weak self] in
 
-            self?.isTransitioning = false
+            guard let self, self.transitionID == currentTransitionID else { return }
+            self.isTransitioning = false
 
         }
 
@@ -235,6 +241,8 @@ final class OracleSessionModel: ObservableObject {
         onPhraseReplaced: @escaping () -> Void = {}
     ) {
         guard next != moment else { return }
+        let currentTransitionID = UUID()
+        transitionID = currentTransitionID
         isTransitioning = true
         overlayColor = next.nipponColor
 
@@ -262,7 +270,7 @@ final class OracleSessionModel: ObservableObject {
 
         DispatchQueue.main.asyncAfter(deadline: .now() + OraculoMotion.phraseSwapDelay) { [weak self] in
 
-            guard let self else { return }
+            guard let self, self.transitionID == currentTransitionID else { return }
 
             self.applyMoment(next)
             onPhraseReplaced()
@@ -291,7 +299,7 @@ final class OracleSessionModel: ObservableObject {
 
         DispatchQueue.main.asyncAfter(deadline: .now() + OraculoMotion.backgroundCrossfade) { [weak self] in
 
-            guard let self else { return }
+            guard let self, self.transitionID == currentTransitionID else { return }
 
             self.baseColor = next.nipponColor
 
@@ -305,7 +313,8 @@ final class OracleSessionModel: ObservableObject {
 
         DispatchQueue.main.asyncAfter(deadline: .now() + OraculoMotion.transitionLock) { [weak self] in
 
-            self?.isTransitioning = false
+            guard let self, self.transitionID == currentTransitionID else { return }
+            self.isTransitioning = false
 
         }
 
@@ -317,6 +326,24 @@ final class OracleSessionModel: ObservableObject {
         moment = next
         displayedCorpusVersion = PhraseStore.shared.activeCorpusVersion
         dailyOracle.syncDisplayedMoment(next, recordExposure: true)
+    }
+
+    func beginScreenshotShare() {
+        guard !isSharingScreenshot else { return }
+        isSharingScreenshot = true
+        transitionID = UUID()
+        chargeRefreshTask?.cancel()
+        chargeRefreshTask = nil
+        isTransitioning = false
+        var transaction = Transaction()
+        transaction.disablesAnimations = true
+        withTransaction(transaction) {
+            ensureCurrentMomentFullyVisible()
+        }
+    }
+
+    func endScreenshotShare() {
+        isSharingScreenshot = false
     }
 
     private func restoreDisplayedMoment(_ restored: OracleMoment) {

@@ -1,0 +1,62 @@
+[
+  {
+    "file": "01-header-3840x1646.png",
+    "size": [
+      3840,
+      1646
+    ],
+    "mode": "RGB",
+    "hasAlpha": false,
+    "sha256": "4122d32fed0571f1928d8233a5cb6bc3ab590ab92441214db65cdaf1a8d796ad"
+  },
+  {
+    "file": "02-search-3840x2560.png",
+    "size": [
+      3840,
+      2560
+    ],
+    "mode": "RGB",
+    "hasAlpha": false,
+    "sha256": "3b14a57a7902088588caa767f632a5429df6e4fa58c7db342daf83d1262e6916"
+  },
+  {
+    "file": "03-lock-screen-1206x2622.png",
+    "size": [
+      1206,
+      2622
+    ],
+    "mode": "RGB",
+    "hasAlpha": false,
+    "sha256": "a5eb79c53bd02d900787441ccebee6d7abfe1dcfc8ef8415b66f3090877fa716"
+  },
+  {
+    "file": "04-home-screen-1206x2622.png",
+    "size": [
+      1206,
+      2622
+    ],
+    "mode": "RGB",
+    "hasAlpha": false,
+    "sha256": "cceca10a84ced4eb2afa32eee3e5c1dff0c0be762ed4e12bf3796e9ab5dfed20"
+  },
+  {
+    "file": "05-change-phrase-1206x2622.png",
+    "size": [
+      1206,
+      2622
+    ],
+    "mode": "RGB",
+    "hasAlpha": false,
+    "sha256": "45b70a347ed3473b9fde50fd1838ba703c0709564513916c02d5c947c02d6c11"
+  },
+  {
+    "file": "06-standby-2622x1206.png",
+    "size": [
+      2622,
+      1206
+    ],
+    "mode": "RGB",
+    "hasAlpha": false,
+    "sha256": "855bc6bd8403429478744dc12bcc7179c2e8b93116b7a4953aedd948161c2fc2"
+  }
+]

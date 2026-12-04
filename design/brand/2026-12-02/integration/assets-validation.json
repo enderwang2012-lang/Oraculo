@@ -1,0 +1,334 @@
+{
+  "selectedVariant": "a",
+  "files": [
+    {
+      "file": "ios/Oraculo/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "4b5a0f27d86598246827803dfc1d9b4ccd2828e8e77b65ab3bf9117ef452994d"
+    },
+    {
+      "file": "ios/Oraculo/Assets.xcassets/AppIcon.appiconset/AppIcon-dark.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "1a445874d2dfb8473265d39728a034ec6d2869c9a7597f0ea6252c01c9ae680c",
+      "visibleBounds": [
+        220,
+        172,
+        804,
+        852
+      ]
+    },
+    {
+      "file": "ios/Oraculo/Assets.xcassets/AppIcon.appiconset/AppIcon-tinted.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "47b2ab17cb5c3cb5fc4b931631a8be30431673e559a1e1fd1131c77300809688"
+    },
+    {
+      "file": "ios/Oraculo/Assets.xcassets/WidgetMark.imageset/widget-mark.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "204106534f93ac94a62b340855395300336113156b558c059f4dea66720887cc",
+      "visibleBounds": [
+        20,
+        13,
+        108,
+        115
+      ]
+    },
+    {
+      "file": "ios/Oraculo/Assets.xcassets/WidgetMark.imageset/widget-mark@2x.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sha256": "786ed551b5d24a3f40ae2c63dc67968445b44a7f498e5ad105a0a1419f8d60e4",
+      "visibleBounds": [
+        40,
+        26,
+        216,
+        230
+      ]
+    },
+    {
+      "file": "ios/Oraculo/Assets.xcassets/WidgetMark.imageset/widget-mark@3x.png",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "sha256": "39888067f94272e0982869e0235b60f777d5abcfd104b0fc2948404b7137efa7",
+      "visibleBounds": [
+        60,
+        38,
+        324,
+        346
+      ]
+    },
+    {
+      "file": "ios/Oraculo/Assets.xcassets/WidgetMarkSmall.imageset/widget-mark-small.png",
+      "size": [
+        40,
+        40
+      ],
+      "mode": "RGBA",
+      "sha256": "c5f05c6f88910539ce278f6808292aa0722d4c34fc3f17d6a8b05171963eb004",
+      "visibleBounds": [
+        6,
+        4,
+        34,
+        36
+      ]
+    },
+    {
+      "file": "ios/Oraculo/Assets.xcassets/WidgetMarkSmall.imageset/widget-mark-small@2x.png",
+      "size": [
+        80,
+        80
+      ],
+      "mode": "RGBA",
+      "sha256": "234845f082680b9117a08c11753f8a4072a95c0874e2f2f1df90e33c112b0b27",
+      "visibleBounds": [
+        13,
+        8,
+        67,
+        72
+      ]
+    },
+    {
+      "file": "ios/Oraculo/Assets.xcassets/WidgetMarkSmall.imageset/widget-mark-small@3x.png",
+      "size": [
+        120,
+        120
+      ],
+      "mode": "RGBA",
+      "sha256": "896d2942705ec9258beefb8ce1623cf572500b559b3bb1fe869bc67635918527",
+      "visibleBounds": [
+        19,
+        12,
+        101,
+        108
+      ]
+    },
+    {
+      "file": "ios/Oraculo/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline.png",
+      "size": [
+        22,
+        22
+      ],
+      "mode": "RGBA",
+      "sha256": "32b18b52f6a3f00f1038db870dc40d5442524611517c2e6350c5565a9204b819",
+      "visibleBounds": [
+        4,
+        3,
+        18,
+        21
+      ]
+    },
+    {
+      "file": "ios/Oraculo/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@2x.png",
+      "size": [
+        44,
+        44
+      ],
+      "mode": "RGBA",
+      "sha256": "415979264ce1aae5db3a964a8e233266084ac5fea0eb02407428b7409a482196",
+      "visibleBounds": [
+        7,
+        7,
+        37,
+        42
+      ]
+    },
+    {
+      "file": "ios/Oraculo/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@3x.png",
+      "size": [
+        66,
+        66
+      ],
+      "mode": "RGBA",
+      "sha256": "5d5b1011533f1a3e04a4e0422a04b62d9ba22e30b62b745f2c96f1684666902c",
+      "visibleBounds": [
+        11,
+        10,
+        55,
+        63
+      ]
+    },
+    {
+      "file": "ios/OraculoWidget/Assets.xcassets/WidgetMark.imageset/widget-mark.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "204106534f93ac94a62b340855395300336113156b558c059f4dea66720887cc",
+      "visibleBounds": [
+        20,
+        13,
+        108,
+        115
+      ]
+    },
+    {
+      "file": "ios/OraculoWidget/Assets.xcassets/WidgetMark.imageset/widget-mark@2x.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sha256": "786ed551b5d24a3f40ae2c63dc67968445b44a7f498e5ad105a0a1419f8d60e4",
+      "visibleBounds": [
+        40,
+        26,
+        216,
+        230
+      ]
+    },
+    {
+      "file": "ios/OraculoWidget/Assets.xcassets/WidgetMark.imageset/widget-mark@3x.png",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "sha256": "39888067f94272e0982869e0235b60f777d5abcfd104b0fc2948404b7137efa7",
+      "visibleBounds": [
+        60,
+        38,
+        324,
+        346
+      ]
+    },
+    {
+      "file": "ios/OraculoWidget/Assets.xcassets/WidgetMarkSmall.imageset/widget-mark-small.png",
+      "size": [
+        40,
+        40
+      ],
+      "mode": "RGBA",
+      "sha256": "c5f05c6f88910539ce278f6808292aa0722d4c34fc3f17d6a8b05171963eb004",
+      "visibleBounds": [
+        6,
+        4,
+        34,
+        36
+      ]
+    },
+    {
+      "file": "ios/OraculoWidget/Assets.xcassets/WidgetMarkSmall.imageset/widget-mark-small@2x.png",
+      "size": [
+        80,
+        80
+      ],
+      "mode": "RGBA",
+      "sha256": "234845f082680b9117a08c11753f8a4072a95c0874e2f2f1df90e33c112b0b27",
+      "visibleBounds": [
+        13,
+        8,
+        67,
+        72
+      ]
+    },
+    {
+      "file": "ios/OraculoWidget/Assets.xcassets/WidgetMarkSmall.imageset/widget-mark-small@3x.png",
+      "size": [
+        120,
+        120
+      ],
+      "mode": "RGBA",
+      "sha256": "896d2942705ec9258beefb8ce1623cf572500b559b3bb1fe869bc67635918527",
+      "visibleBounds": [
+        19,
+        12,
+        101,
+        108
+      ]
+    },
+    {
+      "file": "ios/OraculoWidget/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline.png",
+      "size": [
+        22,
+        22
+      ],
+      "mode": "RGBA",
+      "sha256": "32b18b52f6a3f00f1038db870dc40d5442524611517c2e6350c5565a9204b819",
+      "visibleBounds": [
+        4,
+        3,
+        18,
+        21
+      ]
+    },
+    {
+      "file": "ios/OraculoWidget/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@2x.png",
+      "size": [
+        44,
+        44
+      ],
+      "mode": "RGBA",
+      "sha256": "415979264ce1aae5db3a964a8e233266084ac5fea0eb02407428b7409a482196",
+      "visibleBounds": [
+        7,
+        7,
+        37,
+        42
+      ]
+    },
+    {
+      "file": "ios/OraculoWidget/Assets.xcassets/WidgetMarkInline.imageset/widget-mark-inline@3x.png",
+      "size": [
+        66,
+        66
+      ],
+      "mode": "RGBA",
+      "sha256": "5d5b1011533f1a3e04a4e0422a04b62d9ba22e30b62b745f2c96f1684666902c",
+      "visibleBounds": [
+        11,
+        10,
+        55,
+        63
+      ]
+    },
+    {
+      "file": "public/assets/app-icon.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "4b5a0f27d86598246827803dfc1d9b4ccd2828e8e77b65ab3bf9117ef452994d"
+    }
+  ],
+  "originalChargeMarkSHA256": {
+    "charge-mark.png": "b61a100e6ed6912f212ed2a1c8a5d393b46014c77a98d4892b77681db3e2cc30",
+    "charge-mark@2x.png": "3682c14ebf0ff7e93593e4ab60c80e464bba5297184f083ab0a0f72126bd732b",
+    "charge-mark@3x.png": "24eded32a521936ef5389f4d7bc9e620a1a04f30ec40477c0aaf73134f46bd15"
+  },
+  "layout": {
+    "appChargeMark": "original-layered-asset",
+    "appChargeMarkFrame": 108.8,
+    "lockRectangularMarkFrame": 36,
+    "lockRectangularMarkVisibleHeight": 28.8,
+    "lockInlineLayout": "system-label",
+    "lockInlineCanvasPoints": [
+      22,
+      22
+    ],
+    "lockInlineArtworkDownshiftPoints": 1.1
+  }
+}

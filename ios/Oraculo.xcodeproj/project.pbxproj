@@ -24,6 +24,7 @@
 		18D2EC0865878B3B58E2A704 /* PhrasePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62B994708A0A24C4ABDFE9E8 /* PhrasePicker.swift */; };
 		1E35D3C02E8B3602D4892A3F /* OraculoInteractionHint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DDAC6921632C4B92DBF613C /* OraculoInteractionHint.swift */; };
 		1EC1265B4FA0254AF0FFEDCD /* DailyOracle.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8EE75B9B90AB6BCFF5E4178 /* DailyOracle.swift */; };
+		20CF458FE76C9A967E1CE87F /* ScreenshotShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82112220A784BBE9B98235B9 /* ScreenshotShareSheet.swift */; };
 		21C7B007417819D0535E9DE5 /* PhraseColorHint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 214ACCA7AC9831E4C61B7C66 /* PhraseColorHint.swift */; };
 		265469DAC66B6FD66342DE7D /* OraculoWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BCEA231A7BD4F5C018F4E4D1 /* OraculoWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		296E5AC40BD033DA313B8695 /* PhraseFreshnessScorer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F2B94458273199345BC79BC /* PhraseFreshnessScorer.swift */; };
@@ -54,6 +55,7 @@
 		5C36535E25BE8F5C5CA550F0 /* CorpusReleaseStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6966A5E7C585CDE616A2287B /* CorpusReleaseStorage.swift */; };
 		5D238DA9106F7AA361835970 /* OraculoHaptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93B802ABB90B875F120C6B7A /* OraculoHaptics.swift */; };
 		5D45D096577576250C80A378 /* PhraseDateBindingSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00E33A9CEB8763A9309FCED /* PhraseDateBindingSelector.swift */; };
+		60BEFEA3EF0FBB9B49905F4D /* ScreenshotShareUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8146E58DD8E828525E350E63 /* ScreenshotShareUITests.swift */; };
 		611CAEBB296395313279193F /* InstallID.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57226918A5A06E7EC7A7F67C /* InstallID.swift */; };
 		618AFA79F60A3B203B295E63 /* PhraseSelectionSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646DE0F86733FAC7C6389960 /* PhraseSelectionSource.swift */; };
 		63298F02CCBAB69F00656142 /* PhraseFreshness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4127D6FC5158C46C292FD2D6 /* PhraseFreshness.swift */; };
@@ -81,6 +83,7 @@
 		969B78944E1E12E16BFE7B00 /* PhraseExposureHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77D820DD282CF53514B7419 /* PhraseExposureHistory.swift */; };
 		97175E0A08BF22B742A8D4B8 /* NipponColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD84A3B3FB7271A3CF71CC13 /* NipponColor.swift */; };
 		98BE89A8CB2C976807D9D00C /* GeoContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67BE81D03B4E3717E2FCDF00 /* GeoContext.swift */; };
+		99D56B54124B90E67B808A99 /* ScreenshotShareTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED8919F3F5DEAC0DD6F10291 /* ScreenshotShareTests.swift */; };
 		9C59D01B8A30316934EA7A10 /* nippon_colors.json in Resources */ = {isa = PBXBuildFile; fileRef = 286579DA06CDDDB0EA595726 /* nippon_colors.json */; };
 		9FBD9AD31A21D099D64E875E /* LocationContextProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6B680DCBAEC6D0DBA2A9B5C /* LocationContextProvider.swift */; };
 		A8434984152A76763F211316 /* Phrase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257B38E6910C176109E3CB8E /* Phrase.swift */; };
@@ -89,6 +92,7 @@
 		B182F3AFC81E6D1CC2E09B52 /* OraculoMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7569E583A1F18B88C36601B1 /* OraculoMotion.swift */; };
 		B1D05D05A52B5E42D20AA63E /* Phrase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257B38E6910C176109E3CB8E /* Phrase.swift */; };
 		B3B3471155B47F77C785CB92 /* FestivalCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68B3EC9AF6A99A30E37A42D4 /* FestivalCalendar.swift */; };
+		B3C02F35BA277ED966C55406 /* ScreenshotShareCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = C17621127B8B268BBD99328D /* ScreenshotShareCard.swift */; };
 		B9EB805B4603EBA5B4A9000D /* AppLaunchPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F7951F118C25575EC678C /* AppLaunchPolicy.swift */; };
 		BE0218A5FB25CBAB13B7645C /* ContextSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FE4DF5D6491B8052C1073B3 /* ContextSnapshot.swift */; };
 		BED82787C2528440F0B2B154 /* WeatherContextCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2929CF705C79418BF7AFD11A /* WeatherContextCache.swift */; };
@@ -128,11 +132,19 @@
 		ECB30685DE62DF9B2EA5B58B /* OracleSessionModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB796BF371257D36B81A6F8 /* OracleSessionModel.swift */; };
 		F18D4AA586A81FB5E18B4C97 /* LiveClockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 992B199119608953BFB47C6A /* LiveClockView.swift */; };
 		F20318F1A27850D610ECD789 /* GeoCoordinateMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16A31BFEE1A3EFB86616C5FA /* GeoCoordinateMapper.swift */; };
+		F7912A268CA7B3D060EF2281 /* ScreenshotShareController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E815C94D67CEF8CAA753BB2F /* ScreenshotShareController.swift */; };
 		F83EC82CB5C7B7618C08F34C /* NipponColorStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5763DB9446B36D8B92372F9 /* NipponColorStore.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
 		64F57E864E873F5FC993673C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9CC6A47BF4A46710A80032A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4482053E2B55B376443B8064;
+			remoteInfo = Oraculo;
+		};
+		7C260AF89C57033971BF09FA /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 9CC6A47BF4A46710A80032A7 /* Project object */;
 			proxyType = 1;
@@ -163,6 +175,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		0854DED830E001BD9FC21C4E /* OraculoShareTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OraculoShareTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		09130B1C42D545939354180A /* WidgetTimelineRefresher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetTimelineRefresher.swift; sourceTree = "<group>"; };
 		0B4D3BE4D5F2FBB972E0E156 /* corpus_bundled_meta.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = corpus_bundled_meta.json; sourceTree = "<group>"; };
 		0E354E68A3A649C3656352B5 /* DailyPhraseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyPhraseService.swift; sourceTree = "<group>"; };
@@ -208,6 +221,8 @@
 		798C1365A10E743DEFE7D69C /* NipponCrossfadeBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NipponCrossfadeBackground.swift; sourceTree = "<group>"; };
 		7A91D1C93FD2EA1E5403F92B /* NipponAmbienceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NipponAmbienceView.swift; sourceTree = "<group>"; };
 		7DDAC6921632C4B92DBF613C /* OraculoInteractionHint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OraculoInteractionHint.swift; sourceTree = "<group>"; };
+		8146E58DD8E828525E350E63 /* ScreenshotShareUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotShareUITests.swift; sourceTree = "<group>"; };
+		82112220A784BBE9B98235B9 /* ScreenshotShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotShareSheet.swift; sourceTree = "<group>"; };
 		834047298AEB4A2E851783FB /* SharedOracleMomentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedOracleMomentStore.swift; sourceTree = "<group>"; };
 		93B802ABB90B875F120C6B7A /* OraculoHaptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OraculoHaptics.swift; sourceTree = "<group>"; };
 		992B199119608953BFB47C6A /* LiveClockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveClockView.swift; sourceTree = "<group>"; };
@@ -226,6 +241,7 @@
 		B41564B202FE518F7C9EAD4A /* festivals_cn.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = festivals_cn.json; sourceTree = "<group>"; };
 		BCEA231A7BD4F5C018F4E4D1 /* OraculoWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = OraculoWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		C00E33A9CEB8763A9309FCED /* PhraseDateBindingSelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseDateBindingSelector.swift; sourceTree = "<group>"; };
+		C17621127B8B268BBD99328D /* ScreenshotShareCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotShareCard.swift; sourceTree = "<group>"; };
 		C4BBBE77C4008147393A3F63 /* CorpusBundledMeta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CorpusBundledMeta.swift; sourceTree = "<group>"; };
 		C575D2B635F82EC5A99AFE8B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		C77D820DD282CF53514B7419 /* PhraseExposureHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseExposureHistory.swift; sourceTree = "<group>"; };
@@ -237,7 +253,9 @@
 		DE012B503C227516BADBBB59 /* PhraseDispatchScorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseDispatchScorer.swift; sourceTree = "<group>"; };
 		E5763DB9446B36D8B92372F9 /* NipponColorStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NipponColorStore.swift; sourceTree = "<group>"; };
 		E6B680DCBAEC6D0DBA2A9B5C /* LocationContextProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationContextProvider.swift; sourceTree = "<group>"; };
+		E815C94D67CEF8CAA753BB2F /* ScreenshotShareController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotShareController.swift; sourceTree = "<group>"; };
 		ED17C48AE89C1CBF7EC71F70 /* OpenMeteoWeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenMeteoWeatherService.swift; sourceTree = "<group>"; };
+		ED8919F3F5DEAC0DD6F10291 /* ScreenshotShareTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotShareTests.swift; sourceTree = "<group>"; };
 		EF1640B3900A9F41606E2783 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		FFEC58A12DAFD42C5F210934 /* OraculoWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OraculoWidget.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -272,6 +290,7 @@
 			isa = PBXGroup;
 			children = (
 				698A5ABF42E4F21E0E481803 /* Oraculo.app */,
+				0854DED830E001BD9FC21C4E /* OraculoShareTests.xctest */,
 				AEE18AD26DD0B5CF9A436E80 /* OraculoUITests.xctest */,
 				BCEA231A7BD4F5C018F4E4D1 /* OraculoWidget.appex */,
 			);
@@ -304,8 +323,17 @@
 			isa = PBXGroup;
 			children = (
 				9997499D12906FB445A35F4D /* InteractionHintUITests.swift */,
+				8146E58DD8E828525E350E63 /* ScreenshotShareUITests.swift */,
 			);
 			path = OraculoUITests;
+			sourceTree = "<group>";
+		};
+		4EB79102882D2E830D485EF2 /* OraculoShareTests */ = {
+			isa = PBXGroup;
+			children = (
+				ED8919F3F5DEAC0DD6F10291 /* ScreenshotShareTests.swift */,
+			);
+			path = OraculoShareTests;
 			sourceTree = "<group>";
 		};
 		90438CF378656E87A6AEA6C1 /* Oraculo */ = {
@@ -327,6 +355,9 @@
 				7569E583A1F18B88C36601B1 /* OraculoMotion.swift */,
 				CECCFA4F82399E71D4D25702 /* PhraseAppearSweep.swift */,
 				C575D2B635F82EC5A99AFE8B /* PrivacyInfo.xcprivacy */,
+				C17621127B8B268BBD99328D /* ScreenshotShareCard.swift */,
+				E815C94D67CEF8CAA753BB2F /* ScreenshotShareController.swift */,
+				82112220A784BBE9B98235B9 /* ScreenshotShareSheet.swift */,
 			);
 			path = Oraculo;
 			sourceTree = "<group>";
@@ -335,6 +366,7 @@
 			isa = PBXGroup;
 			children = (
 				90438CF378656E87A6AEA6C1 /* Oraculo */,
+				4EB79102882D2E830D485EF2 /* OraculoShareTests */,
 				4CA5F4467DE0A12A87C82E7F /* OraculoUITests */,
 				3BBC6121E2BB4730085DF954 /* OraculoWidget */,
 				04F7948AF59CCD0A73BD52AE /* Resources */,
@@ -436,6 +468,24 @@
 			productReference = AEE18AD26DD0B5CF9A436E80 /* OraculoUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		901E5F0250D61ED278AB66EF /* OraculoShareTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9243444D6CEA87FA5E1435F0 /* Build configuration list for PBXNativeTarget "OraculoShareTests" */;
+			buildPhases = (
+				431341BBFC41FCA0C66EB57F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BC40AC90666960EA21041B3B /* PBXTargetDependency */,
+			);
+			name = OraculoShareTests;
+			packageProductDependencies = (
+			);
+			productName = OraculoShareTests;
+			productReference = 0854DED830E001BD9FC21C4E /* OraculoShareTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		DFF85AB84F017B379785D914 /* OraculoWidget */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 8218951E94746827DD1522A5 /* Build configuration list for PBXNativeTarget "OraculoWidget" */;
@@ -472,6 +522,10 @@
 						ProvisioningStyle = Automatic;
 						TestTargetID = 4482053E2B55B376443B8064;
 					};
+					901E5F0250D61ED278AB66EF = {
+						DevelopmentTeam = Z2XJ76A563;
+						ProvisioningStyle = Automatic;
+					};
 					DFF85AB84F017B379785D914 = {
 						DevelopmentTeam = Z2XJ76A563;
 						ProvisioningStyle = Automatic;
@@ -493,6 +547,7 @@
 			projectRoot = "";
 			targets = (
 				4482053E2B55B376443B8064 /* Oraculo */,
+				901E5F0250D61ED278AB66EF /* OraculoShareTests */,
 				4AA2E1E214950B26B2B48BC7 /* OraculoUITests */,
 				DFF85AB84F017B379785D914 /* OraculoWidget */,
 			);
@@ -587,11 +642,20 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		431341BBFC41FCA0C66EB57F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99D56B54124B90E67B808A99 /* ScreenshotShareTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		4F8725A1116AC8B720F6CCED /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				55952A6ECBC5C85D1133A59C /* InteractionHintUITests.swift in Sources */,
+				60BEFEA3EF0FBB9B49905F4D /* ScreenshotShareUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -650,6 +714,9 @@
 				18D2EC0865878B3B58E2A704 /* PhrasePicker.swift in Sources */,
 				5258E44759C48B62983BE016 /* PhraseSelectionSource.swift in Sources */,
 				D00E5A34B948A34D7F48127D /* PhraseStore.swift in Sources */,
+				B3C02F35BA277ED966C55406 /* ScreenshotShareCard.swift in Sources */,
+				F7912A268CA7B3D060EF2281 /* ScreenshotShareController.swift in Sources */,
+				20CF458FE76C9A967E1CE87F /* ScreenshotShareSheet.swift in Sources */,
 				67FD9301E551AA4E30DAA3CD /* SessionOracleService.swift in Sources */,
 				D7F8EEABDA65B77FA19462AF /* SharedOracleMomentStore.swift in Sources */,
 				8053C13576FBB0D8FF138034 /* SolarTermCalendar.swift in Sources */,
@@ -670,6 +737,11 @@
 			isa = PBXTargetDependency;
 			target = 4482053E2B55B376443B8064 /* Oraculo */;
 			targetProxy = 64F57E864E873F5FC993673C /* PBXContainerItemProxy */;
+		};
+		BC40AC90666960EA21041B3B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4482053E2B55B376443B8064 /* Oraculo */;
+			targetProxy = 7C260AF89C57033971BF09FA /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -709,7 +781,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = Z2XJ76A563;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -724,7 +796,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.2.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -758,6 +830,24 @@
 			};
 			name = Release;
 		};
+		448C0D5AE81C0A4C7D51E352 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.oraculo.app.ShareTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Oraculo.app/Oraculo";
+			};
+			name = Release;
+		};
 		79395E8B5323041172992477 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -771,6 +861,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = Oraculo;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "用于根据你所在的位置、海拔与节气，推荐更契合的一句。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将你截屏后生成的短句图片保存到相册。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
@@ -792,7 +883,7 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = OraculoWidget/OraculoWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEVELOPMENT_TEAM = Z2XJ76A563;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OraculoWidget/Info.plist;
@@ -801,7 +892,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = ai.oraculo.app.OraculoWidget;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -823,6 +914,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = Oraculo;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "用于根据你所在的位置、海拔与节气，推荐更契合的一句。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将你截屏后生成的短句图片保存到相册。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
@@ -844,7 +936,7 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = OraculoWidget/OraculoWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEVELOPMENT_TEAM = Z2XJ76A563;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OraculoWidget/Info.plist;
@@ -853,7 +945,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = ai.oraculo.app.OraculoWidget;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -861,6 +953,24 @@
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
+		};
+		EA2290C3F0F68AC512FCC93C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.oraculo.app.ShareTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Oraculo.app/Oraculo";
+			};
+			name = Debug;
 		};
 		F5245102A87F41F6376D7251 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -917,7 +1027,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = Z2XJ76A563;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -938,7 +1048,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.2.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -988,6 +1098,15 @@
 			buildConfigurations = (
 				A9AD47C24C0B11EDDB8D8AD5 /* Debug */,
 				D6FBF906113A01F20CDE408E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9243444D6CEA87FA5E1435F0 /* Build configuration list for PBXNativeTarget "OraculoShareTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA2290C3F0F68AC512FCC93C /* Debug */,
+				448C0D5AE81C0A4C7D51E352 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

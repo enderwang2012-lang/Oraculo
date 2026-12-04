@@ -5,11 +5,13 @@ import UIKit
 
 struct ContentView: View {
     @Environment(\.openURL) private var openURL
+    @Environment(\.scenePhase) private var scenePhase
     @AppStorage(AppConstants.interactionHintCompletedKey) private var hasCompletedInteractionHint = false
     @AppStorage(AppConstants.interactionHintHighlightShownKey) private var hasShownInteractionHintHighlight = false
     @ObservedObject var session: OracleSessionModel
     @ObservedObject private var locationProvider = LocationContextProvider.shared
     @StateObject private var charge = OraculoChargeController()
+    @StateObject private var screenshotShare = ScreenshotShareController()
     @State private var isShowingLocationRationale = false
     @State private var isRequestingLocationAuthorization = false
     @State private var locationPermissionIssue: LocationPermissionIssue?
@@ -126,11 +128,38 @@ struct ContentView: View {
             .ignoresSafeArea()
             .allowsHitTesting(false)
         }
+        .blur(radius: screenshotShare.preview == nil ? 0 : 24)
+        .allowsHitTesting(screenshotShare.preview == nil)
+        .accessibilityHidden(screenshotShare.preview != nil)
+        .overlay {
+            if let preview = screenshotShare.preview {
+                ScreenshotShareSheet(preview: preview) {
+                    session.endScreenshotShare()
+                    screenshotShare.preview = nil
+                }
+                .transition(.opacity)
+            }
+        }
+        .animation(.easeInOut(duration: 0.25), value: screenshotShare.preview?.id)
         .preferredColorScheme(session.usesLightText ? .dark : .light)
+        .onReceive(NotificationCenter.default.publisher(for: UIApplication.userDidTakeScreenshotNotification)) { _ in
+            presentScreenshotShare()
+        }
+        .alert("图片生成失败", isPresented: $screenshotShare.preparationFailed) {
+            Button("知道了", role: .cancel) {}
+        } message: {
+            Text("请稍后重新截屏。")
+        }
         .task {
             // scenePhase.onChange 在冷启动首帧不一定触发；此处保证杀进程重进也会播放入场动画。
             session.refreshOnOpen()
             prepareInteractionHintIfNeeded()
+            #if DEBUG
+            if ProcessInfo.processInfo.arguments.contains("--preview-screenshot-share")
+                || ProcessInfo.processInfo.arguments.contains("--preview-sunburst-share") {
+                presentScreenshotShare()
+            }
+            #endif
         }
         .alert("开启位置情境？", isPresented: $isShowingLocationRationale) {
             Button("继续") {
@@ -142,6 +171,20 @@ struct ContentView: View {
         }
         .alert(item: $locationPermissionIssue) { issue in
             permissionAlert(for: issue)
+        }
+    }
+
+    private func presentScreenshotShare() {
+        guard screenshotShare.preview == nil,
+              scenePhase != .background,
+              !isShowingLocationRationale,
+              !isRequestingLocationAuthorization,
+              locationPermissionIssue == nil
+        else { return }
+        screenshotShare.prepare(moment: session.moment, capturedAt: .now, canPresent: true)
+        if screenshotShare.preview != nil {
+            charge.handleFingerUp()
+            session.beginScreenshotShare()
         }
     }
 

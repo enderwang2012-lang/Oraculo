@@ -1,16 +1,21 @@
 import SwiftUI
 import UIKit
 
-/// 固定品牌标记。优先读 Assets 中的 `WidgetMark`（用户提供）；缺失时用内置占位。
+/// 品牌标记，小尺寸使用留有更大内部空隙的轮廓。
 struct OraculoWidgetMark: View {
     var size: CGFloat = 12
     /// 锁屏小尺寸下满不透明，避免发灰。
     var emphasized: Bool = false
 
+    private var assetName: String {
+        size <= 40 ? "WidgetMarkSmall" : "WidgetMark"
+    }
+
     var body: some View {
         Group {
-            if UIImage(named: "WidgetMark", in: .main, compatibleWith: nil) != nil {
-                Image("WidgetMark")
+            if UIImage(named: assetName, in: .main, compatibleWith: nil) != nil {
+                Image(assetName)
+                    .renderingMode(.template)
                     .resizable()
                     .interpolation(.high)
                     .antialiased(true)

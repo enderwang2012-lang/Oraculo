@@ -1,6 +1,6 @@
 # Oraculo Privacy Policy
 
-Last updated: 2026-07-28
+Last updated: 2026-12-02
 
 Oraculo is a daily phrase and color app. It does not require an account, show ads, use third-party analytics, or track users across apps or websites.
 
@@ -15,6 +15,12 @@ Location context is off by default. Oraculo requests When In Use location access
 When enabled, Oraculo converts coordinates to a coarser representation before caching them and sends rounded latitude and longitude to Open-Meteo for current weather or elevation lookup. Approximate location is used only for App Functionality, is not linked to an account, and is not used for advertising or tracking.
 
 Users can disable location context at any time. Disabling it stops location, weather, and elevation requests and clears locally cached coordinates, location-derived weather, region, altitude, and geo-cell values. Users can also revoke location permission in iOS Settings.
+
+## Screenshot Cards And Photo Library
+
+After iOS reports a screenshot, Oraculo can generate a card on the device using the current phrase, color, and capture time. Oraculo does not read the screenshot or upload the card.
+
+Only when users choose to save the generated card does Oraculo request permission to add photos to the photo library. It does not request access to read existing photos. Users can decline this permission and continue using the App. Saved cards remain in the photo library until users remove them.
 
 ## Network Requests
 
