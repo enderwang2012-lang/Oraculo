@@ -46,6 +46,28 @@ not cancelled and was observed In Review.
   automation covers recognizer installation, lifecycle, filtering, callback flow,
   and single-finger behavior.
 
+### Build 9 Submission Evidence
+
+Verified in App Store Connect on 2026-12-04:
+
+- Implementation commit: `5dbfa76fc0e8ee9948a7b9a019e8d9ec592d8762`,
+  pushed to GitHub `main` and verified against the remote ref.
+- Processed build ID: `4301f158-fa53-4f3e-82c0-ecea33bce719`.
+- Build metadata: binary Validated, version 1.2.0, build 9, bundle `ai.oraculo.app`,
+  upload time 13:28 (Asia/Shanghai).
+- New App submission ID: `ddcf413a-d2c7-4423-a8b3-0f888e64f4b0`.
+- Submitted at 13:35 (Asia/Shanghai); submission detail shows Waiting for Review
+  and explicitly lists 1.2.0 (9).
+- Review URL: `https://appstoreconnect.apple.com/apps/6795958533/distribution/reviewsubmissions/details/ddcf413a-d2c7-4423-a8b3-0f888e64f4b0`.
+- Automatic release after approval, immediate rollout, and preserved ratings
+  were verified before submitting.
+- The existing internal TestFlight group "测试" contains 1.2.0 (9), shown as
+  Testing with 90 days remaining. Updated testing instructions were saved and
+  read back from a fresh page.
+- The separate "宣传" submission `ac68be83-fa77-4e53-b062-4b7676961dae`
+  completed review and its custom product page item is Approved.
+- App approval and public availability of 1.2.0 remain pending.
+
 ## Original Build 8 Record
 
 The following records describe the original build and its first submission.
