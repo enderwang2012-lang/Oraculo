@@ -8,6 +8,123 @@ import Vision
 
 @MainActor
 final class ScreenshotShareTests: XCTestCase {
+    func testMainPageInstallsOneThreeFingerDownSwipeWithoutDelayingSingleTouches() async throws {
+        let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.first as? UIWindowScene)
+        let window = try XCTUnwrap(scene.windows.first(where: \.isKeyWindow))
+        try await Task.sleep(for: .milliseconds(300))
+
+        let swipes = (window.gestureRecognizers ?? [])
+            .compactMap { $0 as? UISwipeGestureRecognizer }
+            .filter { $0.direction == .down && $0.numberOfTouchesRequired == 3 }
+        XCTAssertEqual(swipes.count, 1, "The main page needs one three-finger downward share gesture.")
+        let swipe = try XCTUnwrap(swipes.first)
+        XCTAssertTrue(swipe.isEnabled)
+        XCTAssertFalse(swipe.delaysTouchesBegan)
+        XCTAssertFalse(swipe.delaysTouchesEnded)
+    }
+
+    func testShareSwipeDetachesWhenItsViewLeavesTheWindowAndDoesNotDuplicateOnRemount() {
+        let firstWindow = UIWindow(frame: CGRect(x: 0, y: 0, width: 390, height: 844))
+        let secondWindow = UIWindow(frame: firstWindow.frame)
+        let view = ThreeFingerShareGestureView(frame: firstWindow.bounds)
+        firstWindow.addSubview(view)
+        XCTAssertTrue(view.swipeRecognizer.view === firstWindow)
+
+        view.removeFromSuperview()
+        XCTAssertNil(view.swipeRecognizer.view)
+        XCTAssertFalse((firstWindow.gestureRecognizers ?? []).contains(view.swipeRecognizer))
+
+        secondWindow.addSubview(view)
+        view.didMoveToWindow()
+        XCTAssertTrue(view.swipeRecognizer.view === secondWindow)
+        XCTAssertEqual((secondWindow.gestureRecognizers ?? []).filter { $0 === view.swipeRecognizer }.count, 1)
+        view.removeFromSuperview()
+        XCTAssertNil(view.swipeRecognizer.view)
+    }
+
+    func testShareSwipeFiltersContentBoundsAndSuspendsForModalsThenRecovers() async throws {
+        let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.first as? UIWindowScene)
+        let originalWindow = scene.windows.first(where: \.isKeyWindow)
+        let window = UIWindow(windowScene: scene)
+        let host = UIViewController()
+        window.rootViewController = host
+        window.makeKeyAndVisible()
+        defer {
+            host.dismiss(animated: false)
+            window.isHidden = true
+            originalWindow?.makeKeyAndVisible()
+        }
+        let view = ThreeFingerShareGestureView(frame: CGRect(x: 40, y: 80, width: 250, height: 400))
+        host.view.addSubview(view)
+        let inside = ShareGestureTouch(point: CGPoint(x: 125, y: 200))
+        let outside = ShareGestureTouch(point: CGPoint(x: 260, y: 200))
+        let swipe = view.swipeRecognizer
+        XCTAssertTrue(view.gestureRecognizer(swipe, shouldReceive: inside))
+        XCTAssertFalse(view.gestureRecognizer(swipe, shouldReceive: outside))
+        swipe.isEnabled = false
+        XCTAssertFalse(view.gestureRecognizer(swipe, shouldReceive: inside))
+        swipe.isEnabled = true
+        XCTAssertTrue(view.gestureRecognizer(swipe, shouldReceive: inside))
+
+        await withCheckedContinuation { continuation in
+            host.present(UIViewController(), animated: false) { continuation.resume() }
+        }
+        XCTAssertNotNil(host.presentedViewController)
+        XCTAssertFalse(view.gestureRecognizer(swipe, shouldReceive: inside))
+        await withCheckedContinuation { continuation in
+            host.dismiss(animated: false) { continuation.resume() }
+        }
+        XCTAssertNil(host.presentedViewController)
+        XCTAssertTrue(view.gestureRecognizer(swipe, shouldReceive: inside))
+    }
+
+    func testThreeFingerShareUsesTheCardFlowWithoutASystemScreenshotOrPhotoPermission() async throws {
+        let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.first as? UIWindowScene)
+        let originalWindow = scene.windows.first(where: \.isKeyWindow)
+        let window = UIWindow(windowScene: scene)
+        let session = OracleSessionModel()
+        let host = UIHostingController(
+            rootView: ContentView(session: session).environment(\.scenePhase, .active)
+        )
+        window.rootViewController = host
+        window.makeKeyAndVisible()
+        defer {
+            window.isHidden = true
+            window.rootViewController = nil
+            originalWindow?.makeKeyAndVisible()
+        }
+        try await Task.sleep(for: .milliseconds(300))
+        let view = try XCTUnwrap(findShareGestureView(in: host.view))
+        let permissionBefore = PHPhotoLibrary.authorizationStatus(for: .addOnly)
+        let screenshot = expectation(description: "The gesture must not generate a system screenshot")
+        screenshot.isInverted = true
+        let observer = NotificationCenter.default.addObserver(
+            forName: UIApplication.userDidTakeScreenshotNotification, object: nil, queue: .main
+        ) { _ in screenshot.fulfill() }
+        defer { NotificationCenter.default.removeObserver(observer) }
+
+        view.handleSwipe(RecognizedShareSwipe())
+        await fulfillment(of: [screenshot], timeout: 0.7)
+
+        XCTAssertFalse(view.swipeRecognizer.isEnabled, "The visible preview must suspend its trigger gesture.")
+        XCTAssertEqual(PHPhotoLibrary.authorizationStatus(for: .addOnly), permissionBefore)
+        XCTAssertNil(host.presentedViewController)
+        let image = UIGraphicsImageRenderer(bounds: window.bounds).image { _ in
+            window.drawHierarchy(in: window.bounds, afterScreenUpdates: true)
+        }
+        let request = VNRecognizeTextRequest()
+        request.recognitionLevel = .accurate
+        try VNImageRequestHandler(cgImage: XCTUnwrap(image.cgImage)).perform([request])
+        let text = (request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.joined(separator: "\n")
+        let formatter = DateFormatter()
+        formatter.dateFormat = "yyyy.MM.dd"
+        XCTAssertTrue(text.contains(formatter.string(from: .now)), "The share card timestamp must be visible: \(text)")
+        let attachment = XCTAttachment(image: image)
+        attachment.name = "three-finger-share-preview"
+        attachment.lifetime = .keepAlways
+        add(attachment)
+    }
+
     func testNormalScreenshotUsesTheCenteredRadialCodeWithoutASpecialLaunchMode() throws {
         let content = makeContent()
         let controller = ScreenshotShareController()
@@ -270,6 +387,9 @@ final class ScreenshotShareTests: XCTestCase {
         formatter.dateFormat = "yyyy.MM.dd"
         XCTAssertTrue(text.contains(formatter.string(from: .now)), text)
         XCTAssertNil(host.presentedViewController, "The preview should appear over the blurred page without a system sheet.")
+        let swipe = try XCTUnwrap((window.gestureRecognizers ?? []).compactMap { $0 as? UISwipeGestureRecognizer }
+            .first { $0.numberOfTouchesRequired == 3 && $0.direction == .down })
+        XCTAssertFalse(swipe.isEnabled, "System screenshot previews must also suspend the gesture.")
 
         NotificationCenter.default.post(name: UIApplication.userDidTakeScreenshotNotification, object: nil)
         try await Task.sleep(for: .milliseconds(100))
@@ -300,6 +420,11 @@ final class ScreenshotShareTests: XCTestCase {
             capturedAt: Date(timeIntervalSince1970: 1_796_198_707),
             timeZone: TimeZone(secondsFromGMT: 8 * 3600)!
         )
+    }
+
+    private func findShareGestureView(in view: UIView) -> ThreeFingerShareGestureView? {
+        if let gestureView = view as? ThreeFingerShareGestureView { return gestureView }
+        return view.subviews.lazy.compactMap { self.findShareGestureView(in: $0) }.first
     }
 
     private func assertDownloadCode(in image: CGImage) throws {
@@ -333,5 +458,25 @@ final class ScreenshotShareTests: XCTestCase {
         ))
         context.draw(sample, in: CGRect(x: 0, y: 0, width: 1, height: 1))
         return pixel
+    }
+}
+
+private final class RecognizedShareSwipe: UISwipeGestureRecognizer {
+    override var state: UIGestureRecognizer.State {
+        get { .recognized }
+        set {}
+    }
+}
+
+private final class ShareGestureTouch: UITouch {
+    let point: CGPoint
+
+    init(point: CGPoint) {
+        self.point = point
+        super.init()
+    }
+
+    override func location(in view: UIView?) -> CGPoint {
+        point
     }
 }

@@ -6,6 +6,7 @@ import UIKit
 struct ContentView: View {
     @Environment(\.openURL) private var openURL
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @AppStorage(AppConstants.interactionHintCompletedKey) private var hasCompletedInteractionHint = false
     @AppStorage(AppConstants.interactionHintHighlightShownKey) private var hasShownInteractionHintHighlight = false
     @ObservedObject var session: OracleSessionModel
@@ -124,9 +125,22 @@ struct ContentView: View {
                 )
                 .accessibilityElement(children: .combine)
                 .accessibilityLabel(phraseAccessibilityLabel)
+                .accessibilityAction(named: Text("生成分享卡")) {
+                    presentScreenshotShare()
+                }
             }
             .ignoresSafeArea()
             .allowsHitTesting(false)
+        }
+        .background {
+            ThreeFingerShareGesture(
+                isEnabled: screenshotShare.preview == nil
+                    && scenePhase == .active
+                    && !isShowingLocationRationale
+                    && !isRequestingLocationAuthorization
+                    && locationPermissionIssue == nil,
+                onShare: presentScreenshotShare
+            )
         }
         .blur(radius: screenshotShare.preview == nil ? 0 : 24)
         .allowsHitTesting(screenshotShare.preview == nil)
@@ -140,7 +154,7 @@ struct ContentView: View {
                 .transition(.opacity)
             }
         }
-        .animation(.easeInOut(duration: 0.25), value: screenshotShare.preview?.id)
+        .animation(.easeInOut(duration: reduceMotion ? 0.16 : 0.25), value: screenshotShare.preview?.id)
         .preferredColorScheme(session.usesLightText ? .dark : .light)
         .onReceive(NotificationCenter.default.publisher(for: UIApplication.userDidTakeScreenshotNotification)) { _ in
             presentScreenshotShare()
@@ -148,7 +162,7 @@ struct ContentView: View {
         .alert("图片生成失败", isPresented: $screenshotShare.preparationFailed) {
             Button("知道了", role: .cancel) {}
         } message: {
-            Text("请稍后重新截屏。")
+            Text("请稍后重试。")
         }
         .task {
             // scenePhase.onChange 在冷启动首帧不一定触发；此处保证杀进程重进也会播放入场动画。

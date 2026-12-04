@@ -6,6 +6,8 @@ struct ScreenshotShareSheet: View {
     let preview: ScreenshotSharePreview
     let onClose: () -> Void
     @Environment(\.openURL) private var openURL
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var hasAppeared = false
     @State private var isSaving = false
     @State private var hasSaved = false
     @State private var saveIssue: ScreenshotSaveIssue?
@@ -27,6 +29,13 @@ struct ScreenshotShareSheet: View {
                         .aspectRatio(3 / 4, contentMode: .fit)
                         .frame(width: cardWidth)
                         .shadow(color: .black.opacity(0.12), radius: 24, x: 0, y: 12)
+                        .scaleEffect(hasAppeared || reduceMotion ? 1 : 0.9)
+                        .offset(y: hasAppeared || reduceMotion ? 0 : 24)
+                        .opacity(hasAppeared ? 1 : 0)
+                        .animation(
+                            reduceMotion ? .easeOut(duration: 0.16) : OraculoMotion.shareCardEntrance,
+                            value: hasAppeared
+                        )
                         .accessibilityLabel(
                             "\(preview.content.moment.phrase.text)，\(preview.content.moment.phrase.textEn)，\(preview.content.timestampText)"
                         )
@@ -51,7 +60,13 @@ struct ScreenshotShareSheet: View {
                     }
                     .buttonStyle(.plain)
                     .foregroundStyle(color.primaryTextColor)
-                    .opacity(hasSaved ? 0.55 : 0.9)
+                    .opacity(hasAppeared ? (hasSaved ? 0.55 : 0.9) : 0)
+                    .offset(y: hasAppeared || reduceMotion ? 0 : 10)
+                    .animation(
+                        .easeOut(duration: reduceMotion ? 0.16 : 0.22)
+                            .delay(reduceMotion ? 0 : 0.12),
+                        value: hasAppeared
+                    )
                     .disabled(isSaving || hasSaved)
                     .accessibilityLabel(hasSaved ? "已保存" : "保存图片")
                     .accessibilityIdentifier("save-screenshot-share-card")
@@ -68,6 +83,12 @@ struct ScreenshotShareSheet: View {
                 }
                 .buttonStyle(.plain)
                 .foregroundStyle(color.primaryTextColor.opacity(0.55))
+                .opacity(hasAppeared ? 1 : 0)
+                .animation(
+                    .easeOut(duration: reduceMotion ? 0.16 : 0.22)
+                        .delay(reduceMotion ? 0 : 0.18),
+                    value: hasAppeared
+                )
                 .disabled(isSaving)
                 .accessibilityLabel("关闭")
                 .accessibilityIdentifier("close-screenshot-share-card")
@@ -80,6 +101,9 @@ struct ScreenshotShareSheet: View {
             color.swiftUIColor.opacity(0.24)
                 .overlay(.black.opacity(0.06))
                 .ignoresSafeArea()
+        }
+        .onAppear {
+            hasAppeared = true
         }
         .sensoryFeedback(.success, trigger: hasSaved)
         .accessibilityAction(.escape) {

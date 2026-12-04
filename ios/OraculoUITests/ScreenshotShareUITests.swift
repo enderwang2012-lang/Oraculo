@@ -1,6 +1,17 @@
 import XCTest
 
 final class ScreenshotShareUITests: XCTestCase {
+    func testSingleFingerDownSwipeKeepsTheMainPageAndLocationControlUsable() {
+        let app = XCUIApplication()
+        app.launch()
+        let phrase = app.staticTexts.matching(identifier: "current-oracle-phrase").firstMatch
+        XCTAssertTrue(phrase.waitForExistence(timeout: 5))
+        app.swipeDown()
+        XCTAssertFalse(app.images["screenshot-share-card"].exists)
+        XCTAssertTrue(app.buttons["换一句"].exists)
+        XCTAssertTrue(app.buttons["开启位置情境"].isHittable || app.buttons["关闭位置情境"].isHittable)
+    }
+
     func testCloseReturnsToOriginalPageAndSaveButtonHasNoVisibleLabel() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--preview-screenshot-share"]
@@ -40,15 +51,16 @@ final class ScreenshotShareUITests: XCTestCase {
         XCTAssertTrue(save.waitForExistence(timeout: 5))
 
         addUIInterruptionMonitor(withDescription: "Photo library add permission") { alert in
-            let allow = alert.buttons.matching(NSPredicate(format: "label CONTAINS[c] 'allow' OR label CONTAINS '允许'")).firstMatch
+            let allow = alert.buttons.matching(NSPredicate(
+                format: "(label CONTAINS[c] 'allow' OR label CONTAINS '允许') AND NOT (label CONTAINS[c] 'don' OR label CONTAINS '不允许')"
+            )).firstMatch
             guard allow.exists else { return false }
             allow.tap()
             return true
         }
         save.tap()
-        if app.alerts.firstMatch.waitForExistence(timeout: 1) {
-            app.tap()
-        }
+        // A system-owned permission alert also needs an interaction to invoke the monitor.
+        app.tap()
         let saved = NSPredicate(format: "label == %@", "已保存")
         expectation(for: saved, evaluatedWith: save)
         waitForExpectations(timeout: 5)

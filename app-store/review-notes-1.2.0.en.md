@@ -1,15 +1,18 @@
-ORACULO 1.2.0 (8)
+ORACULO 1.2.0 (9)
 
 This update introduces a new app icon and widget marks, refines Lock Screen
-widget layout, and adds a screenshot card that can be saved to Photos.
+widget layout, and adds an animated phrase card that can be saved to Photos.
 
 No account, registration, login, credentials, or sample files are required.
 
 1. Launch the app to see a phrase, color, and clock.
 2. Press and hold the layered mark at the bottom to change the phrase and color.
-3. Take a normal iOS screenshot while the app is visible. After leaving the
-   system screenshot editor, the app shows a portrait card with the current
-   Chinese and English phrase and the screenshot timestamp.
+3. Swipe downward with three fingers on the main screen to open a portrait
+   card with the current Chinese and English phrase and timestamp. Opening
+   the card this way does not take a system screenshot or save an image.
+   A normal iOS screenshot also opens the same card after leaving the system
+   screenshot editor. The card enters with a gentle spring animation;
+   Reduce Motion uses a brief fade instead.
 4. Tap the download icon below the card to save a PNG to Photos. The app asks
    only for permission to add photos. It does not read the photo library.
    Denying this permission does not prevent viewing or closing the card.
@@ -17,6 +20,9 @@ No account, registration, login, credentials, or sample files are required.
 6. Add Oraculo from the standard iOS Home Screen or Lock Screen widget gallery.
 7. Location context is optional and disabled by default. Denying location
    permission does not prevent use of phrases, screenshot cards, or widgets.
+
+With VoiceOver enabled, use the phrase's "生成分享卡" custom action to open
+the same card instead of the three-finger gesture.
 
 The circular code at the bottom of a card encodes this app's public download
 URL: https://apps.apple.com/app/id6795958533. It is a bundled graphic rendered

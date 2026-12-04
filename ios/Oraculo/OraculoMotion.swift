@@ -6,6 +6,10 @@ import SwiftUI
 /// - `#colorTitle`: 站点 `fadeOut` 1.5s ease-in / `fadeIn` 2.5s ease-out；App：消失 **opacity**，出现 **横向扫字**（横排自左向右）
 /// - `#colorRuby`: `fadeOut` 1.5s linear，**keyframes 在 66% 已到 opacity 0**（英文先消失）→ `fadeIn` 2.5s ease-in，**前 25% 仍透明**（英文后出现）
 enum OraculoMotion {
+    static var shareCardEntrance: Animation {
+        .spring(response: 0.5, dampingFraction: 0.74)
+    }
+
     /// 背景色切换（与文案淡出同时开始；略长于站点 2s，更从容）
     static let backgroundCrossfade: TimeInterval = 3.0
 

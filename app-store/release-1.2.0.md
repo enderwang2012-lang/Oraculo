@@ -1,4 +1,54 @@
-# Oraculo 1.2.0 (8)
+# Oraculo 1.2.0 (9)
+
+## Build 9 Replacement
+
+The Account Holder requested replacing build 8 in the same 1.2.0 release on
+2026-12-04 to include the three-finger share gesture and card entrance animation.
+The original App submission was cancelled after it entered In Review; the version
+returned to Developer Rejected. The separate "宣传" product-page submission was
+not cancelled and was observed In Review.
+
+- App and Widget both use marketing version 1.2.0 and build 9.
+- Three-finger downward swipe opens the existing share-card flow without taking
+  a system screenshot or writing to Photos. The screenshot trigger remains available.
+- The preview card fades, moves upward, and scales from 90 percent with a gentle
+  spring. Save and close controls appear in sequence.
+- Reduce Motion uses a brief fade; VoiceOver has a custom share-card action.
+- Photos Add Only permission is requested only when saving; its explanation now
+  describes cards generated with either trigger.
+- The new A logo assets, approved share-card composition, and corpus/calendar v16
+  are retained. Compiled App and Widget asset catalogs match build 8 byte for byte.
+- English/Chinese reviewer instructions and customer release notes include the
+  three-finger gesture.
+
+### Current Customer Release Notes
+
+更新 App 图标与小组件标志
+三指下滑或截屏，生成中英文短句卡片并保存到相册
+优化分享卡片动画与锁屏小组件排版
+
+### Build 9 Verification
+
+- Full iOS Simulator regression: 15 hosted share tests and 6 UI tests passed,
+  zero failures. Photos Add Only permission was reset before the run; the UI
+  test accepted the first-use system prompt and verified the Saved state.
+- Fixed the UI test's interruption handling so it also handles system-owned
+  permission dialogs and excludes the Don't Allow button.
+- Result bundle: `/tmp/oraculo-build9-regression-2.xcresult`.
+- Archive: `outputs/releases/Oraculo-1.2.0-9.xcarchive`.
+- Release archive succeeded; deep strict code-signature verification passed.
+- App and Widget build numbers, version, A logo asset catalogs, Photos purpose
+  string, and unchanged resource hashes were checked in the archive.
+- App Store asset validation and whitespace checks passed.
+- App Store Connect upload succeeded on 2026-12-04 at 13:28:06
+  (Asia/Shanghai), with `EXPORT SUCCEEDED`; server-side processing followed.
+- Real iPhone three-finger touch recognition remains a device acceptance check;
+  automation covers recognizer installation, lifecycle, filtering, callback flow,
+  and single-finger behavior.
+
+## Original Build 8 Record
+
+The following records describe the original build and its first submission.
 
 ## Repository
 

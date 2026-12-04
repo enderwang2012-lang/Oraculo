@@ -1,8 +1,9 @@
 # Oraculo App Store Package
 
 This directory contains repository-owned submission material for Oraculo.
-The current submitted release is 1.2.0 (8), with corpus/calendar release v16.
-App 1.2.0 (8) and the updated custom product page "宣传" were submitted on 2026-12-04 at 12:13 (Asia/Shanghai); both show Waiting for Review.
+The current release is 1.2.0 (9), with corpus/calendar release v16.
+App 1.2.0 (8) was submitted on 2026-12-04 at 12:13 (Asia/Shanghai), then withdrawn to include the three-finger share gesture and card entrance animation in build 9.
+The updated custom product page "宣传" was submitted separately at 12:13 and remains independent of the App build replacement.
 The App is configured for automatic release after approval. Approved custom product page edits replace the previous page at its existing URL automatically.
 The historical App Store Connect record below is not proof of the current online version.
 On 2026-10-10, 1.1.0 (7) was uploaded and submitted for review; the UI showed "waiting for review".
@@ -32,7 +33,7 @@ python3 scripts/validate_app_store_assets.py
 - Bundle ID: `ai.oraculo.app`
 - SKU: `oraculo-ios-001`
 - Current release version: `1.2.0`
-- Current release build: `8`
+- Current release build: `9`
 - Price: Free
 - Primary category: Lifestyle
 - Secondary category: Utilities

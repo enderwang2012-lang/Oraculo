@@ -93,6 +93,7 @@
 		B1D05D05A52B5E42D20AA63E /* Phrase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257B38E6910C176109E3CB8E /* Phrase.swift */; };
 		B3B3471155B47F77C785CB92 /* FestivalCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68B3EC9AF6A99A30E37A42D4 /* FestivalCalendar.swift */; };
 		B3C02F35BA277ED966C55406 /* ScreenshotShareCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = C17621127B8B268BBD99328D /* ScreenshotShareCard.swift */; };
+		B93864E97CF47B2DE7790D0A /* ThreeFingerShareGesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89189E5DD48DDC53F978EBE /* ThreeFingerShareGesture.swift */; };
 		B9EB805B4603EBA5B4A9000D /* AppLaunchPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F7951F118C25575EC678C /* AppLaunchPolicy.swift */; };
 		BE0218A5FB25CBAB13B7645C /* ContextSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FE4DF5D6491B8052C1073B3 /* ContextSnapshot.swift */; };
 		BED82787C2528440F0B2B154 /* WeatherContextCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2929CF705C79418BF7AFD11A /* WeatherContextCache.swift */; };
@@ -245,6 +246,7 @@
 		C4BBBE77C4008147393A3F63 /* CorpusBundledMeta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CorpusBundledMeta.swift; sourceTree = "<group>"; };
 		C575D2B635F82EC5A99AFE8B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		C77D820DD282CF53514B7419 /* PhraseExposureHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseExposureHistory.swift; sourceTree = "<group>"; };
+		C89189E5DD48DDC53F978EBE /* ThreeFingerShareGesture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreeFingerShareGesture.swift; sourceTree = "<group>"; };
 		C8EE75B9B90AB6BCFF5E4178 /* DailyOracle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyOracle.swift; sourceTree = "<group>"; };
 		CC33D730302EEF8B691F14CA /* CorpusRemoteUpdateService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CorpusRemoteUpdateService.swift; sourceTree = "<group>"; };
 		CECCFA4F82399E71D4D25702 /* PhraseAppearSweep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseAppearSweep.swift; sourceTree = "<group>"; };
@@ -358,6 +360,7 @@
 				C17621127B8B268BBD99328D /* ScreenshotShareCard.swift */,
 				E815C94D67CEF8CAA753BB2F /* ScreenshotShareController.swift */,
 				82112220A784BBE9B98235B9 /* ScreenshotShareSheet.swift */,
+				C89189E5DD48DDC53F978EBE /* ThreeFingerShareGesture.swift */,
 			);
 			path = Oraculo;
 			sourceTree = "<group>";
@@ -720,6 +723,7 @@
 				67FD9301E551AA4E30DAA3CD /* SessionOracleService.swift in Sources */,
 				D7F8EEABDA65B77FA19462AF /* SharedOracleMomentStore.swift in Sources */,
 				8053C13576FBB0D8FF138034 /* SolarTermCalendar.swift in Sources */,
+				B93864E97CF47B2DE7790D0A /* ThreeFingerShareGesture.swift in Sources */,
 				88E63D82DE9BBA28ECAC0154 /* WeatherContextCache.swift in Sources */,
 				662126D39FD5EC5EC57412C1 /* WidgetTimelineRefresher.swift in Sources */,
 			);
@@ -781,7 +785,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 8;
+				CURRENT_PROJECT_VERSION = 9;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = Z2XJ76A563;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -861,7 +865,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = Oraculo;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "用于根据你所在的位置、海拔与节气，推荐更契合的一句。";
-				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将你截屏后生成的短句图片保存到相册。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将你生成的短句卡片保存到相册。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
@@ -883,7 +887,7 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = OraculoWidget/OraculoWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 8;
+				CURRENT_PROJECT_VERSION = 9;
 				DEVELOPMENT_TEAM = Z2XJ76A563;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OraculoWidget/Info.plist;
@@ -914,7 +918,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = Oraculo;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "用于根据你所在的位置、海拔与节气，推荐更契合的一句。";
-				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将你截屏后生成的短句图片保存到相册。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将你生成的短句卡片保存到相册。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
@@ -936,7 +940,7 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = OraculoWidget/OraculoWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 8;
+				CURRENT_PROJECT_VERSION = 9;
 				DEVELOPMENT_TEAM = Z2XJ76A563;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OraculoWidget/Info.plist;
@@ -1027,7 +1031,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 8;
+				CURRENT_PROJECT_VERSION = 9;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = Z2XJ76A563;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
