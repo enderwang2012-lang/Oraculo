@@ -1,0 +1,61 @@
+candidate_id,persona,phrase,slot,source_kind,source_work,source_creator,source_year,source_line,confidence,why
+MO001,modern,雨的精魂,snow,modern_prose,《雪》（《野草》）,鲁迅,1925,是的，那是孤独的雪，是死掉的雨，是雨的精魂。,high,雪正在下的时候，四个字替雪交代了来历：它本是雨。原文裁短。
+MO002,modern,下雪了，真大！,snow,modern_poem,《寒夜》,卞之琳,1930,跑着：“下雪了，真大！”,high,诗的最后一行，院子里有人跑着喊出来的一句；雪下大的那一刻，谁都想这么喊一声。原文裁短。
+MO003,modern,我想念家乡的雪,snow,modern_prose,《咸菜茨菇汤》（《故乡的食物》）,汪曾祺,,我想念家乡的雪。,high,文章的最后一句；异乡下雪的日子，想起的总是另一场雪。原文整句去句号，写作年份未核实故留空。
+MO004,modern,大雪纷飞的人,snow,modern_poem,《我》（诗集《云雀叫了一整天》）,木心,,我是一个在黑暗中大雪纷飞的人哪,high,全诗只有这一句；满身落雪走在路上的人，正好对上。原文裁短。网上常把它与“你再不来，我要下雪了”拼成一句，二者其实是不同篇目。
+MO005,modern,便是雪国,snow,novel,《雪国》（雪国）,川端康成；叶渭渠译,1937,国境の長いトンネルを抜けると雪国であった。｜通行中译（叶渭渠译）：穿过县界长长的隧道，便是雪国。,high,出门或出地铁口，眼前一白的那一下。候选句取自叶渭渠通行译文，裁短；年份取单行本初版，小说1935年起分篇发表。
+MO006,modern,整个爱尔兰都在下雪,snow,novel,《死者》（《都柏林人》）,詹姆斯·乔伊斯,1914,"Yes, the newspapers were right: snow was general all over Ireland.｜通行中译（智量译）：是的，报纸说得对：整个爱尔兰都在下雪。",high,全城都在下雪的日子，换一个地名照样成立。候选句为通行译法（智量、王逢振两译此处一致），裁短。
+MO007,modern,faintly falling,snow,novel,The Dead (Dubliners),James Joyce,1914,"His soul swooned slowly as he heard the snow falling faintly through the universe and faintly falling, like the descent of their last end, upon all the living and the dead.",high,雪下得轻、听不见声音的时候；英语小说里最有名的一场雪的收尾。候选句为英文原文裁短。
+MO008,modern,用雪来款待我,snow,foreign_poem,《你可以》（Du darfst，诗集《换气》Atemwende）,保罗·策兰；王家新译,1967,DU DARFST mich getrost / mit Schnee bewirten:｜通行中译（王家新译）：你可以充满信心地／用雪来款待我：,high,把一场雪当成招待，下雪天出门的人正好接得住。候选句为通行译法（王家新、黄灿然两译此半句一致），裁短。
+MO009,modern,落在一个人一生中的雪,snow,modern_prose,《寒风吹彻》（《一个人的村庄》）,刘亮程,1998,落在一个人一生中的雪，我们不能全部看见。,high,看别人头顶肩上落雪的时候；只取前半句，后半句留给读过的人。原文裁短，十个字，已到长度上限。
+MO010,modern,梦里踏雪几回,snow,film_line,《一代宗师》,王家卫（导演）,2013,叶底藏花一度，梦里踏雪几回。,high,片中叶问写给宫二的信，以字幕卡出现；雪天想起一个北方的人。原文裁短。
+MO011,modern,Snow on snow,snow,foreign_poem,In the Bleak Midwinter (A Christmas Carol),Christina Rossetti,1872,"Snow had fallen, snow on snow, / Snow on snow,",high,旧雪未化、新雪又落的日子；十二月的圣诞颂歌里人人唱过的一行。候选句为英文原文。
+MO012,modern,"lovely, dark and deep",snow,foreign_poem,Stopping by Woods on a Snowy Evening,Robert Frost,1923,"The woods are lovely, dark and deep,",high,傍晚的雪里，树影又黑又深，让人想多站一会儿。候选句为英文原文裁短。
+MO013,modern,信一样的雪花白,snow,modern_poem,《乡愁四韵》（诗集《白玉苦瓜》）,余光中,1974,信一样的雪花白,high,雪片落在手心里，像一封很久才到的信。原文整行。
+MO014,modern,飞雪连天射白鹿,snow,other,《鹿鼎记》后记,金庸,1981,飞雪连天射白鹿，笑书神侠倚碧鸳,high,漫天大雪的日子；这是金庸用十四部小说书名首字凑成的对联上联，读过的人会去数书名。原文裁短。
+MO015,modern,乞力马扎罗的雪,snow,book_title,《乞力马扎罗的雪》（The Snows of Kilimanjaro）,欧内斯特·海明威,1936,The Snows of Kilimanjaro｜通行中译篇名：乞力马扎罗的雪,high,楼下的雪也可以借一个很远的名字。候选句为短篇小说的通行中译篇名。
+MO016,modern,细雪,snow,book_title,《细雪》（細雪）,谷崎润一郎,1943,細雪｜中文书名：细雪,high,雪粒细得几乎看不见的日子，两个字正好。候选句为书名，即日文原题的汉字（简体写法）；1943年起连载，1948年出齐。
+MO017,modern,你好吗？我很好。,snow,film_line,《情书》（Love Letter）,岩井俊二（导演、编剧）,1995,お元気ですか？私は元気です。｜通行中译：你好吗？我很好。,high,博子对着雪山喊出的那一句；雪天适合问候一个很久没联系的人。候选句为通行译法。
+MO018,modern,雪孩子,snow,film_title,《雪孩子》,林文肖（导演）；上海美术电影制片厂,1980,《雪孩子》,high,看见路边雪人的时候；很多人的童年里，这是第一部看哭的动画片。候选句为片名。
+MO019,modern,雪意和五点钟,first_snow,modern_poem,《距离的组织》,卞之琳,1935,友人带来了雪意和五点钟。,high,天色发沉、还没落雪的傍晚；“雪意”正是初雪之前那一点预感。原文裁短。
+MO020,modern,下点小雪呀,first_snow,modern_prose,《济南的冬天》,老舍,1931,最妙的是下点小雪呀。,high,第一场薄雪，一句带口气的家常话。原文裁短，避开课本整句。
+MO021,modern,炸鸡和啤酒,first_snow,other,电视剧《来自星星的你》,朴智恩（编剧）,2013,通行中文字幕：下雪了，怎么能没有炸鸡和啤酒。,medium,初雪天的一句暗号，不知道出处的人也看得懂是在馋什么。候选句取自通行字幕译法；中文译法不止一种，韩语原句未能核对，故标 medium。
+MO022,modern,窗户纸上亮晃晃的,after_snow,modern_prose,《冬天》,汪曾祺,1988,早起一睁眼，窗户纸上亮晃晃的，下雪了！,high,夜里下过雪的早晨，还没拉开窗帘就知道外面白了。原文裁短。
+MO023,modern,雪地上孩子的脚印,after_snow,modern_prose,《我与地坛》,史铁生,1991,譬如冬天雪地上孩子的脚印，总让人猜想他们是谁，曾在哪儿做过些什么，然后又都到哪儿去了；,high,雪停以后，最先出现在雪地上的东西。原文裁短。
+MO024,modern,我堆起一个雪人,after_snow,modern_poem,《雪人》,顾城,,我堆起一个雪人,high,雪后门口多出一个雪人的时候；原诗接下去是“代表笨拙的我／把你久等”。原文整行。写作年份有1980、1981两说，故留空。
+MO025,modern,一髻儿白花,after_snow,modern_prose,《济南的冬天》,老舍,1931,看吧，山上的矮松越发的青黑，树尖上顶着一髻儿白花，好像日本看护妇。,high,雪后树梢上顶着的那一小撮白。原文裁短。
+MO026,modern,雪晴,after_snow,book_title,《雪晴》,沈从文,1946,《雪晴》,high,雪停、出太阳的那个早晨，两个字说完。候选句为小说篇名。
+MO027,modern,穿林海跨雪原,daxue,song_lyric,现代京剧《智取威虎山》第五场“打虎上山”,上海京剧院集体改编,1967,穿林海跨雪原气冲霄汉！,high,大雪节气这天出门，踩着雪也可以走出杨子荣的架势；会唱的人自带锣鼓点。原文裁短；年份取《红旗》1967年第8期刊本，1970年演出本此句相同。
+MO028,modern,大雪无痕,daxue,book_title,《大雪无痕》,陆天明,2000,《大雪无痕》,high,大雪这天未必真有雪，“无痕”正好两头都说得通。候选句为书名。
+MO029,modern,湖南大雪,daxue,modern_poem,《湖南大雪——赠长沙李元洛》,洛夫,,《湖南大雪——赠长沙李元洛》,high,大雪节气借一个诗题；南方落大雪本身就是件新鲜事。候选句为诗题裁短，写作年份未核实故留空。
+MO030,modern,太阳短命的日子,daxue,modern_poem,《冬》,穆旦,1976,我爱在淡淡的太阳短命的日子，,high,大雪前后白昼最短，下午四五点天就黑了。原文裁短。
+MO031,modern,雪五尺,daxue,haiku,《七番日记》,小林一茶,1812,是がまあつひの栖か雪五尺,high,大雪这天，三个字量出雪的厚度。候选句为俳句原文中的汉字，未经翻译。
+MO032,modern,一炉火。一屋灯光。,winter_night,modern_poem,《寒夜》,卞之琳,1930,一炉火。一屋灯光。,high,冬夜回到家，屋里有的就是这两样。原文首行整行，句号照录。
+MO033,modern,深夜一枝灯,winter_night,modern_poem,《十二月十九夜》,废名,1936,深夜一枝灯，,high,冬夜独坐，只开一盏灯的时候；诗题里的十二月也应景。原文整行去逗号。
+MO034,modern,冬夜的声音,winter_night,modern_poem,《十二月十九夜》,废名,1936,是冬夜的声音。,high,夜深人静，只听得见炉火或暖气的响动；原诗上一行是“炉火是墙上的树影”。原文裁短。
+MO035,modern,冬天伴着火炉和书,winter_night,modern_prose,《我与地坛》,史铁生,1991,冬天伴着火炉和书，一遍遍坚定不死的决心，写一些并不发出的信。,high,冬夜守着暖气或炉子看书的时候；只取前半句，后面沉的部分不带出来。原文裁短。
+MO036,modern,世界睡了而你我醒着,winter_night,modern_poem,《湖南大雪——赠长沙李元洛》,洛夫,,世界睡了而你我醒着,high,雪夜长谈到很晚，或者只是还没睡的人。原文裁短，写作年份未核实故留空。
+MO037,modern,如果在冬夜，一个旅人,winter_night,book_title,《如果在冬夜，一个旅人》（Se una notte d'inverno un viaggiatore）,伊塔洛·卡尔维诺,1979,Se una notte d'inverno un viaggiatore｜通行中译书名：如果在冬夜，一个旅人,high,冬夜还在路上的人；一句没有说完的话，正合适留白。候选句为通行中译书名（另有旧译《寒冬夜行人》）。
+MO038,modern,雪花飘飞的不眠之夜,winter_night,modern_poem,《冬》,穆旦,1976,我爱在雪花飘飞的不眠之夜，,high,下雪又睡不着的晚上。原文裁短。
+MO039,modern,冒了严寒,freezing,novel,《故乡》（《呐喊》）,鲁迅,1921,我冒了严寒，回到相隔二千余里，别了二十余年的故乡去。,high,最冷的早晨出门上班，四个字够了；读过课文的人会自动接下一句。原文裁短。
+MO040,modern,好冷的天,freezing,novel,《呼兰河传》,萧红,1940,“好冷的天，地皮冻裂了，吞了我的馒头了。”,high,零下的早晨，卖馒头老头的一句俏皮话；只取开头，后面的留给读过的人。原文裁短。
+MO041,modern,到处都是冰凌,freezing,modern_poem,《回答》,北岛,1976,为什么到处都是冰凌？,high,屋檐、车顶都挂着冰的日子，照字面读就成立。原文裁短。
+MO042,modern,寒冷像花,freezing,modern_poem,《静坐》,林徽因,1936,寒冷像花，——,high,冷到极处反而觉得清爽的那种天。原文裁短。
+MO043,modern,见识冰块,freezing,novel,《百年孤独》（Cien años de soledad）,加西亚·马尔克斯；范晔译,1967,"Muchos años después, frente al pelotón de fusilamiento, el coronel Aureliano Buendía había de recordar aquella tarde remota en que su padre lo llevó a conocer el hielo.｜通行中译（范晔译）：多年以后，面对行刑队，奥雷里亚诺·布恩迪亚上校将会回想起父亲带他去见识冰块的那个遥远的下午。",high,河面湖面结冰的那天，去看冰。候选句取自范晔通行译文，裁短。
+MO044,modern,严寒和太阳,freezing,foreign_poem,《冬天的早晨》（Зимнее утро）,普希金；戈宝权译,1829,Мороз и солнце; день чудесный!｜通行中译（戈宝权译）：严寒和太阳，真是多么美好的日子！,high,干冷又大晴的天，冷和亮一起来。候选句取自戈宝权通行译文，裁短。
+MO045,modern,南极料理人,freezing,film_title,《南极料理人》（南極料理人）,冲田修一（导演）,2009,南極料理人｜中文片名：南极料理人,high,冷到像在南极的日子，还是得好好做饭、好好吃饭。候选句为片名，即日文原题的汉字（简体写法）。
+MO046,modern,冬泳,freezing,book_title,《冬泳》,班宇,2018,《冬泳》,high,最冷的天里一个最不合时宜的词，看一眼就打个冷战。候选句为书名。
+MO047,modern,风后面是风,wind,modern_poem,《四姐妹》,海子,1989,风后面是风,high,风一阵接一阵、刮个不停的日子。原文整行。
+MO048,modern,宣统那年的风,wind,modern_poem,《红玉米》,痖弦,1957,宣统那年的风吹着,high,北风里忽然有了年代感；原诗接“吹着那串红玉米”。原文裁短。
+MO049,modern,风扫着北方的平原,wind,modern_poem,《在寒冷的腊月的夜里》,穆旦,1941,在寒冷的腊月的夜里，风扫着北方的平原，,high,北方大风降温的夜晚，一个“扫”字。原文裁短。
+MO050,modern,寒风吹彻,wind,modern_prose,《寒风吹彻》（《一个人的村庄》）,刘亮程,1998,《寒风吹彻》,high,风把人吹透的那种天。候选句为散文篇名。
+MO051,modern,呼啸山庄,wind,book_title,《呼啸山庄》（Wuthering Heights）,艾米莉·勃朗特,1847,Wuthering Heights｜通行中译书名：呼啸山庄,high,窗外大风呼啸的日子，自家楼也可以叫这个名字。候选句为通行中译书名。
+MO052,modern,雾中风景,fog,film_title,《雾中风景》（Τοπίο στην ομίχλη）,西奥·安哲罗普洛斯（导演）,1988,Τοπίο στην ομίχλη｜通行中译片名：雾中风景,high,起雾的早晨，眼前所见就是这四个字。候选句为通行中译片名。
+MO053,modern,雾月牛栏,fog,book_title,《雾月牛栏》,迟子建,1996,《雾月牛栏》,high,连日大雾的时候，借一个有泥土气的名字。候选句为小说篇名。
+MO054,modern,好像在池塘的水底,fog,novel,《绿毛水怪》,王小波,,我们好像在池塘的水底。,high,雾夜走在路灯下的感觉；原文下一句是“从一个月亮走向另一个月亮”。原文裁短，写作年份未核实故留空。
+MO055,modern,little cat feet,fog,foreign_poem,Fog,Carl Sandburg,1916,The fog comes / on little cat feet.,high,雾不声不响来了的早晨。候选句为英文原文裁短。
+MO056,modern,冬有冬的来意,winter_any,modern_poem,《静坐》,林徽因,1936,冬有冬的来意，,high,入冬后任何一天都成立：冬天不是白来的。原文整行去逗号。
+MO057,modern,冬天是圆号和长笛,winter_any,modern_prose,《我与地坛》,史铁生,1991,如果以乐器来对应四季，我想春天应该是小号，夏天是定音鼓，秋天是大提琴，冬天是圆号和长笛。,high,给冬天配一个声音；安静的冬日里可以想一想像不像。原文裁短。
+MO058,modern,忽然想到豆腐,winter_any,modern_prose,《冬天》,朱自清,1933,说起冬天，忽然想到豆腐。,high,冬天的饭点前后；一句没头没脑的话，偏偏人人都懂。原文裁短。
+MO059,modern,冬阳·童年·骆驼队,winter_any,modern_prose,《冬阳·童年·骆驼队》（《城南旧事》出版后记）,林海音,1960,《冬阳·童年·骆驼队》,high,冬天出太阳的午后，三个词并排放着，像小时候的一张照片。候选句为篇名整题。
+MO060,modern,冬牧场,winter_any,book_title,《冬牧场》,李娟,2012,《冬牧场》,high,漫长的冬天里，三个字把日子过成一片牧场。候选句为书名。

@@ -1,0 +1,61 @@
+candidate_id,persona,phrase,slot,source_kind,source_work,source_creator,source_year,source_line,confidence,why
+MU001,music,寒夜里看雪飘过,snow,song_lyric,海阔天空,Beyond（黄家驹 词曲）,1993,今天我 寒夜里看雪飘过,high,下雪的夜里读到，正好站在这句歌词的现场；不说心情，只说看雪。
+MU002,music,雪依然在下,snow,song_lyric,白桦林,朴树,1999,雪依然在下 那村庄依然安详,high,雪下了很久还没停的时候，一句平静的陈述。原歌是战争挽歌，单看只剩雪。
+MU003,music,雪地上撒点儿野,snow,song_lyric,快让我在雪地上撒点儿野,崔健,1991,快让我哭 快让我笑 快让我在这雪地上撒点儿野,high,下雪天想出门疯一下的念头。通行歌词本作“在这雪地上”，专辑《解决》曲名无“这”字，所裁七字在两种写法里都连续成立。
+MU004,music,下得那么认真,snow,song_lyric,认真的雪,薛之谦,2006,雪下得那么深 下得那么认真,high,大雪下得又密又久时，不提雪字也知道在说什么。流行歌出身，不在摇滚民谣口味内，取的是这半句的梗。
+MU005,music,雪花绽放的气候,snow,song_lyric,红豆,王菲（林夕 词，柳重言 曲）,1998,雪花绽放的气候,high,把下雪说成“绽放”，下雪当天读到像一句邀请。上一行是“还没好好地感受”，其中“的/地”各歌词本写法不一，故原句栏只填本行。
+MU006,music,信一样的雪花白,snow,song_lyric,乡愁四韵,余光中 诗；罗大佑 谱曲演唱,1982,那信一样的雪花白,high,雪白得像一封家信，下雪天想家的人会被说中。原句栏填的是罗大佑唱词（收于《之乎者也》），余光中原诗此行无“那”字。
+MU007,music,下雪的北京,snow,song_lyric,旅行的意义,陈绮贞,2005,你踏过下雪的北京,high,北京下雪那天专用，五个字就是一张明信片；只适合定位在北京的用户。年份按专辑《华丽的冒险》。
+MU008,music,看大雪如何衰老的,snow,song_lyric,漠河舞厅,柳爽,2020,看大雪如何衰老的 我的眼睛如何融化,high,雪下到后半程、开始变旧的时候，这句比“雪要停了”多一层时间感。
+MU009,music,雪花飘飘,snow,song_lyric,一剪梅,费玉清（娃娃 词，陈怡 曲）,1983,雪花飘飘 北风萧萧 天地一片苍茫,high,下雪时人人会接下半句；2020年在海外成为迷因“XUE HUA PIAO PIAO”，取的是这个梗。老歌，不在摇滚民谣口味内。
+MU010,music,Snow (Hey Oh),snow,song_title,Snow (Hey Oh),Red Hot Chili Peppers,2006,Where it's so white as snow,high,下雪时一句带招呼感的歌名。原文歌名，括号是原题的一部分。
+MU011,music,50 Words for Snow,snow,song_title,50 Words for Snow,Kate Bush,2011,Let me hear your 50 words for snow,high,雪下个不停时，想起雪可以有五十种叫法。原文歌名，也是专辑名。
+MU012,music,White Winter Hymnal,snow,song_title,White Winter Hymnal,Fleet Foxes,2008,And turn the white snow red as strawberries in the summertime,high,白茫茫的雪天，三个词像一首小圣歌的标题。原文歌名。
+MU013,music,Angel in the Snow,snow,song_title,Angel in the Snow,Elliott Smith,2007,Angel in the snow,high,躺在新雪上印出的“雪天使”。原文歌名，收于遗作集《New Moon》。
+MU014,music,Fox in the Snow,snow,song_lyric,The Fox in the Snow,Belle and Sebastian,1996,"Fox in the snow, where do you go",high,雪地里一只小动物的画面。原文歌词首句的前半，歌名比它多一个 The。
+MU015,music,Snowstorm,snow,song_title,Snowstorm,Galaxie 500,1989,Well there's gonna be a snowstorm,high,暴雪预警那天的一个词，歌里唱的也是“要下暴雪了”。原文歌名。
+MU016,music,Into White,snow,song_title,Into White,Cat Stevens,1970,And everything emptying into white,high,大雪把颜色一点点收走的时候。原文歌名。
+MU017,music,Avalanche,snow,song_title,Avalanche,Leonard Cohen,1971,I stepped into an avalanche,high,雪大到出门像走进雪崩的日子，一个词的自嘲。原文歌名，原歌很暗，单看只是大雪。
+MU018,music,开始飘起了白雪,first_snow,song_lyric,恋恋风尘,老狼（高晓松 词曲）,1995,那天黄昏 开始飘起了白雪,high,初雪刚落下的那一刻，“开始”两个字正好。
+MU019,music,来得更晚一些,first_snow,song_lyric,2002年的第一场雪,刀郎,2004,2002年的第一场雪 比以往时候来得更晚一些,medium,初雪迟到的年份读到会笑，人人能接出上半句。“来得/来的”两种写法在各歌词本并存，没能核到官方歌词本，所以标 medium。
+MU020,music,冰雪融化的早晨,after_snow,song_lyric,傲寒,马頔,2014,在稻城冰雪融化的早晨,high,雪后放晴、屋檐开始滴水的早上。原句在求婚，单看是一个干净的早晨。
+MU021,music,The Sound of Silence,after_snow,song_title,The Sound of Silence,Simon & Garfunkel（Paul Simon 词曲）,1964,And touched the sound of silence,high,雪后全城像被消了音的那种安静。原文歌名；原歌并不写雪，这里是借用。
+MU022,music,A world in white,after_snow,song_lyric,New Year's Day,U2,1983,A world in white gets underway,high,雪后推开窗的第一眼。原文歌词片段；同曲歌名已在库中，入选时注意同曲密度。
+MU023,music,Ice is slowly melting,after_snow,song_lyric,Here Comes the Sun,The Beatles（George Harrison 词曲）,1969,"Little darlin', I feel that ice is slowly melting",high,雪后回暖、冰开始化的那天。原文歌词片段；同曲歌名已在库中，入选时注意同曲密度。
+MU024,music,Whiter shade of pale,after_snow,song_lyric,A Whiter Shade of Pale,Procol Harum（Keith Reid 词）,1967,Turned a whiter shade of pale,high,雪后天地比苍白还白一层。原文歌词片段，即歌名去掉冠词 A；原歌与雪无关，这里是借用。
+MU025,music,寒夜里四季如春,winter_night,song_lyric,南山南,马頔,2014,我在北方的寒夜里 四季如春,high,北方有暖气的冬夜，屋里屋外两个季节；原句的反差正好落在集中供暖上。
+MU026,music,生起火来,winter_night,song_lyric,不会说话的爱情,周云蓬,2010,我们烧自己的房子和身体生起火来,high,冬夜围炉的动作，四个字有热气。原句语境是决绝的告别，裁出来只剩生火。
+MU027,music,Winter Lady,winter_night,song_title,Winter Lady,Leonard Cohen,1967,"Traveling lady, stay awhile",high,冬夜留人的一首短歌的名字。原文歌名，歌词里并不出现这两个词，原句栏填的是首句。
+MU028,music,Before the winter fire,winter_night,song_lyric,Who Knows Where the Time Goes?,Sandy Denny（Fairport Convention 版）,1969,"Before the winter fire, I will still be dreaming",high,冬夜对着炉火发呆的姿势。原文歌词片段；年份按 Fairport Convention 专辑《Unhalfbricking》。
+MU029,music,Light My Fire,winter_night,song_title,Light My Fire,The Doors,1967,"Come on baby, light my fire",high,冬夜围炉时的双关，把情歌读成生火。原文歌名。
+MU030,music,Shelter from the Storm,winter_night,song_title,Shelter from the Storm,Bob Dylan,1975,"""I'll give you shelter from the storm""",high,风雪夜推门进屋的那一刻。原文歌名。
+MU031,music,咬着冷冷的牙,freezing,song_lyric,狼,齐秦,1985,我只有咬着冷冷的牙 报以两声长啸,high,严寒里出门的表情，连牙都是冷的；会唱的人自动接下半句。
+MU032,music,你冻吗,freezing,song_lyric,富士山下,陈奕迅（林夕 词，泽日生 曲）,2006,拦路雨偏似雪花 饮泣的你冻吗,high,降温那天屏幕上一句粤语的问候，三个字，像有人在问你。流行歌出身，取的是林夕这半句。
+MU033,music,嘴唇变得干裂的时候,freezing,song_lyric,北京的冬天,老狼（郁冬 词曲）,2007,北京的冬天 嘴唇变得干裂的时候,high,北方干冷天的身体感受，比“好冷”具体。九个字，偏长。
+MU034,music,Under Ice,freezing,song_title,Under Ice,Kate Bush,1985,The river has frozen over,high,河面封冻的日子，两个词有点冷也有点险。原文歌名。
+MU035,music,The Thin Ice,freezing,song_title,The Thin Ice,Pink Floyd（Roger Waters 词曲）,1979,If you should go skating on the thin ice of modern life,high,刚结冰的湖面和“如履薄冰”的日常同时成立。原文歌名。
+MU036,music,Ice age coming,freezing,song_lyric,Idioteque,Radiohead,2000,"Ice age coming, ice age coming",high,寒潮预警当天的冷笑话。原文歌词片段。
+MU037,music,Skating on your name,freezing,song_lyric,Alice,Tom Waits（Tom Waits、Kathleen Brennan 词曲）,2002,To go skating on your name,high,结冰的池塘上用冰刀写一个人的名字。原文歌词片段。
+MU038,music,大风吹,wind,song_title,大风吹,草东没有派对,2016,大风吹着谁 谁就倒楣,high,大风天三个字就够；既是歌名也是儿时游戏，下半句留给知道的人。
+MU039,music,风继续吹,wind,song_title,风继续吹,张国荣（郑国江 词，宇崎龙童 曲）,1983,风继续吹 不忍远离,high,大风刮了一整天还没停的时候，这四个字是陈述也是歌名。
+MU040,music,北风那个吹,wind,song_lyric,北风吹（歌剧《白毛女》选段）,贺敬之、丁毅 词；马可、张鲁等 曲,1945,北风那个吹 雪花那个飘,high,北风天里谁都能哼出来的一句，带点自嘲的年代感。不在摇滚民谣口味内，取的是梗。
+MU041,music,刮风这天,wind,song_lyric,晴天,周杰伦,2003,刮风这天 我试过握着你手,high,大风天读到，后半句自己会在脑子里唱出来。
+MU042,music,穿过旷野的风,wind,song_lyric,乌兰巴托的夜,贾樟柯、左小祖咒 填词；普日布道尔吉 曲,2004,穿过旷野的风 你慢些走,high,风很大的夜里，把风当成可以商量的对象。中文词为电影《世界》所填，原曲是蒙古国歌曲。
+MU043,music,Wuthering Heights,wind,song_title,Wuthering Heights,Kate Bush,1978,"Out on the wily, windy moors",high,wuthering 就是风呼啸，大风天读到《呼啸山庄》。原文歌名，也是小说名。
+MU044,music,Idiot Wind,wind,song_title,Idiot Wind,Bob Dylan,1975,"Idiot wind, blowing every time you move your mouth",high,被大风吹得没脾气时骂一句“傻风”。原文歌名。
+MU045,music,Four Strong Winds,wind,song_title,Four Strong Winds,Ian & Sylvia（Ian Tyson 词曲）,1963,Four strong winds that blow lonely,high,四面来风的大风天。原文歌名。
+MU046,music,大雾重重,fog,song_lyric,山雀,万能青年旅店（姬赓 词，董亚千 曲）,2020,大雾重重 时代喧哗造物忙,high,大雾天直接可用，知道下半句的人会多看一眼。
+MU047,music,雾里分不清影踪,fog,song_lyric,海阔天空,Beyond（黄家驹 词曲）,1993,风雨里追赶 雾里分不清影踪,high,能见度很低的早晨，路上的人确实只剩影子。
+MU048,music,Hazy shade of winter,fog,song_lyric,A Hazy Shade of Winter,Simon & Garfunkel（Paul Simon 词曲）,1966,And the sky is a hazy shade of winter,high,冬天雾蒙蒙的灰白天色。原文歌词片段，即歌名去掉冠词 A。
+MU049,music,Foggy Notion,fog,song_title,Foggy Notion,The Velvet Underground,1985,"Well I got a foggy notion, do it again",high,大雾天脑子也不太清楚的双关。原文歌名；1969年前后的录音，年份按首次发行的合集《VU》。
+MU050,music,冬天该很好,winter_any,song_lyric,春夏秋冬,张国荣（林振强 词，叶良俊 曲）,1999,冬天该很好 你若尚在场,high,整个冬天都成立的半句话，“该”字留了余地，下半句不说更好。
+MU051,music,火车开往冬天,winter_any,song_title,火车开往冬天,朴树,1999,这是一列开往冬天的火车,high,入冬或降温当天，像一句站台广播。取的是歌名，歌词原句语序不同。
+MU052,music,让我冬眠,winter_any,song_lyric,冬眠,何勇,1994,让我冬眠 我闭上一只眼,high,冬天早上起不来的人的心声。原歌是摇滚的反话，单看是赖床。
+MU053,music,这个冬天雪还不下,winter_any,song_lyric,姐姐,张楚,1992,这个冬天雪还不下 站在路上眼睛不眨,high,干冷无雪的冬天专用，等雪的人会被说中；下雪当天不宜出现。
+MU054,music,冬天的落阳,winter_any,song_lyric,光阴的故事,罗大佑,1982,春天的花开秋天的风以及冬天的落阳,high,冬天下午太阳落得早的那一刻，“落阳”比“夕阳”多一点旧时光。年份按罗大佑专辑《之乎者也》。
+MU055,music,大约在冬季,winter_any,song_title,大约在冬季,齐秦,1987,我想大约会是在冬季,high,被问“什么时候”的万能回答，冬天读到恰好兑现。传唱度很高，介于经典和大路货之间。
+MU056,music,Sweater Weather,winter_any,song_title,Sweater Weather,The Neighbourhood,2012,'Cause it's too cold,high,降温到要翻出毛衣的那天，本身也是英语里的日常说法。原文歌名。
+MU057,music,California Dreamin',winter_any,song_title,California Dreamin',The Mamas & the Papas（John Phillips、Michelle Phillips 词曲）,1965,California dreamin' on such a winter's day,high,灰冷的冬日想去暖和地方的白日梦。原文歌名。
+MU058,music,Deep and dark December,winter_any,song_lyric,I Am a Rock,Simon & Garfunkel（Paul Simon 词曲）,1966,In a deep and dark December,high,十二月天黑得最早的那几周，只宜在十二月出现。原文歌词片段；年份按二重唱版本，Paul Simon 独唱版早一年。
+MU059,music,Urge for Going,winter_any,song_title,Urge for Going,Joni Mitchell,1972,I get the urge for going but I never seem to go,high,一入冬就想走、又总没走成。原文歌名；歌写得更早，年份按她本人录音作为单曲 B 面发行的时间。
+MU060,music,A Long December,winter_any,song_title,A Long December,Counting Crows,1996,A long December and there's reason to believe,high,十二月过到一半觉得漫长的时候，只宜在十二月出现。原文歌名。
