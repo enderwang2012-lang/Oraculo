@@ -340,6 +340,69 @@ OVERRIDES: dict[str, dict] = {
         "boostAdd": [{"tag": "temp:cold", "weight": 2.0}, {"tag": "solar_term:shuangjiang", "weight": 2.0}],
         "_meta": {"emotion": "daily_romance", "tone": "tender"},
     },
+
+    "sb_2193": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "light_comfort", "tone": "warm"}},  # 猫冬
+    "sb_2194": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 冬有冬的来意
+    "sb_2195": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "warm"}},  # 忽然想到豆腐
+    "sb_2196": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "light_comfort", "tone": "warm"}},  # 大雪腌肉
+    "sb_2197": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 日染一瓣
+    "sb_2198": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "warm"}},  # 负暄闭目坐
+    "sb_2199": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 火车开往冬天
+    "sb_2200": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 让我冬眠
+    "sb_2201": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 这个冬天雪还不下
+    "sb_2202": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "cool"}},  # 冷处偏佳
+    "sb_2203": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 雪意和五点钟
+    "sb_2204": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "warm"}},  # 我与狸奴不出门
+    "sb_2205": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 怀民亦未寝
+    "sb_2206": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "warm"}},  # 深夜一枝灯
+    "sb_2207": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "light_comfort", "tone": "warm"}},  # 汤婆子
+    "sb_2208": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "light_comfort", "tone": "warm"}},  # 夜夜睡天明
+    "sb_2209": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "light_comfort", "tone": "warm"}},  # 煨得芋头熟
+    "sb_2210": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 不如休去
+    "sb_2211": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "warm"}},  # 寒夜里四季如春
+    "sb_2212": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "light_comfort", "tone": "warm"}},  # 温两碗酒
+    "sb_2213": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "light_comfort", "tone": "warm"}},  # 打边炉
+    "sb_2214": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "tender"}},  # 想安善
+    "sb_2215": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "tender"}},  # 你冻吗
+    "sb_2216": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "cool"}},  # 相唤不出手
+    "sb_2217": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "cool"}},  # 不知湖面已成冰
+    "sb_2218": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "bright"}},  # 忽作玻璃碎地声
+    "sb_2219": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "quiet_mirror", "tone": "cool"}},  # 冬泳
+    "sb_2220": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "cool"}},  # Skating on your name
+    "sb_2221": {"colorMoods": ["cool"], "colorBan": ["warm"], "_meta": {"emotion": "playful_meme", "tone": "playful"}},  # 冷气开放
+    "sb_2222": {"colorMoods": ["cool"], "colorBan": ["warm"], "_meta": {"emotion": "playful_meme", "tone": "playful"}},  # 把冰箱门带上
+    "sb_2223": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "playful_meme", "tone": "playful"}},  # 小心地滑
+    "sb_2224": {"colorMoods": ["cool"], "colorBan": ["warm"], "_meta": {"emotion": "playful_meme", "tone": "playful"}},  # 去冰
+    "sb_2225": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "cool"}},  # 帝企鹅日记
+    "sb_2226": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "cool"}},  # 大风吹
+    "sb_2227": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 风后面是风
+    "sb_2228": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "cool"}},  # 西北偏北
+    "sb_2229": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "cool"}},  # 城中增暮寒
+    "sb_2230": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 雾失楼台
+    "sb_2231": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 大雾重重
+    "sb_2232": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # little cat feet
+    "sb_2233": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 好像在池塘的水底
+    "sb_2234": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 如坐云雾
+    "sb_2235": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 晚来天欲雪
+    "sb_2236": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 宜初雪
+    "sb_2237": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 下雪了么
+    "sb_2238": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 好雪片片
+    "sb_2239": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 那雪正下得紧
+    "sb_2240": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "tender"}},  # 下得那么认真
+    "sb_2241": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "bright"}},  # 雪大如手
+    "sb_2242": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "playful"}},  # 雪地上撒点儿野
+    "sb_2243": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 夜深知雪重
+    "sb_2244": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 为瑞不宜多
+    "sb_2245": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 开门雪满山
+    "sb_2246": {"colorMoods": ["light", "cool"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "bright"}},  # 窗户纸上亮晃晃的
+    "sb_2247": {"colorMoods": ["light", "cool"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "bright"}},  # 快雪时晴
+    "sb_2248": {"colorMoods": ["light", "cool"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 雪皆呆白
+    "sb_2249": {"colorMoods": ["light", "cool"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 梅花上的雪
+    "sb_2250": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "light_comfort", "tone": "warm"}},  # 辣酱要多
+    "sb_2251": {"colorMoods": ["light", "cool"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # Into White
+    "sb_2252": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 湖中焉得更有此人
+    "sb_2253": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 飞鸿踏雪泥
+    "sb_2254": {"colorMoods": ["light", "cool"], "colorBan": ["dark"], "_meta": {"emotion": "playful_meme", "tone": "playful"}},  # 白狗身上肿
 }
 
 

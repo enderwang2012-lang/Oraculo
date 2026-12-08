@@ -7917,5 +7917,2095 @@
       "cadenceGroup": "medium_plain",
       "lifecycle": "active"
     }
+  },
+  {
+    "id": "sb_2193",
+    "text": "猫冬",
+    "textEn": "In for the winter",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_shelter",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2194",
+    "text": "冬有冬的来意",
+    "textEn": "Winter has its reasons",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_plain",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2195",
+    "text": "忽然想到豆腐",
+    "textEn": "Suddenly, tofu",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_table",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2196",
+    "text": "大雪腌肉",
+    "textEn": "Cure the meat",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "solar_term:daxue"
+      ],
+      "boost": [
+        {
+          "tag": "solar_term:daxue",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_table",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2197",
+    "text": "日染一瓣",
+    "textEn": "One petal a day",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_plain",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2198",
+    "text": "负暄闭目坐",
+    "textEn": "Eyes shut in the sun",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "daypart:noon",
+          "weight": 1.0
+        },
+        {
+          "tag": "daypart:afternoon",
+          "weight": 1.0
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_sun",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2199",
+    "text": "火车开往冬天",
+    "textEn": "Train into winter",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_plain",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2200",
+    "text": "让我冬眠",
+    "textEn": "Let me hibernate",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_shelter",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2201",
+    "text": "这个冬天雪还不下",
+    "textEn": "No snow this winter",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "negative": [
+        "weather:snow"
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_waiting",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2202",
+    "text": "冷处偏佳",
+    "textEn": "Better in the cold",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_cold",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2203",
+    "text": "雪意和五点钟",
+    "textEn": "Five o'clock, snow in the air",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "daypart:evening",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:overcast",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_waiting",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2204",
+    "text": "我与狸奴不出门",
+    "textEn": "The cat and I stay in",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_shelter",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2205",
+    "text": "怀民亦未寝",
+    "textEn": "Awake, as well",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "daypart:late_night",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_night",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2206",
+    "text": "深夜一枝灯",
+    "textEn": "One lamp at midnight",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "daypart:late_night",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_night",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2207",
+    "text": "汤婆子",
+    "textEn": "A bed warmer",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_shelter",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2208",
+    "text": "夜夜睡天明",
+    "textEn": "Sleeping until daylight",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_shelter",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2209",
+    "text": "煨得芋头熟",
+    "textEn": "Taro, roasted through",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_table",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2210",
+    "text": "不如休去",
+    "textEn": "Better to stay",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "daypart:evening",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_night",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2211",
+    "text": "寒夜里四季如春",
+    "textEn": "Spring-warm on a cold night",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "daypart:late_night",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_night",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2212",
+    "text": "温两碗酒",
+    "textEn": "Two bowls of warm wine",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_table",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2213",
+    "text": "打边炉",
+    "textEn": "A winter hotpot",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_table",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2214",
+    "text": "想安善",
+    "textEn": "Hoping you are well",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_plain",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2215",
+    "text": "你冻吗",
+    "textEn": "Are you cold",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_cold",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2216",
+    "text": "相唤不出手",
+    "textEn": "Too cold to wave",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_cold",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2217",
+    "text": "不知湖面已成冰",
+    "textEn": "The lake has turned to ice",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_cold",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2218",
+    "text": "忽作玻璃碎地声",
+    "textEn": "A shatter of glass",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_cold",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2219",
+    "text": "冬泳",
+    "textEn": "A winter swim",
+    "layer": "active",
+    "emotionTheme": "quiet_mirror",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_cold",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2220",
+    "text": "Skating on your name",
+    "textEn": "Skating on your name",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_cold",
+      "cadenceGroup": "latin_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2221",
+    "text": "冷气开放",
+    "textEn": "Air conditioning on",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_joke",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2222",
+    "text": "把冰箱门带上",
+    "textEn": "Shut the fridge",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_joke",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2223",
+    "text": "小心地滑",
+    "textEn": "Mind the ice",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_cold",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2224",
+    "text": "去冰",
+    "textEn": "Hold the ice",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool"
+      ],
+      "colorBan": [
+        "warm"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_joke",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2225",
+    "text": "帝企鹅日记",
+    "textEn": "March of the Penguins",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_cold",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2226",
+    "text": "大风吹",
+    "textEn": "A great wind",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:windy",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_wind",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2227",
+    "text": "风后面是风",
+    "textEn": "Wind behind the wind",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:windy",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_wind",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2228",
+    "text": "西北偏北",
+    "textEn": "North by Northwest",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:windy",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_wind",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2229",
+    "text": "城中增暮寒",
+    "textEn": "Colder in town at dusk",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "daypart:evening",
+          "weight": 1.5
+        },
+        {
+          "tag": "temp:cold",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_dusk",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2230",
+    "text": "雾失楼台",
+    "textEn": "Towers lost in fog",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:fog",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_fog",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2231",
+    "text": "大雾重重",
+    "textEn": "Fog upon fog",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:fog",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_fog",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2232",
+    "text": "little cat feet",
+    "textEn": "On little cat feet",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:fog",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_fog",
+      "cadenceGroup": "latin_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2233",
+    "text": "好像在池塘的水底",
+    "textEn": "As if under a pond",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:fog",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_fog",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2234",
+    "text": "如坐云雾",
+    "textEn": "Sitting in a cloud",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:fog",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_fog",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2235",
+    "text": "晚来天欲雪",
+    "textEn": "Snow by evening",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "daypart:evening",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:overcast",
+          "weight": 3.0
+        },
+        {
+          "tag": "weather:snow",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "winter_waiting",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2236",
+    "text": "宜初雪",
+    "textEn": "Right for first snow",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2237",
+    "text": "下雪了么",
+    "textEn": "Is it snowing",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2238",
+    "text": "好雪片片",
+    "textEn": "Good snow, flake by flake",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2239",
+    "text": "那雪正下得紧",
+    "textEn": "Snow coming down hard",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2240",
+    "text": "下得那么认真",
+    "textEn": "Falling in earnest",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2241",
+    "text": "雪大如手",
+    "textEn": "Hand-sized snow",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2242",
+    "text": "雪地上撒点儿野",
+    "textEn": "Run wild in the snow",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2243",
+    "text": "夜深知雪重",
+    "textEn": "Deep night, heavy snow",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        },
+        {
+          "tag": "daypart:late_night",
+          "weight": 1.5
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2244",
+    "text": "为瑞不宜多",
+    "textEn": "Too much of a good omen",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2245",
+    "text": "开门雪满山",
+    "textEn": "Snow all over the hills",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_after",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2246",
+    "text": "窗户纸上亮晃晃的",
+    "textEn": "The paper window glows",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "light",
+        "cool"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_after",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2247",
+    "text": "快雪时晴",
+    "textEn": "Snow, then clear",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:clear",
+          "weight": 3.0
+        },
+        {
+          "tag": "weather:snow",
+          "weight": 2.0
+        }
+      ],
+      "colorMoods": [
+        "light",
+        "cool"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_after",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2248",
+    "text": "雪皆呆白",
+    "textEn": "The snow stands blank white",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "light",
+        "cool"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_after",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2249",
+    "text": "梅花上的雪",
+    "textEn": "Snow on the plum blossoms",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "light",
+        "cool"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_after",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2250",
+    "text": "辣酱要多",
+    "textEn": "Extra chili sauce",
+    "layer": "active",
+    "emotionTheme": "light_comfort",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "warm",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_after",
+      "cadenceGroup": "short_image",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2251",
+    "text": "Into White",
+    "textEn": "Into White",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "light",
+        "cool"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "latin_phrase",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2252",
+    "text": "湖中焉得更有此人",
+    "textEn": "Someone else on the lake",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2253",
+    "text": "飞鸿踏雪泥",
+    "textEn": "A goose print in the snow",
+    "layer": "active",
+    "emotionTheme": "lyric_image",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "season:winter"
+      ],
+      "boost": [
+        {
+          "tag": "season:winter",
+          "weight": 1.5
+        },
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "cool",
+        "light"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_after",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
+  },
+  {
+    "id": "sb_2254",
+    "text": "白狗身上肿",
+    "textEn": "The white dog looks swollen",
+    "layer": "active",
+    "emotionTheme": "playful_meme",
+    "dispatch": {
+      "universal": true,
+      "onlyWhen": [
+        "weather:snow"
+      ],
+      "boost": [
+        {
+          "tag": "weather:snow",
+          "weight": 3.0
+        }
+      ],
+      "colorMoods": [
+        "light",
+        "cool"
+      ],
+      "colorBan": [
+        "dark"
+      ]
+    },
+    "freshness": {
+      "semanticCluster": "snow_now",
+      "cadenceGroup": "medium_plain",
+      "lifecycle": "active"
+    }
   }
 ]

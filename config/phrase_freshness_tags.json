@@ -1898,5 +1898,315 @@
     "semanticCluster": "lyric_image",
     "cadenceGroup": "medium_plain",
     "lifecycle": "active"
+  },
+  "sb_2193": {
+    "semanticCluster": "winter_shelter",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2194": {
+    "semanticCluster": "winter_plain",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2195": {
+    "semanticCluster": "winter_table",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2196": {
+    "semanticCluster": "winter_table",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2197": {
+    "semanticCluster": "winter_plain",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2198": {
+    "semanticCluster": "winter_sun",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2199": {
+    "semanticCluster": "winter_plain",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2200": {
+    "semanticCluster": "winter_shelter",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2201": {
+    "semanticCluster": "winter_waiting",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2202": {
+    "semanticCluster": "winter_cold",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2203": {
+    "semanticCluster": "winter_waiting",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2204": {
+    "semanticCluster": "winter_shelter",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2205": {
+    "semanticCluster": "winter_night",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2206": {
+    "semanticCluster": "winter_night",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2207": {
+    "semanticCluster": "winter_shelter",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2208": {
+    "semanticCluster": "winter_shelter",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2209": {
+    "semanticCluster": "winter_table",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2210": {
+    "semanticCluster": "winter_night",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2211": {
+    "semanticCluster": "winter_night",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2212": {
+    "semanticCluster": "winter_table",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2213": {
+    "semanticCluster": "winter_table",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2214": {
+    "semanticCluster": "winter_plain",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2215": {
+    "semanticCluster": "winter_cold",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2216": {
+    "semanticCluster": "winter_cold",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2217": {
+    "semanticCluster": "winter_cold",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2218": {
+    "semanticCluster": "winter_cold",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2219": {
+    "semanticCluster": "winter_cold",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2220": {
+    "semanticCluster": "winter_cold",
+    "cadenceGroup": "latin_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2221": {
+    "semanticCluster": "winter_joke",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2222": {
+    "semanticCluster": "winter_joke",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2223": {
+    "semanticCluster": "winter_cold",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2224": {
+    "semanticCluster": "winter_joke",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2225": {
+    "semanticCluster": "winter_cold",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2226": {
+    "semanticCluster": "winter_wind",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2227": {
+    "semanticCluster": "winter_wind",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2228": {
+    "semanticCluster": "winter_wind",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2229": {
+    "semanticCluster": "winter_dusk",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2230": {
+    "semanticCluster": "winter_fog",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2231": {
+    "semanticCluster": "winter_fog",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2232": {
+    "semanticCluster": "winter_fog",
+    "cadenceGroup": "latin_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2233": {
+    "semanticCluster": "winter_fog",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2234": {
+    "semanticCluster": "winter_fog",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2235": {
+    "semanticCluster": "winter_waiting",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2236": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2237": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2238": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2239": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2240": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2241": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2242": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2243": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2244": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2245": {
+    "semanticCluster": "snow_after",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2246": {
+    "semanticCluster": "snow_after",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2247": {
+    "semanticCluster": "snow_after",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2248": {
+    "semanticCluster": "snow_after",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2249": {
+    "semanticCluster": "snow_after",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2250": {
+    "semanticCluster": "snow_after",
+    "cadenceGroup": "short_image",
+    "lifecycle": "active"
+  },
+  "sb_2251": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "latin_phrase",
+    "lifecycle": "active"
+  },
+  "sb_2252": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2253": {
+    "semanticCluster": "snow_after",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
+  },
+  "sb_2254": {
+    "semanticCluster": "snow_now",
+    "cadenceGroup": "medium_plain",
+    "lifecycle": "active"
   }
 }

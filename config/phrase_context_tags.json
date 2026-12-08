@@ -6772,5 +6772,808 @@
     "colorBan": [
       "dark"
     ]
+  },
+  "sb_2193": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "light_comfort",
+      "tone": "warm"
+    }
+  },
+  "sb_2194": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2195": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "warm"
+    }
+  },
+  "sb_2196": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "light_comfort",
+      "tone": "warm"
+    }
+  },
+  "sb_2197": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2198": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "warm"
+    }
+  },
+  "sb_2199": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2200": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2201": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2202": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "cool"
+    }
+  },
+  "sb_2203": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2204": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "warm"
+    }
+  },
+  "sb_2205": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2206": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "warm"
+    }
+  },
+  "sb_2207": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "light_comfort",
+      "tone": "warm"
+    }
+  },
+  "sb_2208": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "light_comfort",
+      "tone": "warm"
+    }
+  },
+  "sb_2209": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "light_comfort",
+      "tone": "warm"
+    }
+  },
+  "sb_2210": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2211": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "warm"
+    }
+  },
+  "sb_2212": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "light_comfort",
+      "tone": "warm"
+    }
+  },
+  "sb_2213": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "light_comfort",
+      "tone": "warm"
+    }
+  },
+  "sb_2214": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "tender"
+    }
+  },
+  "sb_2215": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "tender"
+    }
+  },
+  "sb_2216": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "cool"
+    }
+  },
+  "sb_2217": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "cool"
+    }
+  },
+  "sb_2218": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "bright"
+    }
+  },
+  "sb_2219": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "quiet_mirror",
+      "tone": "cool"
+    }
+  },
+  "sb_2220": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "cool"
+    }
+  },
+  "sb_2221": {
+    "colorMoods": [
+      "cool"
+    ],
+    "colorBan": [
+      "warm"
+    ],
+    "_meta": {
+      "emotion": "playful_meme",
+      "tone": "playful"
+    }
+  },
+  "sb_2222": {
+    "colorMoods": [
+      "cool"
+    ],
+    "colorBan": [
+      "warm"
+    ],
+    "_meta": {
+      "emotion": "playful_meme",
+      "tone": "playful"
+    }
+  },
+  "sb_2223": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "playful_meme",
+      "tone": "playful"
+    }
+  },
+  "sb_2224": {
+    "colorMoods": [
+      "cool"
+    ],
+    "colorBan": [
+      "warm"
+    ],
+    "_meta": {
+      "emotion": "playful_meme",
+      "tone": "playful"
+    }
+  },
+  "sb_2225": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "cool"
+    }
+  },
+  "sb_2226": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "cool"
+    }
+  },
+  "sb_2227": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2228": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "cool"
+    }
+  },
+  "sb_2229": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "cool"
+    }
+  },
+  "sb_2230": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2231": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2232": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2233": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2234": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2235": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2236": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2237": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2238": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2239": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2240": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "tender"
+    }
+  },
+  "sb_2241": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "bright"
+    }
+  },
+  "sb_2242": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "playful"
+    }
+  },
+  "sb_2243": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2244": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2245": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2246": {
+    "colorMoods": [
+      "light",
+      "cool"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "bright"
+    }
+  },
+  "sb_2247": {
+    "colorMoods": [
+      "light",
+      "cool"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "bright"
+    }
+  },
+  "sb_2248": {
+    "colorMoods": [
+      "light",
+      "cool"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2249": {
+    "colorMoods": [
+      "light",
+      "cool"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2250": {
+    "colorMoods": [
+      "warm",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "light_comfort",
+      "tone": "warm"
+    }
+  },
+  "sb_2251": {
+    "colorMoods": [
+      "light",
+      "cool"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2252": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2253": {
+    "colorMoods": [
+      "cool",
+      "light"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "lyric_image",
+      "tone": "calm"
+    }
+  },
+  "sb_2254": {
+    "colorMoods": [
+      "light",
+      "cool"
+    ],
+    "colorBan": [
+      "dark"
+    ],
+    "_meta": {
+      "emotion": "playful_meme",
+      "tone": "playful"
+    }
   }
 }

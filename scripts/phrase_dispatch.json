@@ -2880,5 +2880,920 @@
       ],
       "priority": 10
     }
+  },
+  "sb_2193": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2194": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2195": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2196": {
+    "universal": true,
+    "onlyWhen": [
+      "solar_term:daxue"
+    ],
+    "boost": [
+      {
+        "tag": "solar_term:daxue",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2197": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2198": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "daypart:noon",
+        "weight": 1.0
+      },
+      {
+        "tag": "daypart:afternoon",
+        "weight": 1.0
+      }
+    ]
+  },
+  "sb_2199": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2200": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2201": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ],
+    "negative": [
+      "weather:snow"
+    ]
+  },
+  "sb_2202": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2203": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "daypart:evening",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:overcast",
+        "weight": 2.0
+      }
+    ]
+  },
+  "sb_2204": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2205": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "daypart:late_night",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2206": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "daypart:late_night",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2207": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2208": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2209": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2210": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "daypart:evening",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2211": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "daypart:late_night",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2212": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2213": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2214": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2215": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2216": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2217": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2218": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2219": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2220": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2221": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2222": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2223": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2224": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2225": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.5
+      }
+    ]
+  },
+  "sb_2226": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:windy",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2227": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:windy",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2228": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:windy",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2229": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "daypart:evening",
+        "weight": 1.5
+      },
+      {
+        "tag": "temp:cold",
+        "weight": 2.0
+      }
+    ]
+  },
+  "sb_2230": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:fog",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2231": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:fog",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2232": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:fog",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2233": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:fog",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2234": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:fog",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2235": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "daypart:evening",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:overcast",
+        "weight": 3.0
+      },
+      {
+        "tag": "weather:snow",
+        "weight": 2.0
+      }
+    ]
+  },
+  "sb_2236": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2237": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2238": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2239": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2240": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2241": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2242": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2243": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      },
+      {
+        "tag": "daypart:late_night",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2244": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2245": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2246": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2247": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:clear",
+        "weight": 3.0
+      },
+      {
+        "tag": "weather:snow",
+        "weight": 2.0
+      }
+    ]
+  },
+  "sb_2248": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2249": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2250": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2251": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2252": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2253": {
+    "universal": true,
+    "onlyWhen": [
+      "season:winter"
+    ],
+    "boost": [
+      {
+        "tag": "season:winter",
+        "weight": 1.5
+      },
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2254": {
+    "universal": true,
+    "onlyWhen": [
+      "weather:snow"
+    ],
+    "boost": [
+      {
+        "tag": "weather:snow",
+        "weight": 3.0
+      }
+    ]
   }
 }
