@@ -22,19 +22,29 @@ struct PhraseTimelineProvider: TimelineProvider {
 
     func getSnapshot(in context: Context, completion: @escaping (PhraseEntry) -> Void) {
         PhraseStore.shared.reloadFromDisk()
-        completion(makeEntry(for: Date()))
+        completion(makeEntry(for: Date()).entry)
     }
 
     func getTimeline(in context: Context, completion: @escaping (Timeline<PhraseEntry>) -> Void) {
         PhraseStore.shared.reloadFromDisk()
 
         let now = Date()
-        var entries: [PhraseEntry] = [makeEntry(for: now)]
+        var reserved: [PhraseExposure] = []
+        var entries: [PhraseEntry] = []
         var cursor = now
+        let today = makeEntry(for: now, reserved: reserved)
+        entries.append(today.entry)
+        if let exposure = today.exposure {
+            reserved.append(exposure)
+        }
 
         for _ in 0 ..< Self.futureMidnightEntryCount {
             let midnight = nextMidnight(after: cursor)
-            entries.append(makeEntry(for: midnight))
+            let built = makeEntry(for: midnight, reserved: reserved)
+            entries.append(built.entry)
+            if let exposure = built.exposure {
+                reserved.append(exposure)
+            }
             cursor = midnight
         }
 
@@ -42,27 +52,32 @@ struct PhraseTimelineProvider: TimelineProvider {
         completion(Timeline(entries: entries, policy: .after(reloadAfter)))
     }
 
-    private func makeEntry(for date: Date) -> PhraseEntry {
+    private func makeEntry(for date: Date, reserved: [PhraseExposure] = []) -> (entry: PhraseEntry, exposure: PhraseExposure?) {
         let dayKey = PhraseStore.dayKey(for: date)
         let dailyOracle = DailyOracleService()
         let isToday = dayKey == PhraseStore.dayKey(for: Date())
 
         // 仅「今天」读 App Group；未来 entry 一律按日种子推算，避免旧 sync 污染。
-        if isToday, let snapshot = dailyOracle.loadDisplayedSnapshot(for: date) {
-            return PhraseEntry(
+        if isToday, let displayed = dailyOracle.loadDisplayedMoment(for: date) {
+            let entry = PhraseEntry(
                 date: date,
-                phraseText: snapshot.phraseText,
-                phraseTextEn: snapshot.phraseTextEn,
-                dayKey: snapshot.dayKey,
-                colorHex: snapshot.colorHex,
-                usesLightText: snapshot.usesLightText,
-                colorFamily: snapshot.colorFamily,
-                colorTextMode: snapshot.colorTextMode
+                phraseText: displayed.phrase.text,
+                phraseTextEn: displayed.phrase.textEn,
+                dayKey: displayed.dayKey,
+                colorHex: displayed.nipponColor.hex,
+                usesLightText: displayed.nipponColor.usesLightText,
+                colorFamily: displayed.nipponColor.family,
+                colorTextMode: displayed.nipponColor.textMode?.rawValue
             )
+            return (entry, reservedExposure(phrase: displayed.phrase, dayKey: displayed.dayKey, shownAt: date))
         }
 
         let colors = NipponColorStore.loadColors(from: .main)
-        let phrase = PhraseStore.shared.contextualPhrase(for: date, source: .dailyAuto)
+        let phrase = PhraseStore.shared.contextualPhrase(
+            for: date,
+            source: .dailyAuto,
+            extraHistory: reserved
+        )
         let context = ContextSnapshotBuilder.snapshot(for: date)
         let nippon = DailyColorSelector.color(
             from: colors,
@@ -101,7 +116,24 @@ struct PhraseTimelineProvider: TimelineProvider {
             )
         }
 
-        return entry
+        return (entry, reservedExposure(phrase: phrase, dayKey: dayKey, shownAt: date))
+    }
+
+    /// 只在这一次预排里占位，不写入已看记录。用户还没真正看到未来那几天。
+    private func reservedExposure(
+        phrase: Phrase,
+        dayKey: String,
+        shownAt: Date
+    ) -> PhraseExposure {
+        return PhraseExposure(
+            phraseId: phrase.id,
+            semanticCluster: phrase.freshness.semanticCluster,
+            cadenceGroup: phrase.freshness.cadenceGroup,
+            source: .dailyAuto,
+            dayKey: dayKey,
+            shownAt: shownAt,
+            corpusVersion: PhraseStore.shared.activeCorpusVersion
+        )
     }
 
     private func sampleEntry() -> PhraseEntry {

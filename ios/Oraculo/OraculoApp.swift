@@ -38,6 +38,7 @@ struct OraculoApp: App {
                     if LocationContextProvider.isLocationContextEnabled {
                         LocationContextProvider.shared.refreshIfNeeded()
                         await OpenMeteoWeatherService.refreshSharedCacheIfPossible()
+                        session.applyWeatherSceneIfNeeded()
                     }
                     if await CorpusRemoteUpdateService.refreshIfNeeded() {
                         session.refreshOnResumeFromBackground()

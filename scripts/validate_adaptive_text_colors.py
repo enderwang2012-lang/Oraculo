@@ -61,9 +61,17 @@ checks = [
     (
         ROOT / "ios/Shared/DailyOracle.swift",
         [
+            "SharedOracleMomentStore.shared.save(",
+            "colorTextMode: shared.colorTextMode",
+        ],
+        [],
+    ),
+    (
+        ROOT / "ios/Shared/SharedOracleMomentStore.swift",
+        [
             "sharedTodayColorTextModeKey",
-            "moment.nipponColor.textMode?.rawValue",
-            "colorTextMode: textMode",
+            "colorTextMode: moment.nipponColor.textMode?.rawValue",
+            "colorTextMode: defaults.string(forKey: AppConstants.sharedTodayColorTextModeKey)",
         ],
         [],
     ),
@@ -71,7 +79,7 @@ checks = [
         ROOT / "ios/OraculoWidget/OraculoWidget.swift",
         [
             "let colorTextMode: String?",
-            "colorTextMode: snapshot.colorTextMode",
+            "colorTextMode: displayed.nipponColor.textMode?.rawValue",
             "colorTextMode: nippon.textMode?.rawValue",
         ],
         [],

@@ -16,6 +16,42 @@ struct ContextSnapshot: Equatable {
     let geoCell: String?
     let locationSource: String
     let localeID: String
+    /// 与主天气并存的标签，例如晴天同时有风时的 `weather:windy`。
+    let supplementalTags: Set<String>
+
+    init(
+        dayKey: String,
+        season: String,
+        month: Int,
+        weekday: Int,
+        dayPart: String,
+        festivals: Set<String>,
+        weather: String?,
+        tempBand: String?,
+        solarTerm: String?,
+        geoRegion: String,
+        altitudeBand: String,
+        geoCell: String?,
+        locationSource: String,
+        localeID: String,
+        supplementalTags: Set<String> = []
+    ) {
+        self.dayKey = dayKey
+        self.season = season
+        self.month = month
+        self.weekday = weekday
+        self.dayPart = dayPart
+        self.festivals = festivals
+        self.weather = weather
+        self.tempBand = tempBand
+        self.solarTerm = solarTerm
+        self.geoRegion = geoRegion
+        self.altitudeBand = altitudeBand
+        self.geoCell = geoCell
+        self.locationSource = locationSource
+        self.localeID = localeID
+        self.supplementalTags = supplementalTags
+    }
 
     /// 扁平标签集，用于 `onlyWhen` / `boost` 匹配。
     var activeTags: Set<String> {
@@ -41,7 +77,12 @@ struct ContextSnapshot: Equatable {
         }
         if let tempBand {
             tags.insert("temp:\(tempBand)")
+            // 零下仍然算冷，已有的 temp:cold 加权不会在最冷的那天失效。
+            if tempBand == "freezing" {
+                tags.insert("temp:cold")
+            }
         }
+        tags.formUnion(supplementalTags)
         if let geoCell {
             tags.insert("geo_cell:\(geoCell)")
         }
@@ -61,6 +102,7 @@ struct ContextSnapshot: Equatable {
             geoCell ?? "",
             altitudeBand,
             locationSource,
+            supplementalTags.sorted().joined(separator: ","),
         ]
         return parts.joined(separator: "|")
     }

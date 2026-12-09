@@ -38,6 +38,9 @@ final class LocationContextPrivacyTests: XCTestCase {
         defaults.set("clear", forKey: AppConstants.sharedWeatherTagKey)
         defaults.set("hot", forKey: AppConstants.sharedTempBandKey)
         defaults.set(Date(), forKey: AppConstants.sharedWeatherUpdatedKey)
+        defaults.set(true, forKey: AppConstants.sharedWeatherWindyKey)
+        defaults.set(Data([1, 2, 3]), forKey: AppConstants.sharedWeatherForecastKey)
+        defaults.set("2026-12-08", forKey: AppConstants.sharedWeatherSceneSwapDayKey)
 
         LocationContextSettings.setEnabled(false, in: defaults)
 
@@ -175,6 +178,9 @@ final class LocationContextPrivacyTests: XCTestCase {
             AppConstants.sharedWeatherTagKey,
             AppConstants.sharedTempBandKey,
             AppConstants.sharedWeatherUpdatedKey,
+            AppConstants.sharedWeatherWindyKey,
+            AppConstants.sharedWeatherForecastKey,
+            AppConstants.sharedWeatherSceneSwapDayKey,
         ]
     }
 }

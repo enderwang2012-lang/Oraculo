@@ -18,6 +18,10 @@ enum AppConstants {
     static let sharedWeatherTagKey = "contextWeatherTag"
     static let sharedTempBandKey = "contextTempBand"
     static let sharedWeatherUpdatedKey = "contextWeatherUpdated"
+    static let sharedWeatherWindyKey = "contextWeatherWindy"
+    static let sharedWeatherForecastKey = "contextWeatherForecast"
+    /// 稀有天气当天已经自动换过一次应景句。
+    static let sharedWeatherSceneSwapDayKey = "contextWeatherSceneSwapDay"
     static let sharedGeoRegionKey = "contextGeoRegion"
     static let sharedAltitudeBandKey = "contextAltitudeBand"
     static let sharedWeatherLatitudeKey = "contextWeatherLatitude"

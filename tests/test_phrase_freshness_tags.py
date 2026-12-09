@@ -33,10 +33,10 @@ class PhraseFreshnessTagTests(unittest.TestCase):
                 self.assertRegex(entry["cadenceGroup"], r"^[a-z0-9_]+$")
                 self.assertIn(entry["lifecycle"], {"new", "active", "anchor", "cooling", "retired"})
 
-    def test_cadence_groups_are_not_overly_broad(self) -> None:
+    def test_generated_cadence_groups_are_not_overly_broad_before_editorial_overrides(self) -> None:
         from tag_phrase_freshness import generate_tags, load_rows
 
-        tags = generate_tags(load_rows())
+        tags = generate_tags(load_rows(), overrides={})
         counts = Counter(entry["cadenceGroup"] for entry in tags.values())
         most_common, count = counts.most_common(1)[0]
 

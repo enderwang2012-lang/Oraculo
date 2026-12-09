@@ -67,7 +67,8 @@ final class PhraseStore {
         for date: Date = Date(),
         seedSuffix: String? = nil,
         excluding: Phrase? = nil,
-        source: PhraseSelectionSource = .appInteraction
+        source: PhraseSelectionSource = .appInteraction,
+        extraHistory: [PhraseExposure] = []
     ) -> Phrase {
         guard !phrases.isEmpty else {
             return Phrase.fallback
@@ -86,7 +87,7 @@ final class PhraseStore {
             seed: seed,
             excluding: excluding,
             source: source,
-            history: PhraseExposureHistory.shared.load(now: date),
+            history: PhraseExposureHistory.shared.load(now: date) + extraHistory,
             now: date,
             corpusVersion: activeCorpusVersion
         )

@@ -1,7 +1,13 @@
 # Oraculo App Store Package
 
 This directory contains repository-owned submission material for Oraculo.
-The current release is 1.2.0 (9), with corpus/calendar release v16.
+The release candidate is 1.2.1 (11), with corpus/calendar release v18 and
+323 reviewed bilingual phrases. On 2026-12-09, App Store Connect shows
+1.2.0 (10) as Ready for Distribution.
+See `release-1.2.1.md` for the new release's scope and verification evidence.
+
+## Previous Release
+
 App 1.2.0 (8) was submitted on 2026-12-04 at 12:13 (Asia/Shanghai), then withdrawn to include the three-finger share gesture and card entrance animation in build 9.
 App 1.2.0 (9) was submitted at 13:35 and shows Waiting for Review. It is also available in the existing internal TestFlight group.
 The updated custom product page "宣传" was submitted separately at 12:13 and has been approved; its review was independent of the App build replacement.
@@ -9,13 +15,14 @@ The App is configured for automatic release after approval. Approved custom prod
 The historical App Store Connect record below is not proof of the current online version.
 On 2026-10-10, 1.1.0 (7) was uploaded and submitted for review; the UI showed "waiting for review".
 See `release-1.1.0.md` for verification and submission identifiers.
-See `release-1.2.0.md` for the current release's build and submission evidence.
+See `release-1.2.0.md` for the previous release's build and submission evidence.
 
 ## Ready In Repository
 
 - Simplified Chinese metadata: `metadata/zh-Hans.json`
 - Reviewer instructions: `review-notes.zh-Hans.md`
 - English reviewer instructions: `review-notes-1.2.0.en.md`
+- Current English reviewer instructions: `review-notes-1.2.1.en.md`
 - Current promotional sources and exports: `promotional/2026-12-02/`
 - Privacy questionnaire recommendation: `APP_PRIVACY_ANSWERS.md`
 - Screenshot capture matrix: `screenshots/README.md`
@@ -33,8 +40,8 @@ python3 scripts/validate_app_store_assets.py
 - Primary locale: Simplified Chinese (`zh-Hans`)
 - Bundle ID: `ai.oraculo.app`
 - SKU: `oraculo-ios-001`
-- Current release version: `1.2.0`
-- Current release build: `9`
+- Current release candidate version: `1.2.1`
+- Current release candidate build: `11`
 - Price: Free
 - Primary category: Lifestyle
 - Secondary category: Utilities

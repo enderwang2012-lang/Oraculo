@@ -17,6 +17,8 @@ enum ContextSnapshotBuilder {
         let solarTerm = SolarTermCalendar.shared.activeTermID(on: date, calendar: contextCalendar)
         let allowLocationContext = LocationContextSettings.isEnabled(in: defaults)
         let weatherCache = LocationContextSettings.visibleWeatherCache(in: defaults)
+        let todayKey = PhraseStore.dayKey(for: Date(), calendar: contextCalendar)
+        let weatherSample = weatherCache.sample(forDayKey: dayKey, todayKey: todayKey)
         let region = GeoContext.region(
             defaults: defaults,
             allowCachedLocationContext: allowLocationContext
@@ -34,8 +36,8 @@ enum ContextSnapshotBuilder {
             weekday: weekday,
             dayPart: dayPart(hour: hour),
             festivals: festivals,
-            weather: weatherCache.weatherTag,
-            tempBand: weatherCache.tempBand,
+            weather: weatherSample?.weatherTag,
+            tempBand: weatherSample?.tempBand,
             solarTerm: solarTerm,
             geoRegion: region,
             altitudeBand: altitude,
@@ -47,7 +49,8 @@ enum ContextSnapshotBuilder {
                 defaults: defaults,
                 allowCachedLocationContext: allowLocationContext
             ),
-            localeID: Locale.current.identifier
+            localeID: Locale.current.identifier,
+            supplementalTags: weatherSample?.isWindy == true ? ["weather:windy"] : []
         )
     }
 

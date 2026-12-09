@@ -20,7 +20,8 @@ struct PhraseExposure: Codable, Equatable, Hashable {
 final class PhraseExposureHistory {
     static let shared = PhraseExposureHistory()
 
-    private let maxEntries = 200
+    /// 高于在用语料的数量，一次把池子摇完也不会把仍在禁期内的句子挤掉。
+    private let maxEntries = 500
     private let maxAge: TimeInterval = 90 * 24 * 60 * 60
     private let defaults: UserDefaults?
     private let key = AppConstants.sharedPhraseExposureHistoryKey
@@ -72,6 +73,13 @@ final class PhraseExposureHistory {
         let recent = entries.filter { $0.shownAt >= cutoff }
             .sorted { $0.shownAt < $1.shownAt }
         if recent.count <= maxEntries { return recent }
-        return Array(recent.suffix(maxEntries))
+        let protectedAfter = now.addingTimeInterval(-PhraseFreshnessScorer.repeatSuppressionInterval)
+        let protected = recent.filter { $0.shownAt >= protectedAfter }
+        if protected.count >= maxEntries {
+            return Array(protected.suffix(maxEntries))
+        }
+        let older = recent.filter { $0.shownAt < protectedAfter }
+        let olderKept = older.suffix(maxEntries - protected.count)
+        return Array(olderKept) + protected
     }
 }

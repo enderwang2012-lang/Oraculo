@@ -138,7 +138,7 @@ candidate_id,persona,phrase,slot,source_kind,source_work,source_creator,source_y
 - `dateBinding.mode = exclusive` 会在那天独占整个候选池。节气习俗不要用它。用 `onlyWhen: ["solar_term:daxue"]` 即可。
 - 规则打标器会按字面误伤：句中有「冰」会加雪的加权，「四季如春」里的「春」可能被当成春天。所以专题句一律走手工覆盖，不把规则结果留在句子上。
 - 颜色写在 `scripts/tag_phrases_llm.py` 的 `OVERRIDES` 里。只改生成出来的 `phrase_context_tags.json`，下次重跑会被盖掉。
-- 客户端目前会发出 `weather:snow`、`weather:rain`、`weather:clear`、`weather:overcast`、`temp:cold`。它还不会发出 `weather:windy`、`weather:fog`、`temp:freezing`。风和雾的句子必须仍能靠 `season:*` 出现，加权先写上，等客户端以后能识别。
+- 本地客户端会发出词表里的全部天气：`clear`、`cloudy`、`overcast`、`rain`、`snow`、`fog`，风速达到 39 km/h 时另加 `weather:windy`，零下为 `temp:freezing`（同时仍算 `temp:cold`）。摇一摇和日常抽取只走门和加权，不再把某种天气切成固定比例。雨、雪、雾、大风这四场，当天如果当前这句对不上，会自动换一次并同步小组件；同时出现时按雪、雨、雾、风取最具体的一场。节日或特定日期独占整池时，不换出那个池子。阴天、多云、酷热和零下不换。已安装的线上版本要等下一次发版才带上这套规则。在那之前，风和雾的句子整个冬天都会出现。
 
 冬季用过的门，下次换天气时照这个形状改标签：
 

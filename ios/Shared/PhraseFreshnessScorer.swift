@@ -1,6 +1,10 @@
 import Foundation
 
 enum PhraseFreshnessScorer {
+    /// 同一句在这段时间内权重为 0。池子大约有两百条，禁三周不会无句可抽。
+    static let repeatSuppressionInterval: TimeInterval = 21 * 24 * 60 * 60
+    private static let reducedWeightInterval: TimeInterval = 30 * 24 * 60 * 60
+
     static func score(
         phrase: Phrase,
         history: [PhraseExposure],
@@ -24,8 +28,8 @@ enum PhraseFreshnessScorer {
     ) -> Double {
         guard let last = history.last(where: { $0.phraseId == phrase.id }) else { return 1.0 }
         let age = now.timeIntervalSince(last.shownAt)
-        if age < 7 * 24 * 60 * 60 { return 0 }
-        if age < 30 * 24 * 60 * 60 { return 0.65 }
+        if age < repeatSuppressionInterval { return 0 }
+        if age < reducedWeightInterval { return 0.65 }
         return 1.0
     }
 

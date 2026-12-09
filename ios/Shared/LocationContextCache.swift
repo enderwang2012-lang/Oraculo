@@ -46,6 +46,9 @@ enum LocationContextSettings {
         AppConstants.sharedWeatherTagKey,
         AppConstants.sharedTempBandKey,
         AppConstants.sharedWeatherUpdatedKey,
+        AppConstants.sharedWeatherWindyKey,
+        AppConstants.sharedWeatherForecastKey,
+        AppConstants.sharedWeatherSceneSwapDayKey,
     ]
 
     static func isEnabled(
@@ -76,7 +79,7 @@ enum LocationContextSettings {
         in defaults: UserDefaults? = UserDefaults(suiteName: AppConstants.appGroupID)
     ) -> WeatherContextCache {
         guard isEnabled(in: defaults) else { return WeatherContextCache() }
-        return WeatherContextCache.load(defaults: defaults)
+        return WeatherContextCache.load(defaults: defaults).usable()
     }
 }
 

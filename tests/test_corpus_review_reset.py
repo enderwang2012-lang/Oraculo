@@ -6,6 +6,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
+WINTER_IDS = {f"sb_{number}" for number in range(2193, 2255)}
 
 
 class CorpusReviewResetTests(unittest.TestCase):
@@ -26,9 +27,9 @@ class CorpusReviewResetTests(unittest.TestCase):
             pid for pid in source_ids if int(pid.removeprefix("sb_")) >= 2061
         }
 
-        self.assertEqual(len(source_ids), 380)
+        self.assertEqual(len(source_ids), 442)
         self.assertEqual(len(historical_ids), 248)
-        self.assertEqual(len(current_addition_ids), 132)
+        self.assertEqual(len(current_addition_ids), 194)
         self.assertEqual(set(review), source_ids)
         self.assertTrue(all(item["decision"] in {"keep", "needs_rewrite", "retire"} for item in review.values()))
         self.assertTrue(all(item["lifecycle"] != "cooling" for item in review.values()))
@@ -54,7 +55,7 @@ class CorpusReviewResetTests(unittest.TestCase):
         )
         self.assertEqual(
             Counter(item["decision"] for item in review.values()),
-            {"keep": 261, "retire": 119},
+            {"keep": 323, "retire": 119},
         )
         self.assertTrue(
             all(
@@ -109,7 +110,7 @@ class CorpusReviewResetTests(unittest.TestCase):
 
         approved_ids = {pid for pid, item in review.items() if item["decision"] == "keep"}
         self.assertEqual({item["id"] for item in payload}, approved_ids)
-        self.assertEqual(len(payload), 261)
+        self.assertEqual(len(payload), 323)
         self.assertEqual(
             {
                 item["id"] for item in payload if item["id"] in rewrites
@@ -128,7 +129,7 @@ class CorpusReviewResetTests(unittest.TestCase):
             rows = list(csv.DictReader(handle))
 
         self.assertEqual(len(rows), 380)
-        self.assertEqual({row["id"] for row in rows}, set(review))
+        self.assertEqual({row["id"] for row in rows}, set(review) - WINTER_IDS)
         for row in rows:
             item = review[row["id"]]
             for field in (
@@ -145,9 +146,14 @@ class CorpusReviewResetTests(unittest.TestCase):
     def test_freshness_groups_are_reused_as_real_buckets(self):
         tags = self.load_json("config/phrase_freshness_tags.json")
         source_ids = set(self.load_source_ids())
-        groups = {pid: item["cadenceGroup"] for pid, item in tags.items() if pid in source_ids}
+        groups = {
+            pid: item["cadenceGroup"]
+            for pid, item in tags.items()
+            if pid in source_ids - WINTER_IDS
+        }
 
-        self.assertEqual(set(groups), source_ids)
+        self.assertEqual(set(tags), source_ids)
+        self.assertEqual(set(groups), source_ids - WINTER_IDS)
         self.assertLessEqual(len(set(groups.values())), 24)
         self.assertGreaterEqual(max(Counter(groups.values()).values()), 3)
 
@@ -180,11 +186,29 @@ class CorpusReviewResetTests(unittest.TestCase):
             selected = list(csv.DictReader(handle))
         self.assertEqual(len(selected), 70)
         self.assertEqual({row["candidate_id"] for row in selected} & {"A03", "A04", "A13"}, set())
-        self.assertEqual({row["id"] for row in payload.values() if int(row["id"][3:]) >= 2123},
+        self.assertEqual({row["id"] for row in payload.values() if 2123 <= int(row["id"][3:]) < 2193},
                          {f"sb_{row['assigned_id']}" for row in selected})
         for row in selected:
             item = payload[f"sb_{row['assigned_id']}"]
             self.assertEqual((item["text"], item["textEn"]), (row["phrase"], row["english"]))
+
+    def test_winter_release_preserves_all_approved_bilingual_rows_and_tags(self):
+        review = self.load_json("config/phrase_editorial_review.json")
+        freshness = self.load_json("config/phrase_freshness_tags.json")
+        payload = {
+            row["id"]: row for row in self.load_json("ios/Shared/Resources/phrases.json")
+        }
+        self.assertEqual(len(WINTER_IDS), 62)
+        self.assertTrue(WINTER_IDS <= set(payload))
+        for pid in WINTER_IDS:
+            with self.subTest(pid=pid):
+                item = payload[pid]
+                self.assertEqual((item["text"], item["textEn"]),
+                                 (review[pid]["phrase"], review[pid]["english"]))
+                self.assertEqual(review[pid]["decision"], "keep")
+                self.assertEqual(item["freshness"], freshness[pid])
+                for field in ("semanticCluster", "cadenceGroup", "lifecycle"):
+                    self.assertEqual(freshness[pid][field], review[pid][field])
 
     def test_known_dispatch_boundaries_and_translations_are_fixed(self):
         dispatch = self.load_json("scripts/phrase_dispatch.json")

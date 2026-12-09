@@ -42,6 +42,9 @@ final class OracleSessionModel: ObservableObject {
     private var displayedCorpusVersion = PhraseStore.shared.activeCorpusVersion
     private var isSharingScreenshot = false
     private var transitionID = UUID()
+    private var weatherUpdateObserver: NSObjectProtocol?
+    /// 换句赶上动画或截图时先记下，这段结束后再换。
+    private var weatherSceneDeferred = false
 
 
 
@@ -75,7 +78,84 @@ final class OracleSessionModel: ObservableObject {
             recordExposure: false
         )
         defaults.set(true, forKey: AppConstants.hasLaunchedAppKey)
+        weatherUpdateObserver = NotificationCenter.default.addObserver(
+            forName: OpenMeteoWeatherService.weatherDidUpdate,
+            object: nil,
+            queue: .main
+        ) { [weak self] _ in
+            Task { @MainActor in
+                self?.applyWeatherSceneIfNeeded()
+            }
+        }
+    }
 
+    deinit {
+        if let weatherUpdateObserver {
+            NotificationCenter.default.removeObserver(weatherUpdateObserver)
+        }
+    }
+
+    /// 下雨、下雪、起雾或大风时，当天自动换成一句对得上的话，并同步小组件。一天只换一次。
+    /// 摇一摇不走这里，仍按季节、节日和加权抽取。节日独占的日子不换出那个池子。
+    func applyWeatherSceneIfNeeded() {
+        guard !isTransitioning, !isSharingScreenshot else {
+            weatherSceneDeferred = true
+            return
+        }
+        weatherSceneDeferred = false
+        let defaults = UserDefaults(suiteName: AppConstants.appGroupID)
+        let now = Date()
+        let dayKey = PhraseStore.dayKey(for: now)
+        if defaults?.string(forKey: AppConstants.sharedWeatherSceneSwapDayKey) == dayKey {
+            return
+        }
+        let context = ContextSnapshotBuilder.snapshot(for: now)
+        let scene = WeatherScenePolicy.scenePool(from: PhraseStore.shared.phrases, context: context)
+        guard let sceneTag = WeatherScenePolicy.sceneTag(in: context.activeTags, phrases: scene) else {
+            return
+        }
+        if WeatherScenePolicy.matches(moment.phrase, sceneTag: sceneTag) {
+            defaults?.set(dayKey, forKey: AppConstants.sharedWeatherSceneSwapDayKey)
+            return
+        }
+        let history = PhraseExposureHistory.shared.load(now: now)
+        let corpusVersion = PhraseStore.shared.activeCorpusVersion
+        let freshScene = scene.filter {
+            PhraseFreshnessScorer.score(
+                phrase: $0,
+                history: history,
+                source: .dailyAuto,
+                now: now,
+                corpusVersion: corpusVersion
+            ) > 0
+        }
+        guard !freshScene.isEmpty else { return }
+
+        let picked = PhrasePicker.pick(
+            from: freshScene,
+            context: context,
+            seed: "\(dayKey)|weather-scene|\(InstallID.value)",
+            excluding: moment.phrase,
+            source: .dailyAuto,
+            history: history,
+            now: now,
+            corpusVersion: corpusVersion
+        )
+        let color = NipponColorStore.shared.color(for: now, phrase: picked, context: context)
+        let next = OracleMoment(phrase: picked, nipponColor: color, dayKey: dayKey)
+        if hasPresentedOnce {
+            weatherSceneDeferred = true
+            transition(to: next) { [weak self] in
+                defaults?.set(dayKey, forKey: AppConstants.sharedWeatherSceneSwapDayKey)
+                self?.weatherSceneDeferred = false
+            }
+        } else {
+            moment = next
+            baseColor = next.nipponColor
+            momentShownAt = now
+            dailyOracle.syncDisplayedMoment(next, source: .dailyAuto, recordExposure: true)
+            defaults?.set(dayKey, forKey: AppConstants.sharedWeatherSceneSwapDayKey)
+        }
     }
 
 
@@ -228,10 +308,17 @@ final class OracleSessionModel: ObservableObject {
         DispatchQueue.main.asyncAfter(deadline: .now() + OraculoMotion.transitionLock) { [weak self] in
 
             guard let self, self.transitionID == currentTransitionID else { return }
-            self.isTransitioning = false
+            self.endTransitionLock()
 
         }
 
+    }
+
+    private func endTransitionLock() {
+        isTransitioning = false
+        if weatherSceneDeferred {
+            applyWeatherSceneIfNeeded()
+        }
     }
 
 
@@ -314,7 +401,7 @@ final class OracleSessionModel: ObservableObject {
         DispatchQueue.main.asyncAfter(deadline: .now() + OraculoMotion.transitionLock) { [weak self] in
 
             guard let self, self.transitionID == currentTransitionID else { return }
-            self.isTransitioning = false
+            self.endTransitionLock()
 
         }
 
@@ -344,6 +431,9 @@ final class OracleSessionModel: ObservableObject {
 
     func endScreenshotShare() {
         isSharingScreenshot = false
+        if weatherSceneDeferred {
+            applyWeatherSceneIfNeeded()
+        }
     }
 
     private func restoreDisplayedMoment(_ restored: OracleMoment) {
