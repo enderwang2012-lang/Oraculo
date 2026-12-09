@@ -70,5 +70,33 @@ calendar: c9d0b796c173ebb0d815f9f66c917344ce2b78d515329e1583eee53321eaa210
 
 ## App Store Connect
 
-Upload and submission evidence is appended as each step completes.
-No App Review approval or public availability is implied.
+- Implementation commit: `d06cba679598ecd7d77588c1cc83a5f25e83c25f`,
+  pushed to GitHub `main` and verified against the remote ref.
+- The scoped follow-up read-only review found no remaining blocking issue.
+  Direct Widget provider-level reservation tests and physical-device
+  acceptance remain residual coverage gaps.
+- Upload succeeded on 2026-12-09 at 14:57:00 (Asia/Shanghai), with
+  `EXPORT SUCCEEDED`. Processing completed, and build 11 was available
+  for selection and attached to store version 1.2.1.
+- Build ID: `f4c247a7-0868-44fa-843b-a2de7dc327c5`.
+- Apple accepted the iOS 26.5 SDK and returned a future requirement warning:
+  starting April 2027, new submissions must use the iOS 27 SDK or later.
+- GitHub Production deployment `8402132989` for the implementation commit
+  completed successfully at 14:56 (Asia/Shanghai), publishing the privacy
+  and support page corrections. After browser control was restored, both
+  production pages were read back in Chrome and confirmed to describe the
+  direct system location request, optional forecast cache, and local card
+  generation accurately.
+- The Account Holder confirmed the customer release notes and automatic
+  release after approval before the new store version was created.
+- Saved the Chinese customer release notes above and the English reviewer
+  instructions from `review-notes-1.2.1.en.md`. Other inherited store
+  metadata, contact details, artwork, and ratings were not changed.
+- Verified automatic release after approval, immediate release to all users
+  without phased rollout, and retention of existing ratings.
+- Submitted on 2026-12-09 at 15:18 (Asia/Shanghai). The submission detail
+  page shows iOS App 1.2.1, build 1.2.1 (11), and Waiting for Review.
+- Submission ID: `26a957aa-3e78-4a15-86f5-df76a13b303f`.
+- Submission detail:
+  `https://appstoreconnect.apple.com/apps/6795958533/distribution/reviewsubmissions/details/26a957aa-3e78-4a15-86f5-df76a13b303f`.
+- No App Review approval or public availability of 1.2.1 is implied.

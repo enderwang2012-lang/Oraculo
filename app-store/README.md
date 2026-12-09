@@ -4,6 +4,13 @@ This directory contains repository-owned submission material for Oraculo.
 The release candidate is 1.2.1 (11), with corpus/calendar release v18 and
 323 reviewed bilingual phrases. On 2026-12-09, App Store Connect shows
 1.2.0 (10) as Ready for Distribution.
+Build 1.2.1 (11) uploaded successfully at 14:57 (Asia/Shanghai), completed
+processing, and was submitted on 2026-12-09 at 15:18 (Asia/Shanghai).
+App Store Connect shows Waiting for Review. The Account Holder confirmed
+the customer release notes and automatic release after approval; the update
+will be released to all users without phased release and retain existing ratings.
+Submission ID: `26a957aa-3e78-4a15-86f5-df76a13b303f`.
+This is a review submission, not evidence of approval or public availability.
 See `release-1.2.1.md` for the new release's scope and verification evidence.
 
 ## Previous Release
@@ -21,7 +28,7 @@ See `release-1.2.0.md` for the previous release's build and submission evidence.
 
 - Simplified Chinese metadata: `metadata/zh-Hans.json`
 - Reviewer instructions: `review-notes.zh-Hans.md`
-- English reviewer instructions: `review-notes-1.2.0.en.md`
+- Previous English reviewer instructions: `review-notes-1.2.0.en.md`
 - Current English reviewer instructions: `review-notes-1.2.1.en.md`
 - Current promotional sources and exports: `promotional/2026-12-02/`
 - Privacy questionnaire recommendation: `APP_PRIVACY_ANSWERS.md`
