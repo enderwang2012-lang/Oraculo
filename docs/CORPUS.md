@@ -2,10 +2,10 @@
 
 ## 当前口径
 
-- 源台账：`starbucks_now_passphrases.csv`，共 442 条，保留来源、证据与历史记录。
-- 编辑审核源：`config/phrase_editorial_review.json`，442 个 ID 均有显式决定和审核理由，其中保留 323 条、退出 119 条。
-- 人工查看表：`review/corpus_review_2026_08_full.csv`，与审核源逐条对应。
-- 本轮发布目标：`corpusVersion 18`，323 条；生产状态以远程 manifest 回读为准。
+- 源台账：`starbucks_now_passphrases.csv`，共 458 条，保留来源、证据与历史记录。
+- 编辑审核源：`config/phrase_editorial_review.json`，458 个 ID 均有显式决定和审核理由，其中保留 287 条、退出 171 条。
+- 人工查看表：`review/corpus_review_2026_08_full.csv`，与审核源逐条对应。冬季 62 条和 2026-12-09 入选的 16 条不在这张旧表里。
+- 本轮发布：`corpusVersion 19`，在用 287 条。相对第 18 版的 323 条，第一档 52 条退出，短名单入选 16 条（`sb_2255`–`sb_2270`）。第二档 104 条按当晚更正留在库里。生产状态以远程 manifest 回读为准。
 - 2026-12-08 冬季专题：新增 62 条（`sb_2193`–`sb_2254`）。42 条整个冬天可用，12 条只在检测到下雪时出现，其余为雪后、将雪或节气句。定稿与英文见 `review/pilot_2026_12_winter/`。
 - 2026-11-30 全量评审：原线上 223 条中退出 32 条、保留 191 条（含两处改稿）；新增 69 条 2027 年 1–3 月候选和用户提供的「空空的米店」。历史退出的 87 条维持退出。
 - 评审结果：`review/corpus_master_review_2026_11_30_completed.csv`；新入选快照：`review/corpus_candidates_2027_01_03_selected.csv`；来源与日期核对：`review/corpus_release_2026_11_30_sources.md`。
@@ -40,7 +40,7 @@ python3 scripts/validate_corpus.py
 - 发布热更新时需要递增 `config/corpus_version.txt`；`rebuild_corpus.py --bump` 会自动处理。
 - 人工生命周期、编辑主题、语义簇和句式组统一写入 `config/phrase_editorial_review.json`。
 - `retired` 只保留在源 CSV 台账中，不进入 Bundle 或 CDN payload。
-- 当前 323 条保留项 lifecycle 全部为 `active`；119 条 `retire` 保留在源台账，不进入候选。本轮不使用 `cooling`、`anchor` 或 `new` 权重。历史改稿保留用于审计，但被本轮舍弃的改稿不会重新进入发布包。
+- 当前 287 条保留项 lifecycle 全部为 `active`；171 条 `retire` 保留在源台账，不进入候选。本轮不使用 `cooling`、`anchor` 或 `new` 权重。历史改稿保留用于审计，但被本轮舍弃的改稿不会重新进入发布包。
 
 ## 数据源
 

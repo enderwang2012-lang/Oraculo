@@ -3795,5 +3795,219 @@
         "weight": 3.0
       }
     ]
+  },
+  "sb_2255": {
+    "universal": true,
+    "onlyWhen": [
+      "month:3"
+    ],
+    "boost": [
+      {
+        "tag": "weather:rain",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2256": {
+    "universal": true,
+    "onlyWhen": [
+      "season:spring"
+    ],
+    "boost": [
+      {
+        "tag": "season:spring",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2257": {
+    "universal": true,
+    "onlyWhen": [
+      "season:spring"
+    ],
+    "boost": [
+      {
+        "tag": "season:spring",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2258": {
+    "universal": true,
+    "onlyWhen": [
+      "season:spring"
+    ],
+    "boost": [
+      {
+        "tag": "season:spring",
+        "weight": 1.5
+      },
+      {
+        "tag": "daypart:evening",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2259": {
+    "universal": true,
+    "onlyWhen": [
+      "season:spring"
+    ],
+    "boost": [
+      {
+        "tag": "season:spring",
+        "weight": 1.5
+      }
+    ]
+  },
+  "sb_2260": {
+    "universal": true,
+    "onlyWhen": [
+      "solar_term:lichun"
+    ],
+    "boost": [
+      {
+        "tag": "solar_term:lichun",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2261": {
+    "universal": true,
+    "onlyWhen": [
+      "solar_term:lichun"
+    ],
+    "boost": [
+      {
+        "tag": "solar_term:lichun",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2262": {
+    "universal": true,
+    "onlyWhen": [
+      "solar_term:yushui"
+    ],
+    "boost": [
+      {
+        "tag": "solar_term:yushui",
+        "weight": 3.0
+      },
+      {
+        "tag": "weather:rain",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2263": {
+    "universal": true,
+    "onlyWhen": [
+      "solar_term:jingzhe"
+    ],
+    "boost": [
+      {
+        "tag": "solar_term:jingzhe",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2264": {
+    "universal": true,
+    "onlyWhen": [
+      "solar_term:chunfen"
+    ],
+    "boost": [
+      {
+        "tag": "solar_term:chunfen",
+        "weight": 3.0
+      }
+    ]
+  },
+  "sb_2265": {
+    "universal": true,
+    "onlyWhen": [
+      "festival:q1_2027_laba"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_laba"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2266": {
+    "universal": true,
+    "onlyWhen": [
+      "festival:q1_2027_laba"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_laba"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2267": {
+    "universal": true,
+    "onlyWhen": [
+      "festival:q1_2027_laba",
+      "festival:q1_2027_new_year_eve"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_laba",
+        "festival:q1_2027_new_year_eve"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2268": {
+    "universal": true,
+    "onlyWhen": [
+      "festival:q1_2027_little_new_year"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_little_new_year"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2269": {
+    "universal": true,
+    "onlyWhen": [
+      "festival:q1_2027_new_year_eve"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_new_year_eve"
+      ],
+      "priority": 100
+    }
+  },
+  "sb_2270": {
+    "universal": true,
+    "onlyWhen": [
+      "festival:q1_2027_new_year_eve"
+    ],
+    "boost": [],
+    "dateBinding": {
+      "mode": "exclusive",
+      "rules": [
+        "festival:q1_2027_new_year_eve"
+      ],
+      "priority": 100
+    }
   }
 }

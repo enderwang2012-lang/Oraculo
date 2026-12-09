@@ -199,9 +199,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "self_stance",
@@ -212,8 +212,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_10": {
     "phrase": "鸟语蝉鸣",
@@ -239,7 +239,7 @@
       "season:summer",
       "season:autumn"
     ],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_11": {
@@ -274,9 +274,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "daily_mood",
@@ -287,8 +287,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_13": {
     "phrase": "喜欢夏天",
@@ -313,7 +313,7 @@
     "dispatchConstraint": [
       "season:summer"
     ],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_17": {
@@ -361,7 +361,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_21": {
@@ -385,7 +385,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "无说教感 和夏天契合",
+    "reviewerNote": "无说教感 和夏天契合；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_22": {
@@ -409,7 +409,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_23": {
@@ -433,7 +433,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "有无意义感，和夏天契合",
+    "reviewerNote": "有无意义感，和夏天契合；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_25": {
@@ -507,7 +507,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_31": {
@@ -542,9 +542,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "rest",
@@ -555,8 +555,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：给出轻安顿或时间观察，没有要求读者表态"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_33": {
     "phrase": "奥利给",
@@ -705,7 +705,7 @@
     "dispatchConstraint": [
       "season:winter"
     ],
-    "reviewerNote": "冬天限定",
+    "reviewerNote": "冬天限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_42": {
@@ -768,9 +768,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "daily_observation",
@@ -781,8 +781,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_49": {
     "phrase": "平安喜乐",
@@ -807,7 +807,7 @@
     "dispatchConstraint": [
       "festival:spring_festival"
     ],
-    "reviewerNote": "春节限定",
+    "reviewerNote": "春节限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_50": {
@@ -833,7 +833,7 @@
     "dispatchConstraint": [
       "festival:spring_festival"
     ],
-    "reviewerNote": "春节限定",
+    "reviewerNote": "春节限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_51": {
@@ -859,7 +859,7 @@
     "dispatchConstraint": [
       "festival:spring_festival"
     ],
-    "reviewerNote": "春节限定",
+    "reviewerNote": "春节限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_52": {
@@ -885,7 +885,7 @@
     "dispatchConstraint": [
       "festival:spring_festival"
     ],
-    "reviewerNote": "春节限定",
+    "reviewerNote": "春节限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_53": {
@@ -896,9 +896,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "blessing",
@@ -909,8 +909,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "祝福",
-    "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
+    "reviewerNote": "祝福；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_58": {
     "phrase": "笑出强大",
@@ -981,7 +981,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "有莫名喜感",
+    "reviewerNote": "有莫名喜感；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_61": {
@@ -1090,9 +1090,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "wordplay",
@@ -1103,8 +1103,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "有莫名喜感",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "有莫名喜感；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_68": {
     "phrase": "诸事皆宜",
@@ -1129,7 +1129,7 @@
     "dispatchConstraint": [
       "festival:spring_festival"
     ],
-    "reviewerNote": "春节限定",
+    "reviewerNote": "春节限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_69": {
@@ -1140,9 +1140,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "blessing",
@@ -1153,8 +1153,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_70": {
     "phrase": "快乐一夏",
@@ -1179,7 +1179,7 @@
     "dispatchConstraint": [
       "season:summer"
     ],
-    "reviewerNote": "谐音梗 和夏天契合",
+    "reviewerNote": "谐音梗 和夏天契合；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_71": {
@@ -1251,7 +1251,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_76": {
@@ -1286,9 +1286,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "soft_hope",
@@ -1299,8 +1299,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_78": {
     "phrase": "新年有新意",
@@ -1325,7 +1325,7 @@
     "dispatchConstraint": [
       "festival:spring_festival"
     ],
-    "reviewerNote": "春节限定",
+    "reviewerNote": "春节限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_80": {
@@ -1362,9 +1362,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "wordplay",
@@ -1377,8 +1377,8 @@
     "dispatchConstraint": [
       "festival:father_day"
     ],
-    "reviewerNote": "父亲节当天限定",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "父亲节当天限定；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_83": {
     "phrase": "悄悄惊艳大家",
@@ -1388,9 +1388,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "悄悄惊艳",
     "proposedEnglish": "Quietly dazzling",
     "editorialTheme": "daily_observation",
@@ -1401,8 +1401,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "「悄悄惊艳」",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "「悄悄惊艳」；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_91": {
     "phrase": "自由是终极魔法",
@@ -1412,9 +1412,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "daily_observation",
@@ -1425,8 +1425,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_93": {
     "phrase": "向上生长",
@@ -1436,9 +1436,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "departure",
@@ -1449,8 +1449,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_94": {
     "phrase": "今天的你赞赞赞",
@@ -1460,9 +1460,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "daily_observation",
@@ -1473,8 +1473,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_95": {
     "phrase": "万事皆合时宜",
@@ -1497,7 +1497,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_96": {
@@ -1547,7 +1547,7 @@
     "dispatchConstraint": [
       "festival:spring_festival"
     ],
-    "reviewerNote": "春节期间限定",
+    "reviewerNote": "春节期间限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_100": {
@@ -1601,7 +1601,7 @@
     "dispatchConstraint": [
       "festival:spring_festival"
     ],
-    "reviewerNote": "春节期间限定",
+    "reviewerNote": "春节期间限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_102": {
@@ -1636,9 +1636,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "wordplay",
@@ -1649,8 +1649,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_104": {
     "phrase": "be real.",
@@ -1660,9 +1660,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "wordplay",
@@ -1673,8 +1673,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_105": {
     "phrase": "good vibes.",
@@ -1684,9 +1684,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "wordplay",
@@ -1697,8 +1697,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_106": {
     "phrase": "dare to dream.",
@@ -1708,9 +1708,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "wordplay",
@@ -1721,8 +1721,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_107": {
     "phrase": "每一次全力以赴",
@@ -1817,7 +1817,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_112": {
@@ -1865,7 +1865,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：给出轻安顿或时间观察，没有要求读者表态"
   },
   "sb_116": {
@@ -1889,7 +1889,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：给出轻安顿或时间观察，没有要求读者表态"
   },
   "sb_117": {
@@ -1924,9 +1924,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "rest",
@@ -1937,8 +1937,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：给出轻安顿或时间观察，没有要求读者表态"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_121": {
     "phrase": "做你自己就很好",
@@ -2033,7 +2033,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_125": {
@@ -2153,7 +2153,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：给出轻安顿或时间观察，没有要求读者表态"
   },
   "sb_132": {
@@ -2212,9 +2212,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "daily_observation",
@@ -2225,8 +2225,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_140": {
     "phrase": "自由在风里",
@@ -2308,9 +2308,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "blessing",
@@ -2321,8 +2321,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_144": {
     "phrase": "有趣有盼无忧虑",
@@ -2393,7 +2393,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_148": {
@@ -2417,7 +2417,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_149": {
@@ -2465,7 +2465,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
   },
   "sb_151": {
@@ -2476,9 +2476,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "daily_mood",
@@ -2489,8 +2489,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_152": {
     "phrase": "生活向美而生",
@@ -2537,7 +2537,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_154": {
@@ -2596,9 +2596,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "self_stance",
@@ -2609,8 +2609,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_157": {
     "phrase": "总有人正年轻",
@@ -2633,7 +2633,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：给出轻安顿或时间观察，没有要求读者表态"
   },
   "sb_158": {
@@ -2781,7 +2781,7 @@
     "dispatchConstraint": [
       "season:spring"
     ],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_165": {
@@ -2792,9 +2792,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "departure",
@@ -2805,8 +2805,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_166": {
     "phrase": "大笑是困难解药",
@@ -2829,7 +2829,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：给出轻安顿或时间观察，没有要求读者表态"
   },
   "sb_169": {
@@ -2925,7 +2925,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
   },
   "sb_175": {
@@ -2973,7 +2973,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_177": {
@@ -3045,7 +3045,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "「期待新故事」",
+    "reviewerNote": "「期待新故事」；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
   },
   "sb_184": {
@@ -3069,7 +3069,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_186": {
@@ -3167,7 +3167,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
   },
   "sb_190": {
@@ -3217,7 +3217,7 @@
     "dispatchConstraint": [
       "festival:christmas"
     ],
-    "reviewerNote": "圣诞节限定",
+    "reviewerNote": "圣诞节限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_195": {
@@ -3241,7 +3241,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：给出轻安顿或时间观察，没有要求读者表态"
   },
   "sb_197": {
@@ -3276,9 +3276,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "soft_hope",
@@ -3289,8 +3289,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_199": {
     "phrase": "新起点",
@@ -3481,7 +3481,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_210": {
@@ -3505,7 +3505,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
   },
   "sb_212": {
@@ -3516,9 +3516,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "元气满满",
     "proposedEnglish": "Full of good energy",
     "editorialTheme": "self_stance",
@@ -3529,8 +3529,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "「元气满满」",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "「元气满满」；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_213": {
     "phrase": "追光的人会发光",
@@ -3540,9 +3540,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "departure",
@@ -3553,8 +3553,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_214": {
     "phrase": "你自信又坦荡",
@@ -3636,9 +3636,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "soft_hope",
@@ -3649,8 +3649,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_218": {
     "phrase": "心动不如行动",
@@ -3660,9 +3660,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "departure",
@@ -3673,8 +3673,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_219": {
     "phrase": "自有明月照山河",
@@ -3771,7 +3771,7 @@
     "dispatchConstraint": [
       "festival:new_year"
     ],
-    "reviewerNote": "元旦限定",
+    "reviewerNote": "元旦限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
   },
   "sb_227": {
@@ -3795,7 +3795,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：给出轻安顿或时间观察，没有要求读者表态"
   },
   "sb_228": {
@@ -3830,9 +3830,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "connection",
@@ -3843,8 +3843,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_237": {
     "phrase": "有失有得",
@@ -3867,7 +3867,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_238": {
@@ -3902,9 +3902,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "daily_observation",
@@ -3915,8 +3915,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_240": {
     "phrase": "知足此刻",
@@ -3926,9 +3926,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "daily_observation",
@@ -3939,8 +3939,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_241": {
     "phrase": "一起走吧",
@@ -4072,9 +4072,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "soft_hope",
@@ -4085,8 +4085,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_247": {
     "phrase": "好消息加载中",
@@ -4096,9 +4096,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "soft_hope",
@@ -4109,8 +4109,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_248": {
     "phrase": "不追风时吹吹风",
@@ -4229,7 +4229,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_254": {
@@ -4253,7 +4253,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
   },
   "sb_255": {
@@ -4329,7 +4329,7 @@
     "dispatchConstraint": [
       "festival:new_year"
     ],
-    "reviewerNote": "新年限定",
+    "reviewerNote": "新年限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_258": {
@@ -4451,7 +4451,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_263": {
@@ -4488,9 +4488,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "soft_hope",
@@ -4501,8 +4501,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_265": {
     "phrase": "听从内心",
@@ -4512,9 +4512,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "user_rewrite_2026_11_30",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "听从内心",
     "proposedEnglish": "follow your heart",
     "editorialTheme": "self_stance",
@@ -4525,8 +4525,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "2026-11-30 全量评审：通过。",
-    "reviewReason": "保留：采用用户 2026-11-30 全量评审确认的改稿。"
+    "reviewerNote": "2026-11-30 全量评审：通过。；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_266": {
     "phrase": "总有远方可奔赴",
@@ -4536,9 +4536,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "奔赴",
     "proposedEnglish": "Set forth",
     "editorialTheme": "soft_hope",
@@ -4549,8 +4549,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "「奔赴」",
-    "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
+    "reviewerNote": "「奔赴」；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_267": {
     "phrase": "眉目舒展",
@@ -4680,9 +4680,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "departure",
@@ -4693,8 +4693,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_273": {
     "phrase": "新年暴富",
@@ -4719,7 +4719,7 @@
     "dispatchConstraint": [
       "festival:new_year"
     ],
-    "reviewerNote": "新年限定",
+    "reviewerNote": "新年限定；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_274": {
@@ -4730,9 +4730,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "soft_hope",
@@ -4743,8 +4743,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_275": {
     "phrase": "热爱经久不息",
@@ -4767,7 +4767,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
   },
   "sb_276": {
@@ -4802,9 +4802,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "lyric_image",
@@ -4815,8 +4815,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_278": {
     "phrase": "明媚的日子奔来",
@@ -4826,9 +4826,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "明媚",
     "proposedEnglish": "Radiance",
     "editorialTheme": "blessing",
@@ -4839,8 +4839,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "「明媚」",
-    "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
+    "reviewerNote": "「明媚」；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_279": {
     "phrase": "所愿皆成真",
@@ -4961,7 +4961,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_287": {
@@ -5068,9 +5068,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "daily_mood",
@@ -5081,8 +5081,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_292": {
     "phrase": "循梦而行",
@@ -5092,9 +5092,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "departure",
@@ -5105,8 +5105,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_293": {
     "phrase": "美好不期而遇",
@@ -5116,9 +5116,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "soft_hope",
@@ -5129,8 +5129,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_294": {
     "phrase": "万象更新",
@@ -5155,7 +5155,7 @@
     "dispatchConstraint": [
       "festival:spring_festival"
     ],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_295": {
@@ -5166,9 +5166,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "blessing",
@@ -5179,8 +5179,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_297": {
     "phrase": "值得记录",
@@ -5203,7 +5203,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_299": {
@@ -5251,7 +5251,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：给出轻安顿或时间观察，没有要求读者表态"
   },
   "sb_302": {
@@ -5262,9 +5262,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "daily_mood",
@@ -5275,8 +5275,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_304": {
     "phrase": "解锁新成就",
@@ -5286,9 +5286,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "departure",
@@ -5299,8 +5299,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_2001": {
     "phrase": "来杯冰美式",
@@ -5657,7 +5657,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
+    "reviewerNote": "2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_2045": {
@@ -5819,9 +5819,9 @@
     "sourceCategory": "editorial_original",
     "rightsStatus": "editorial_origin_recorded",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "daily_observation",
@@ -5832,8 +5832,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_2052": {
     "phrase": "好运加冰",
@@ -5843,9 +5843,9 @@
     "sourceCategory": "editorial_original",
     "rightsStatus": "editorial_origin_recorded",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "blessing",
@@ -5858,8 +5858,8 @@
     "dispatchConstraint": [
       "season:summer"
     ],
-    "reviewerNote": "",
-    "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
+    "reviewerNote": "2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_2053": {
     "phrase": "雨停再走",
@@ -5956,7 +5956,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "「青山妩媚」",
+    "reviewerNote": "「青山妩媚」；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_2057": {
@@ -6103,7 +6103,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "用户本轮明确好评；不代表发布授权",
+    "reviewerNote": "用户本轮明确好评；不代表发布授权；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_2063": {
@@ -6175,7 +6175,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "不推断用户是否独处",
+    "reviewerNote": "不推断用户是否独处；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_2066": {
@@ -6199,7 +6199,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "轻任性方向；不是行为建议",
+    "reviewerNote": "轻任性方向；不是行为建议；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_2067": {
@@ -6223,7 +6223,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "与A01有想象主题重合；可择一",
+    "reviewerNote": "与A01有想象主题重合；可择一；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_2068": {
@@ -6391,7 +6391,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "轻满足；不绑定当前活动",
+    "reviewerNote": "轻满足；不绑定当前活动；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_2075": {
@@ -6463,7 +6463,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "简短状态词；与原库轻松自在语义近",
+    "reviewerNote": "简短状态词；与原库轻松自在语义近；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：给出轻安顿或时间观察，没有要求读者表态"
   },
   "sb_2078": {
@@ -6511,7 +6511,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "常用愿望词；不强挂同名歌曲出处",
+    "reviewerNote": "常用愿望词；不强挂同名歌曲出处；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_2080": {
@@ -6522,9 +6522,9 @@
     "sourceCategory": "editorial_original",
     "rightsStatus": "editorial_origin_recorded",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "self_stance",
@@ -6535,8 +6535,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "偏口语和轻快；评审幼态感",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "偏口语和轻快；评审幼态感；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_2081": {
     "phrase": "山河可爱",
@@ -6587,7 +6587,7 @@
     "dispatchConstraint": [
       "festival:national_day"
     ],
-    "reviewerNote": "本年已过仅补档",
+    "reviewerNote": "本年已过仅补档；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_2083": {
@@ -6639,7 +6639,7 @@
     "dispatchConstraint": [
       "festival:double_ninth"
     ],
-    "reviewerNote": "重九与长久的编辑联想；不是指定作品引用",
+    "reviewerNote": "重九与长久的编辑联想；不是指定作品引用；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_2085": {
@@ -6665,7 +6665,7 @@
     "dispatchConstraint": [
       "festival:double_ninth"
     ],
-    "reviewerNote": "与B04同属重九祝语；建议择一",
+    "reviewerNote": "与B04同属重九祝语；建议择一；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_2086": {
@@ -6769,7 +6769,7 @@
     "dispatchConstraint": [
       "festival:thanksgiving"
     ],
-    "reviewerNote": "采用美国日期；不要求用户正在表达感谢",
+    "reviewerNote": "采用美国日期；不要求用户正在表达感谢；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_2090": {
@@ -6795,7 +6795,7 @@
     "dispatchConstraint": [
       "festival:thanksgiving"
     ],
-    "reviewerNote": "略有客套感；与B10可择一",
+    "reviewerNote": "略有客套感；与B10可择一；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_2091": {
@@ -6821,7 +6821,7 @@
     "dispatchConstraint": [
       "festival:thanksgiving"
     ],
-    "reviewerNote": "不限定亲属伴侣或具体相处事件",
+    "reviewerNote": "不限定亲属伴侣或具体相处事件；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_2092": {
@@ -6847,7 +6847,7 @@
     "dispatchConstraint": [
       "solar_term:dongzhi"
     ],
-    "reviewerNote": "表达祝愿而非断言全家到齐；不限地方食俗",
+    "reviewerNote": "表达祝愿而非断言全家到齐；不限地方食俗；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_2093": {
@@ -6925,7 +6925,7 @@
     "dispatchConstraint": [
       "month_day:12-24"
     ],
-    "reviewerNote": "日签祝意；不是对现实安全状况的保证",
+    "reviewerNote": "日签祝意；不是对现实安全状况的保证；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_2096": {
@@ -6951,7 +6951,7 @@
     "dispatchConstraint": [
       "festival:christmas"
     ],
-    "reviewerNote": "铃声文化联想；不署为某一译配版本的完整歌词",
+    "reviewerNote": "铃声文化联想；不署为某一译配版本的完整歌词；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_2097": {
@@ -7029,7 +7029,7 @@
     "dispatchConstraint": [
       "month_day:12-31"
     ],
-    "reviewerNote": "期盼而非结果保证；不与春节默认合并",
+    "reviewerNote": "期盼而非结果保证；不与春节默认合并；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
   },
   "sb_2100": {
@@ -7222,9 +7222,9 @@
     "sourceCategory": "external_observed",
     "rightsStatus": "external_source_recorded_no_clearance_claim",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "seasonal_image",
@@ -7237,8 +7237,8 @@
     "dispatchConstraint": [
       "season:winter"
     ],
-    "reviewerNote": "题名含冬天；立冬为编辑选用日期不是歌曲创作背景",
-    "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
+    "reviewerNote": "题名含冬天；立冬为编辑选用日期不是歌曲创作背景；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_2108": {
     "phrase": "能饮一杯无",
@@ -7443,7 +7443,7 @@
     "dispatchConstraint": [
       "month_day:12-31"
     ],
-    "reviewerNote": "天改成年；明确是编辑改写而非原歌词",
+    "reviewerNote": "天改成年；明确是编辑改写而非原歌词；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：作为初始好运签简短自然，未因假定曝光而降级"
   },
   "sb_2116": {
@@ -7467,7 +7467,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "常用成语；松弛但不消极，不绑定具体处境",
+    "reviewerNote": "常用成语；松弛但不消极，不绑定具体处境；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_2117": {
@@ -7491,7 +7491,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "常用表达；轻盈平静，不强行解释为天气",
+    "reviewerNote": "常用表达；轻盈平静，不强行解释为天气；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：具体物象和季节触感能独立承载情绪"
   },
   "sb_2118": {
@@ -7502,9 +7502,9 @@
     "sourceCategory": "editorial_original",
     "rightsStatus": "editorial_origin_recorded",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "self_stance",
@@ -7515,8 +7515,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "通行口语；一点小小的满足，不预设具体事件",
-    "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
+    "reviewerNote": "通行口语；一点小小的满足，不预设具体事件；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_2119": {
     "phrase": "自成一派",
@@ -7539,7 +7539,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "轻微自我确认；不要求用户展示独特性",
+    "reviewerNote": "轻微自我确认；不要求用户展示独特性；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：短句自然，有人味，能在静屏上独立成立"
   },
   "sb_2120": {
@@ -7598,9 +7598,9 @@
     "sourceCategory": "editorial_original",
     "rightsStatus": "editorial_origin_recorded",
     "reviewBasis": "fresh_initial_content_review",
-    "decision": "keep",
-    "reviewCode": "approved_initial",
-    "lifecycle": "active",
+    "decision": "retire",
+    "reviewCode": "user_retired_2026_12_09",
+    "lifecycle": "retired",
     "proposedPhrase": "",
     "proposedEnglish": "",
     "editorialTheme": "soft_hope",
@@ -7611,8 +7611,8 @@
     "englishStatus": "approved",
     "dispatchStatus": "rule",
     "dispatchConstraint": [],
-    "reviewerNote": "直接但不满；不承诺当天一定发生具体好事",
-    "reviewReason": "保留：关系或过程表达自然，仍给读者留下投射空间"
+    "reviewerNote": "直接但不满；不承诺当天一定发生具体好事；2026-12-09 格调复核：用户确认第一档与第二档整档退出。",
+    "reviewReason": "退出：用户在 2026-12-09 格调复核中确认拿掉。缺少画面、口号、训诫、保证结果、课本整句或成语词典。"
   },
   "sb_2123": {
     "phrase": "一时兴起",
@@ -7659,7 +7659,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "manual",
     "dispatchConstraint": [],
-    "reviewerNote": "轻微自我主张；不指定身份或行为",
+    "reviewerNote": "轻微自我主张；不指定身份或行为；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2125": {
@@ -7683,7 +7683,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "manual",
     "dispatchConstraint": [],
-    "reviewerNote": "与想入非非和天马行空同属想象；入选时控制同类密度",
+    "reviewerNote": "与想入非非和天马行空同属想象；入选时控制同类密度；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2126": {
@@ -7755,7 +7755,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "manual",
     "dispatchConstraint": [],
-    "reviewerNote": "允许一点不确定；不急于得出结论",
+    "reviewerNote": "允许一点不确定；不急于得出结论；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2129": {
@@ -7779,7 +7779,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "manual",
     "dispatchConstraint": [],
-    "reviewerNote": "偏游离和轻荒诞；贬义感留给本轮评审",
+    "reviewerNote": "偏游离和轻荒诞；贬义感留给本轮评审；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2130": {
@@ -7827,7 +7827,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "manual",
     "dispatchConstraint": [],
-    "reviewerNote": "有一点距离感；保留暗色",
+    "reviewerNote": "有一点距离感；保留暗色；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2132": {
@@ -8067,7 +8067,7 @@
     "englishStatus": "approved",
     "dispatchStatus": "manual",
     "dispatchConstraint": [],
-    "reviewerNote": "开放的意外；不保证是好消息",
+    "reviewerNote": "开放的意外；不保证是好消息；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2142": {
@@ -8352,7 +8352,7 @@
     "dispatchConstraint": [
       "festival:q1_2027_family_greetings"
     ],
-    "reviewerNote": "祝愿而非断言全家正在团聚",
+    "reviewerNote": "祝愿而非断言全家正在团聚；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2153": {
@@ -8378,7 +8378,7 @@
     "dispatchConstraint": [
       "festival:q1_2027_spring_greetings"
     ],
-    "reviewerNote": "保留一句简短传统祝语",
+    "reviewerNote": "保留一句简短传统祝语；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2154": {
@@ -8430,7 +8430,7 @@
     "dispatchConstraint": [
       "festival:q1_2027_spring_greetings"
     ],
-    "reviewerNote": "熟语本身成立；不改字制造生肖谐音",
+    "reviewerNote": "熟语本身成立；不改字制造生肖谐音；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2156": {
@@ -8482,7 +8482,7 @@
     "dispatchConstraint": [
       "month_day:02-14"
     ],
-    "reviewerNote": "关系向候选；不推断用户是否有伴侣",
+    "reviewerNote": "关系向候选；不推断用户是否有伴侣；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2158": {
@@ -8508,7 +8508,7 @@
     "dispatchConstraint": [
       "month_day:02-14"
     ],
-    "reviewerNote": "不限定伴侣或其他关系",
+    "reviewerNote": "不限定伴侣或其他关系；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2159": {
@@ -8534,7 +8534,7 @@
     "dispatchConstraint": [
       "month_day:02-14"
     ],
-    "reviewerNote": "作为节日心意；不对现实关系作判断",
+    "reviewerNote": "作为节日心意；不对现实关系作判断；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2160": {
@@ -8612,7 +8612,7 @@
     "dispatchConstraint": [
       "festival:q1_2027_lantern_day"
     ],
-    "reviewerNote": "直接节日祝语；不默认吃汤圆或元宵的地域习惯",
+    "reviewerNote": "直接节日祝语；不默认吃汤圆或元宵的地域习惯；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2163": {
@@ -8664,7 +8664,7 @@
     "dispatchConstraint": [
       "festival:q1_2027_dragon_head"
     ],
-    "reviewerNote": "借抬头的民俗联想；不把祝愿说成结果",
+    "reviewerNote": "借抬头的民俗联想；不把祝愿说成结果；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2165": {
@@ -8690,7 +8690,7 @@
     "dispatchConstraint": [
       "month_day:03-08"
     ],
-    "reviewerNote": "强调自主；不推断性别也不限定女性应有的样子",
+    "reviewerNote": "强调自主；不推断性别也不限定女性应有的样子；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2166": {
@@ -8716,7 +8716,7 @@
     "dispatchConstraint": [
       "month_day:03-08"
     ],
-    "reviewerNote": "对不同样貌的祝意；与A13主题接近可择一",
+    "reviewerNote": "对不同样貌的祝意；与A13主题接近可择一；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2167": {
@@ -8876,7 +8876,7 @@
     "dispatchConstraint": [
       "solar_term:lichun"
     ],
-    "reviewerNote": "原作题名与立春直接对应",
+    "reviewerNote": "原作题名与立春直接对应；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2173": {
@@ -8980,7 +8980,7 @@
     "dispatchConstraint": [
       "festival:q1_2027_lantern_day"
     ],
-    "reviewerNote": "公共文化记忆；不把完整典故解释塞进展示句",
+    "reviewerNote": "公共文化记忆；不把完整典故解释塞进展示句；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2177": {
@@ -9006,7 +9006,7 @@
     "dispatchConstraint": [
       "solar_term:yushui"
     ],
-    "reviewerNote": "原诗春雨与雨水节气的编辑联想；不是降雨预报",
+    "reviewerNote": "原诗春雨与雨水节气的编辑联想；不是降雨预报；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2178": {
@@ -9058,7 +9058,7 @@
     "dispatchConstraint": [
       "month:3"
     ],
-    "reviewerNote": "与旧库最是一年春好处同源；入选时控制同诗密度",
+    "reviewerNote": "与旧库最是一年春好处同源；入选时控制同诗密度；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2180": {
@@ -9084,7 +9084,7 @@
     "dispatchConstraint": [
       "month:3"
     ],
-    "reviewerNote": "原句七字保留；不为缩短而破坏闹字的关系",
+    "reviewerNote": "原句七字保留；不为缩短而破坏闹字的关系；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2181": {
@@ -9110,7 +9110,7 @@
     "dispatchConstraint": [
       "month:3"
     ],
-    "reviewerNote": "原作春日意象；没有指定春分日",
+    "reviewerNote": "原作春日意象；没有指定春分日；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2182": {
@@ -9136,7 +9136,7 @@
     "dispatchConstraint": [
       "festival:q1_2027_march_equinox"
     ],
-    "reviewerNote": "春分是编辑选用节点；原诗没有指定这一节气",
+    "reviewerNote": "春分是编辑选用节点；原诗没有指定这一节气；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2183": {
@@ -9214,7 +9214,7 @@
     "dispatchConstraint": [
       "festival:q1_2027_lunar_second_month"
     ],
-    "reviewerNote": "二月为农历；本批只取对应公历3月8日至31日",
+    "reviewerNote": "二月为农历；本批只取对应公历3月8日至31日；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2186": {
@@ -9240,7 +9240,7 @@
     "dispatchConstraint": [
       "month:3"
     ],
-    "reviewerNote": "早春取景；不把暖树作为当地温度判断",
+    "reviewerNote": "早春取景；不把暖树作为当地温度判断；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2187": {
@@ -9266,7 +9266,7 @@
     "dispatchConstraint": [
       "month:3"
     ],
-    "reviewerNote": "熟悉而具体的春意；与本批东风类合并看密度",
+    "reviewerNote": "熟悉而具体的春意；与本批东风类合并看密度；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2188": {
@@ -9370,7 +9370,7 @@
     "dispatchConstraint": [
       "month:3"
     ],
-    "reviewerNote": "只用摇滚作品标题；不引用歌词也不设创作周年",
+    "reviewerNote": "只用摇滚作品标题；不引用歌词也不设创作周年；2026-12-09 晚：用户更正，第二档留下。",
     "reviewReason": "保留：用户全量评审未改默认通过；历史退出项维持退出。"
   },
   "sb_2192": {
@@ -11016,5 +11016,422 @@
     ],
     "reviewerNote": "原句「黄狗身上白，白狗身上肿」。通篇不写雪字，所以必须手工锁在下雪。",
     "reviewReason": "保留：2026-12 冬季专题，用户从定稿 62 条中确认。"
+  },
+  "sb_2255": {
+    "phrase": "三月的烟雨",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/01",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "weather_rain",
+    "cadenceGroup": "medium_plain",
+    "english": "March mist",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "month:3"
+    ],
+    "reviewerNote": "张玮玮《米店》。原句「三月的烟雨 飘摇的南方」。同歌已有「空空的米店」「你一手拿着苹果」。不主张已获授权。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2256": {
+    "phrase": "Pink Moon",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/02",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "latin_phrase",
+    "english": "Pink Moon",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "season:spring"
+    ],
+    "reviewerNote": "Nick Drake 歌名。下一句是 Pink moon is on its way。只用标题。不主张已获授权。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2257": {
+    "phrase": "小城之春",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/03",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "short_image",
+    "english": "Spring in a Small Town",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "season:spring"
+    ],
+    "reviewerNote": "费穆电影片名。英文用通行片名。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2258": {
+    "phrase": "春风沉醉的晚上",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/04",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "medium_plain",
+    "english": "Drunk on the spring wind",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "season:spring"
+    ],
+    "reviewerNote": "郁达夫小说篇名。春天的晚上更常出现。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2259": {
+    "phrase": "春游不是读书天",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/05",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "playful_meme",
+    "emotionTheme": "playful_meme",
+    "semanticCluster": "playful_wordplay",
+    "cadenceGroup": "medium_plain",
+    "english": "Spring is no day for books",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "season:spring"
+    ],
+    "reviewerNote": "冯梦龙《广笑府·懒学诗》。下一句是「夏日炎炎只好眠」。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2260": {
+    "phrase": "咬春",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/06",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "short_image",
+    "english": "Bite the spring",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "solar_term:lichun"
+    ],
+    "reviewerNote": "潘荣陛《帝京岁时纪胜》。立春嚼萝卜，叫咬春。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2261": {
+    "phrase": "冰皮始解",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/07",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "short_image",
+    "english": "The ice skin splits",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "solar_term:lichun"
+    ],
+    "reviewerNote": "袁宏道《满井游记》。原句「于时冰皮始解」。正文没有雪字。锁在立春，不锁下雪。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2262": {
+    "phrase": "Buckets of Rain",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/08",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "weather_rain",
+    "cadenceGroup": "latin_phrase",
+    "english": "Buckets of Rain",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "solar_term:yushui"
+    ],
+    "reviewerNote": "Bob Dylan 歌名。雨水。只用标题。不主张已获授权。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2263": {
+    "phrase": "冻雷惊笋",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/09",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "short_image",
+    "english": "Thunder on the shoots",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "solar_term:jingzhe"
+    ],
+    "reviewerNote": "欧阳修《戏答元珍》。原句「冻雷惊笋欲抽芽」。这句本身没有雪。惊蛰。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2264": {
+    "phrase": "玄鸟至",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/10",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "short_image",
+    "english": "The swallows arrive",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "solar_term:chunfen"
+    ],
+    "reviewerNote": "《礼记·月令》仲春。燕子到。春分。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2265": {
+    "phrase": "七宝五味粥",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/11",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "medium_plain",
+    "english": "Seven-treasure porridge",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "festival:q1_2027_laba"
+    ],
+    "reviewerNote": "孟元老《东京梦华录》。腊八粥的古名。只在腊八当天，与已有的腊八句同一池。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2266": {
+    "phrase": "腊鼓鸣",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/12",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "short_image",
+    "english": "The year-end drum",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "festival:q1_2027_laba"
+    ],
+    "reviewerNote": "《荆楚岁时记》引谚。下一句是「春草生」。只在腊八当天。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2267": {
+    "phrase": "腊八醋",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/13",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "short_image",
+    "english": "Garlic in vinegar",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "festival:q1_2027_laba",
+      "festival:q1_2027_new_year_eve"
+    ],
+    "reviewerNote": "让廉《春明岁时琐记》。蒜瓣封进醋里，除夕才开。腊八和除夕都出现，两天都已有独占池，这条跟进去。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2268": {
+    "phrase": "糖瓜粘",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/14",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "playful_meme",
+    "emotionTheme": "playful_meme",
+    "semanticCluster": "playful_wordplay",
+    "cadenceGroup": "short_image",
+    "english": "The sugar melon sticks",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "festival:q1_2027_little_new_year"
+    ],
+    "reviewerNote": "北方腊月歌「二十三，糖瓜粘」。口头传，各地字句略有出入。小年。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2269": {
+    "phrase": "晨鸡且勿唱",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/15",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "lyric_image",
+    "cadenceGroup": "medium_plain",
+    "english": "Not yet, rooster",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "festival:q1_2027_new_year_eve"
+    ],
+    "reviewerNote": "苏轼《守岁》。下一句是「更鼓畏添挝」。除夕。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
+  },
+  "sb_2270": {
+    "phrase": "踩岁",
+    "sourceTheme": "诗性意象",
+    "evidence": "source_recorded",
+    "sourceId": "2027S/16",
+    "sourceCategory": "external_observed",
+    "rightsStatus": "external_source_recorded_no_clearance_claim",
+    "reviewBasis": "fresh_initial_content_review",
+    "decision": "keep",
+    "reviewCode": "approved_selection_2026_12_09",
+    "lifecycle": "active",
+    "proposedPhrase": "",
+    "proposedEnglish": "",
+    "editorialTheme": "lyric_image",
+    "emotionTheme": "lyric_image",
+    "semanticCluster": "daily_observation",
+    "cadenceGroup": "short_image",
+    "english": "Walk the year out",
+    "englishStatus": "approved",
+    "dispatchStatus": "manual",
+    "dispatchConstraint": [
+      "festival:q1_2027_new_year_eve"
+    ],
+    "reviewerNote": "富察敦崇《燕京岁时记》。芝麻秸从院子撒到大门。除夕。",
+    "reviewReason": "保留：2026-12-09 用户从短名单 50 条中点名入选。"
   }
 }

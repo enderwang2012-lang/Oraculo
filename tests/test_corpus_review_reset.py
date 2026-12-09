@@ -7,6 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WINTER_IDS = {f"sb_{number}" for number in range(2193, 2255)}
+SUPPLEMENT_IDS = {f"sb_{number}" for number in range(2255, 2271)}
 
 
 class CorpusReviewResetTests(unittest.TestCase):
@@ -27,9 +28,9 @@ class CorpusReviewResetTests(unittest.TestCase):
             pid for pid in source_ids if int(pid.removeprefix("sb_")) >= 2061
         }
 
-        self.assertEqual(len(source_ids), 442)
+        self.assertEqual(len(source_ids), 458)
         self.assertEqual(len(historical_ids), 248)
-        self.assertEqual(len(current_addition_ids), 194)
+        self.assertEqual(len(current_addition_ids), 210)
         self.assertEqual(set(review), source_ids)
         self.assertTrue(all(item["decision"] in {"keep", "needs_rewrite", "retire"} for item in review.values()))
         self.assertTrue(all(item["lifecycle"] != "cooling" for item in review.values()))
@@ -46,8 +47,8 @@ class CorpusReviewResetTests(unittest.TestCase):
         self.assertEqual(categories, {"external_observed": 218, "editorial_original": 27, "user_provided": 3})
         self.assertTrue(all(item["rightsStatus"] for item in review.values()))
         self.assertEqual(Counter(item["decision"] for item in historical_review.values()), {
-            "keep": 132,
-            "retire": 116,
+            "keep": 84,
+            "retire": 164,
         })
         self.assertGreaterEqual(
             sum(bool(item.get("reviewerNote")) for item in historical_review.values()),
@@ -55,15 +56,23 @@ class CorpusReviewResetTests(unittest.TestCase):
         )
         self.assertEqual(
             Counter(item["decision"] for item in review.values()),
-            {"keep": 323, "retire": 119},
+            {"keep": 287, "retire": 171},
         )
-        self.assertTrue(
-            all(
-                review[pid]["decision"] == "keep"
-                and review[pid]["lifecycle"] == "active"
-                for pid in current_addition_ids if int(pid.removeprefix("sb_")) >= 2123
-            )
-        )
+        taste_retired = {
+            pid for pid, item in review.items()
+            if item["reviewCode"] == "user_retired_2026_12_09"
+        }
+        self.assertEqual(len(taste_retired), 52)
+        self.assertTrue(all(review[pid]["decision"] == "retire" for pid in taste_retired))
+        self.assertTrue(taste_retired.isdisjoint(WINTER_IDS))
+        for pid in current_addition_ids:
+            if int(pid.removeprefix("sb_")) < 2123:
+                continue
+            if pid in taste_retired:
+                self.assertEqual(review[pid]["lifecycle"], "retired")
+                continue
+            self.assertEqual(review[pid]["decision"], "keep")
+            self.assertEqual(review[pid]["lifecycle"], "active")
 
         rewrites = {
             pid: (item["proposedPhrase"], item["proposedEnglish"])
@@ -87,7 +96,10 @@ class CorpusReviewResetTests(unittest.TestCase):
             "sb_2056": ("青山妩媚", "Green hills, graceful"),
             "sb_2057": ("孤独的海怪", "The lonely sea monster"),
         })
-        retired_rewrites = {"sb_149", "sb_181", "sb_186"}
+        retired_rewrites = {
+            "sb_83", "sb_149", "sb_181", "sb_186", "sb_212",
+            "sb_265", "sb_266", "sb_278",
+        }
         self.assertEqual(
             {pid for pid in rewrites if review[pid]["decision"] == "retire"},
             retired_rewrites,
@@ -110,7 +122,7 @@ class CorpusReviewResetTests(unittest.TestCase):
 
         approved_ids = {pid for pid, item in review.items() if item["decision"] == "keep"}
         self.assertEqual({item["id"] for item in payload}, approved_ids)
-        self.assertEqual(len(payload), 323)
+        self.assertEqual(len(payload), 287)
         self.assertEqual(
             {
                 item["id"] for item in payload if item["id"] in rewrites
@@ -129,7 +141,7 @@ class CorpusReviewResetTests(unittest.TestCase):
             rows = list(csv.DictReader(handle))
 
         self.assertEqual(len(rows), 380)
-        self.assertEqual({row["id"] for row in rows}, set(review) - WINTER_IDS)
+        self.assertEqual({row["id"] for row in rows}, set(review) - WINTER_IDS - SUPPLEMENT_IDS)
         for row in rows:
             item = review[row["id"]]
             for field in (
@@ -149,11 +161,11 @@ class CorpusReviewResetTests(unittest.TestCase):
         groups = {
             pid: item["cadenceGroup"]
             for pid, item in tags.items()
-            if pid in source_ids - WINTER_IDS
+            if pid in source_ids - WINTER_IDS - SUPPLEMENT_IDS
         }
 
         self.assertEqual(set(tags), source_ids)
-        self.assertEqual(set(groups), source_ids - WINTER_IDS)
+        self.assertEqual(set(groups), source_ids - WINTER_IDS - SUPPLEMENT_IDS)
         self.assertLessEqual(len(set(groups.values())), 24)
         self.assertGreaterEqual(max(Counter(groups.values()).values()), 3)
 
@@ -175,21 +187,39 @@ class CorpusReviewResetTests(unittest.TestCase):
         for row in rows:
             if row["current_state"] != "线上在用" or row["resolved_decision"] != "通过":
                 continue
-            item = active[row["record_id"]]
+            pid = row["record_id"]
+            if review[pid]["reviewCode"] == "user_retired_2026_12_09":
+                self.assertNotIn(pid, active)
+                self.assertEqual(review[pid]["decision"], "retire")
+                self.assertEqual(review[pid]["lifecycle"], "retired")
+                continue
+            item = active[pid]
             self.assertEqual(item["text"], row["proposed_phrase"] or row["phrase"])
-            if row["record_id"] != "sb_289":
+            if pid != "sb_289":
                 self.assertEqual(item["textEn"], row["proposed_english"] or row["english"])
 
     def test_selected_quarter_snapshot_matches_every_new_bilingual_phrase(self):
         payload = {row["id"]: row for row in self.load_json("ios/Shared/Resources/phrases.json")}
         with (ROOT / "review/corpus_candidates_2027_01_03_selected.csv").open(encoding="utf-8") as handle:
             selected = list(csv.DictReader(handle))
+        review = self.load_json("config/phrase_editorial_review.json")
         self.assertEqual(len(selected), 70)
         self.assertEqual({row["candidate_id"] for row in selected} & {"A03", "A04", "A13"}, set())
-        self.assertEqual({row["id"] for row in payload.values() if 2123 <= int(row["id"][3:]) < 2193},
-                         {f"sb_{row['assigned_id']}" for row in selected})
+        selected_ids = {f"sb_{row['assigned_id']}" for row in selected}
+        taste_retired = {
+            pid for pid in selected_ids
+            if review[pid]["reviewCode"] == "user_retired_2026_12_09"
+        }
+        self.assertEqual(
+            {row["id"] for row in payload.values() if 2123 <= int(row["id"][3:]) < 2193},
+            selected_ids - taste_retired,
+        )
         for row in selected:
-            item = payload[f"sb_{row['assigned_id']}"]
+            pid = f"sb_{row['assigned_id']}"
+            if pid in taste_retired:
+                self.assertNotIn(pid, payload)
+                continue
+            item = payload[pid]
             self.assertEqual((item["text"], item["textEn"]), (row["phrase"], row["english"]))
 
     def test_winter_release_preserves_all_approved_bilingual_rows_and_tags(self):

@@ -403,6 +403,22 @@ OVERRIDES: dict[str, dict] = {
     "sb_2252": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 湖中焉得更有此人
     "sb_2253": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 飞鸿踏雪泥
     "sb_2254": {"colorMoods": ["light", "cool"], "colorBan": ["dark"], "_meta": {"emotion": "playful_meme", "tone": "playful"}},  # 白狗身上肿
+    "sb_2255": {"colorMoods": ["cool", "light"], "colorBan": ["warm"], "colorFamilies": ["blue"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 三月的烟雨
+    "sb_2256": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "colorFamilies": ["pink"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # Pink Moon
+    "sb_2257": {"colorMoods": ["light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 小城之春
+    "sb_2258": {"colorMoods": ["cool"], "colorBan": ["warm"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 春风沉醉的晚上
+    "sb_2259": {"colorMoods": ["light"], "colorBan": ["dark"], "_meta": {"emotion": "playful_meme", "tone": "playful"}},  # 春游不是读书天
+    "sb_2260": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "warm"}},  # 咬春
+    "sb_2261": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 冰皮始解
+    "sb_2262": {"colorMoods": ["cool"], "colorBan": ["warm"], "colorFamilies": ["blue"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # Buckets of Rain
+    "sb_2263": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 冻雷惊笋
+    "sb_2264": {"colorMoods": ["light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 玄鸟至
+    "sb_2265": {"colorMoods": ["warm"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "warm"}},  # 七宝五味粥
+    "sb_2266": {"colorMoods": ["warm"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "bright"}},  # 腊鼓鸣
+    "sb_2267": {"colorMoods": ["warm"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "warm"}},  # 腊八醋
+    "sb_2268": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "playful_meme", "tone": "playful"}},  # 糖瓜粘
+    "sb_2269": {"colorMoods": ["cool", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "calm"}},  # 晨鸡且勿唱
+    "sb_2270": {"colorMoods": ["warm", "light"], "colorBan": ["dark"], "_meta": {"emotion": "lyric_image", "tone": "warm"}},  # 踩岁
 }
 
 

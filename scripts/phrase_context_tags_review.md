@@ -2,7 +2,7 @@
 
 AI 语义层产出，逐条扫一眼接受/改写。锚点句在 tag_phrases_llm.py 的 OVERRIDES 里。
 
-覆盖 442 / 442 条。
+覆盖 458 / 458 条。
 
 - `sb_1` **今日锦鲤** — moods=['warm']; ban=['dark']; boost=festival:spring_festival×2.5,festival:new_year×1.5
 - `sb_2` **文艺青年** — moods=['cool']; ban=['warm']
@@ -446,3 +446,19 @@ AI 语义层产出，逐条扫一眼接受/改写。锚点句在 tag_phrases_llm
 - `sb_2252` **湖中焉得更有此人** — moods=['cool', 'light']; ban=['dark']
 - `sb_2253` **飞鸿踏雪泥** — moods=['cool', 'light']; ban=['dark']
 - `sb_2254` **白狗身上肿** — moods=['light', 'cool']; ban=['dark']
+- `sb_2255` **三月的烟雨** — moods=['cool', 'light']; ban=['warm']; family=['blue']
+- `sb_2256` **Pink Moon** — moods=['cool', 'light']; ban=['dark']; family=['pink']
+- `sb_2257` **小城之春** — moods=['light']; ban=['dark']
+- `sb_2258` **春风沉醉的晚上** — moods=['cool']; ban=['warm']
+- `sb_2259` **春游不是读书天** — moods=['light']; ban=['dark']
+- `sb_2260` **咬春** — moods=['warm', 'light']; ban=['dark']
+- `sb_2261` **冰皮始解** — moods=['cool', 'light']; ban=['dark']
+- `sb_2262` **Buckets of Rain** — moods=['cool']; ban=['warm']; family=['blue']
+- `sb_2263` **冻雷惊笋** — moods=['cool', 'light']; ban=['dark']
+- `sb_2264` **玄鸟至** — moods=['light']; ban=['dark']
+- `sb_2265` **七宝五味粥** — moods=['warm']; ban=['dark']
+- `sb_2266` **腊鼓鸣** — moods=['warm']; ban=['dark']
+- `sb_2267` **腊八醋** — moods=['warm']; ban=['dark']
+- `sb_2268` **糖瓜粘** — moods=['warm', 'light']; ban=['dark']
+- `sb_2269` **晨鸡且勿唱** — moods=['cool', 'light']; ban=['dark']
+- `sb_2270` **踩岁** — moods=['warm', 'light']; ban=['dark']

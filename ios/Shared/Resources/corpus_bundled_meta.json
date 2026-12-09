@@ -1,8 +1,8 @@
 {
-  "corpusVersion": 18,
-  "generatedAt": "2026-12-08T13:27:55Z",
-  "phraseCount": 323,
-  "phrasesSHA256": "c16c637ced22afeda8a64a9ccd20a5b189f0b3708d3fc9b791cd494d719e301e",
-  "calendarVersion": 18,
-  "calendarSHA256": "c9d0b796c173ebb0d815f9f66c917344ce2b78d515329e1583eee53321eaa210"
+  "corpusVersion": 19,
+  "generatedAt": "2026-12-09T12:37:01Z",
+  "phraseCount": 287,
+  "phrasesSHA256": "735e1c7e9c9f5f9e60feb169254fbb3e3a151cc11850c8deb0a21cc92cf9bfbd",
+  "calendarVersion": 19,
+  "calendarSHA256": "d60d1815c66eec4a45b45929741641c999a8dbdd094e85baa567208a773a98c8"
 }
